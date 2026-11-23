@@ -282,3 +282,25 @@ describe('antes de o SQL rodar', () => {
     assert.equal(p.simulacao_modelo.padrao.juros, 1.7);
   });
 });
+
+describe('conferência do Google Drive (etapa 1 dos documentos)', () => {
+  test('só o administrador; sem variáveis, diz o que falta e não chama o Google', async () => {
+    novoBanco();
+    const guardadas = {};
+    for (const k of ['GOOGLE_SERVICE_ACCOUNT_JSON', 'GDRIVE_ROOT_FOLDER_ID', 'GDRIVE_SHARED_DRIVE_ID', 'ANTHROPIC_API_KEY']) {
+      guardadas[k] = process.env[k]; delete process.env[k];
+    }
+    try {
+      assert.equal((await get('ana', 'verificar_drive')).status, 403);
+      assert.equal((await get('cliente', 'verificar_drive')).status, 403);
+      assert.equal((await get(null, 'verificar_drive')).status, 401);
+      const r = await get('admin', 'verificar_drive');
+      assert.equal(r.status, 200);
+      assert.equal(r.ok, false);
+      assert.equal(r.variaveis.GOOGLE_SERVICE_ACCOUNT_JSON, 'faltando');
+      assert.equal(r.variaveis.GDRIVE_ROOT_FOLDER_ID, 'faltando');
+    } finally {
+      for (const [k, v] of Object.entries(guardadas)) if (v !== undefined) process.env[k] = v;
+    }
+  });
+});

@@ -24,6 +24,7 @@ import { calcular, validarEntrada, entradaPadrao, MODELOS_SIMULACAO } from '../l
 import {
   fichaNova, limparParte, PARTES_DA_FICHA, statusValido, limparBancos, completarBancos, jurosDoProcesso,
 } from '../lib/acompanhamento-credito.mjs';
+import { verificarDrive } from '../lib/google-drive.mjs';
 
 const MODELOS = JSON.parse(readFileSync(new URL('../lib/acompanhamento-modelos.json', import.meta.url), 'utf8'));
 const BUCKET = 'acompanhamento';
@@ -919,6 +920,9 @@ const ACOES = {
   apagar_ficha:     ['POST', 'admin',  apagarFicha],
   salvar_bancos:    ['POST', 'admin',  salvarBancos],
   ficha_processo:   ['POST', 'equipe', fichaParaProcesso],
+
+  // documentos do cliente (Drive + leitura por IA)
+  verificar_drive:  ['GET',  'admin',  () => verificarDrive()],   // só lê; não muda nada no Drive
 
   criar_processo:   ['POST', 'equipe', criarProcesso],
   editar_processo:  ['POST', 'equipe', editarProcesso],
