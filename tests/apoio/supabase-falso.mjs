@@ -30,6 +30,12 @@ const PADROES = {
   acomp_ficha: () => ({
     id: randomUUID(), corretor_id: null, nome: '', status: 'lead', ficha: {}, codevedor: {}, credito: {}, simulacao: {},
     processo_id: null, versao: 1, criado_em: agora(), atualizado_em: agora(),
+    drive_pasta_id: null, drive_pasta_nome: null, consentimento_por: null, consentimento_em: null,
+  }),
+  acomp_ficha_arquivo: () => ({
+    id: randomUUID(), codigo: 'Outro', detalhe: '', nome_arquivo: '', drive_file_id: null, mime: '', tamanho: null,
+    status: 'processando', extracao: null, modelo: null, tokens_entrada: 0, tokens_cache_leitura: 0,
+    tokens_cache_escrita: 0, tokens_saida: 0, erro: null, enviado_por: null, criado_em: agora(), atualizado_em: agora(),
   }),
   acomp_config: () => ({ atualizado_em: agora(), atualizado_por: null }),
 };
@@ -79,6 +85,17 @@ function casa(linha, coluna, condicao) {
 
 const RESERVADOS = new Set(['select', 'order', 'limit', 'offset', 'on_conflict']);
 
+/** Índices únicos que o painel usa como trava (os parciais do SQL). */
+const UNICOS = {
+  acomp_ficha_arquivo: [
+    (a, b) => a.nome_arquivo !== '' && a.ficha_id === b.ficha_id && a.nome_arquivo === b.nome_arquivo,
+    (a, b) => a.drive_file_id != null && a.drive_file_id === b.drive_file_id,
+  ],
+};
+const violaUnico = (nome, linhas, candidata, propria = candidata) => (UNICOS[nome] || [])
+  .some((igual) => linhas.some((l) => l !== propria && igual(candidata, l)));
+const DUPLICADA = { status: 409, corpo: { code: '23505', message: 'duplicate key value violates unique constraint' } };
+
 export function criarSupabaseFalso({ tabelas = {}, contas = {} } = {}) {
   const db = { tabelas, contas };
   for (const nome of Object.keys(PADROES)) db.tabelas[nome] ??= [];
@@ -124,6 +141,7 @@ export function criarSupabaseFalso({ tabelas = {}, contas = {} } = {}) {
           Object.assign(existente, e); feitas.push(existente);
         } else {
           const nova = { ...(PADROES[nome]?.() || {}), ...structuredClone(e) };
+          if (violaUnico(nome, linhas, nova)) return DUPLICADA;
           linhas.push(nova); feitas.push(nova);
         }
       }
@@ -132,6 +150,7 @@ export function criarSupabaseFalso({ tabelas = {}, contas = {} } = {}) {
 
     if (metodo === 'PATCH') {
       const alvo = linhas.filter(filtra);
+      if (alvo.some((l) => violaUnico(nome, linhas, { ...l, ...corpo }, l))) return DUPLICADA;
       for (const l of alvo) Object.assign(l, structuredClone(corpo));
       return devolve ? { status: 200, corpo: alvo.map((l) => projetar(l, select)) } : { status: 204, corpo: null };
     }
@@ -147,6 +166,9 @@ export function criarSupabaseFalso({ tabelas = {}, contas = {} } = {}) {
             db.tabelas[t] = db.tabelas[t].filter((l) => l.processo_id !== s.id);
           }
           for (const f of db.tabelas.acomp_ficha || []) if (f.processo_id === s.id) f.processo_id = null;
+        }
+        if (nome === 'acomp_ficha' && db.tabelas.acomp_ficha_arquivo) {
+          db.tabelas.acomp_ficha_arquivo = db.tabelas.acomp_ficha_arquivo.filter((l) => l.ficha_id !== s.id);
         }
       }
       return { status: 204, corpo: null };

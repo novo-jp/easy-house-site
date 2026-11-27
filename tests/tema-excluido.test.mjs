@@ -42,6 +42,9 @@ const PODEM_CITAR = new Map([
   // alerta lembra o corretor de que o Flat 35 exige. Não é conteúdo de busca.
   ['acompanhamento-credito.js', 'ficha de crédito do corretor: campo 永住権 da 審査シート'],
   ['lib/acompanhamento-credito.mjs', 'ficha de crédito do corretor: opções do campo e alerta interno'],
+  // Instruções da IA que lê o 在留カード do cliente (aba Documentos da ficha):
+  // o 在留資格 impresso vira o campo 永住権 da ficha. Não é conteúdo de busca.
+  ['lib/documentos-ia.mjs', 'leitura do 在留カード pela IA para o campo 永住権 da ficha'],
 ]);
 
 // docs/ não é publicada (.vercelignore); _next/ é o pacote do app da /entregas,

@@ -24,14 +24,21 @@ import { calcular, validarEntrada, entradaPadrao, MODELOS_SIMULACAO } from '../l
 import {
   fichaNova, limparParte, PARTES_DA_FICHA, statusValido, limparBancos, completarBancos, jurosDoProcesso,
 } from '../lib/acompanhamento-credito.mjs';
-import { verificarDrive, tokenOidcDe } from '../lib/google-drive.mjs';
+import {
+  verificarDrive, tokenOidcDe, credenciais, pastasComNome, pastaViva, criarPasta, enviarArquivo,
+  mandarParaLixeira, nomeDaPasta, linkDaPasta, linkDoArquivo,
+} from '../lib/google-drive.mjs';
+import {
+  lerDocumento, ErroLeitura, MIMES, nomeArquivo, conteudoBate, iaConfigurada,
+} from '../lib/documentos-ia.mjs';
 
 const MODELOS = JSON.parse(readFileSync(new URL('../lib/acompanhamento-modelos.json', import.meta.url), 'utf8'));
 const BUCKET = 'acompanhamento';
 const WHATSAPP_PADRAO = '818028867708';
 
 class Recusa extends Error {
-  constructor(status, msg) { super(msg); this.status = status; }
+  // extra: campos a mais na resposta de erro (ex.: as pastas com o mesmo nome)
+  constructor(status, msg, extra = null) { super(msg); this.status = status; this.extra = extra; }
 }
 
 // ── helpers ─────────────────────────────────────────────────────────────────
@@ -654,7 +661,8 @@ async function salvarSimulacao(perfil, b) {
  * 'equipe', e o dono é conferido aqui, a cada chamada. Cliente nunca chega
  * perto: a ficha tem renda, dívidas, visto e família.
  */
-const CAMPOS_FICHA = 'id,corretor_id,nome,status,ficha,codevedor,credito,simulacao,processo_id,versao,criado_em,atualizado_em';
+const CAMPOS_FICHA = 'id,corretor_id,nome,status,ficha,codevedor,credito,simulacao,processo_id,versao,criado_em,atualizado_em,'
+  + 'drive_pasta_id,drive_pasta_nome,consentimento_por,consentimento_em';
 const SQL_CREDITO = 'falta rodar sql/acompanhamento-credito.sql no Supabase';
 
 const filtroDono = (perfil) => (perfil.papel === 'admin' ? '' : `&corretor_id=eq.${perfil.user_id}`);
@@ -804,6 +812,227 @@ async function fichaParaProcesso(perfil, b) {
   return { id };
 }
 
+// ── documentos do cliente (Drive + leitura por IA) ──────────────────────────
+
+/**
+ * Aba "Documentos 書類" da ficha. O corretor manda uma foto/PDF; a IA
+ * classifica e lê (lib/documentos-ia.mjs); o arquivo vai com nome padrão
+ * (01_REQ_ZairyuCard_Frente.jpg) para a pasta do cliente em "Processos" no
+ * Drive (lib/google-drive.mjs); o que foi lido fica em acomp_ficha_arquivo
+ * como PROPOSTA — nada entra na ficha sem o corretor aplicar.
+ *
+ * O arquivo não fica no Supabase. マイナンバー no arquivo → descartado,
+ * nunca vai para o Drive. Log: só id, status e tokens.
+ */
+const SQL_DOCUMENTOS = 'falta rodar sql/acompanhamento-documentos.sql no Supabase';
+const LIMITE_POR_DIA = 60;
+// Base64 infla 4/3 e a Vercel corta o corpo em 4,5 MB: 3 MB de arquivo cabem.
+const MAX_BYTES = 3_000_000;
+const CAMPOS_ARQUIVO = 'id,ficha_id,pessoa,codigo,detalhe,nome_arquivo,drive_file_id,mime,tamanho,status,extracao,modelo,'
+  + 'tokens_entrada,tokens_cache_leitura,tokens_cache_escrita,tokens_saida,erro,enviado_por,criado_em,atualizado_em';
+const AVISO_MY_NUMBER = 'A マイナンバー aparece neste arquivo: ele foi descartado e NÃO foi salvo no Drive. '
+  + 'Peça ao cliente uma versão sem o número (coberto ou cortado).';
+
+const semTabelaDocs = (e) => { if (tabelaAusente(e)) throw new Recusa(409, SQL_DOCUMENTOS); throw e; };
+const comLink = (a) => (a ? { ...a, link: a.drive_file_id ? linkDoArquivo(a.drive_file_id) : null } : a);
+const resumoPasta = (p) => (p ? { id: p.id, nome: p.nome, link: linkDaPasta(p.id), criada: !!p.criada } : null);
+const tokensDe = (uso) => (uso ? {
+  tokens_entrada: uso.entrada, tokens_cache_leitura: uso.cache_leitura,
+  tokens_cache_escrita: uso.cache_escrita, tokens_saida: uso.saida,
+} : {});
+
+function driveDaRequisicao(req) {
+  const cred = credenciais({ oidc: tokenOidcDe(req) });
+  const raizId = String(process.env.GDRIVE_ROOT_FOLDER_ID || '').trim();
+  if (!cred || !raizId) throw new Recusa(503, 'o Google Drive não está configurado — o administrador confere em "verificar_drive"');
+  return { cred, raizId };
+}
+
+/** Meia-noite de hoje no Japão, em ISO (UTC). */
+export function inicioDoDiaJST(agoraMs = Date.now()) {
+  const h9 = 9 * 3_600_000;
+  return new Date(Math.floor((agoraMs + h9) / 86_400_000) * 86_400_000 - h9).toISOString();
+}
+
+async function registrarConsentimento(perfil, b) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id,consentimento_por,consentimento_em');
+  if (b.aceito !== true) throw new Recusa(422, 'marque a caixa de consentimento');
+  if (f.consentimento_em) return { consentimento: { em: f.consentimento_em, por: f.consentimento_por } };
+  const em = agora();
+  await sb(`acomp_ficha?id=eq.${f.id}`, { method: 'PATCH', body: { consentimento_por: perfil.user_id, consentimento_em: em } });
+  console.log('[documentos] consentimento', { ficha: f.id, por: perfil.usuario });
+  return { consentimento: { em, por: perfil.user_id } };
+}
+
+async function listarDocumentos(perfil, b) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id,drive_pasta_id,drive_pasta_nome,consentimento_por,consentimento_em');
+  const arquivos = await sb(`acomp_ficha_arquivo?select=${CAMPOS_ARQUIVO}&ficha_id=eq.${f.id}&order=criado_em`).catch(semTabelaDocs);
+  return {
+    arquivos: arquivos.map(comLink),
+    pasta: f.drive_pasta_id ? resumoPasta({ id: f.drive_pasta_id, nome: f.drive_pasta_nome }) : null,
+    consentimento: f.consentimento_em ? { em: f.consentimento_em, por: f.consentimento_por } : null,
+  };
+}
+
+/**
+ * A pasta do cliente em "Processos".
+ *   - Já tem e ela não foi para a lixeira → usa.
+ *   - Não tem → cria com o nome da ficha em MAIÚSCULAS; ficha sem nome →
+ *     "NOVO – {id curto}" (renomeada quando o nome for aplicado na ficha).
+ *   - Já existe pasta com esse nome em Processos ou numa pasta de status →
+ *     409 com as pastas, e o corretor responde em b.pasta:
+ *     { acao: 'vincular', id } (é o mesmo cliente) ou { acao: 'nova' } ("NOME (2)").
+ * Duas abas criando ao mesmo tempo: o PATCH só grava se a ficha ainda não
+ * tiver pasta; quem perde manda a sua para a lixeira e usa a da outra.
+ */
+async function pastaDoCliente(f, decisao, { cred, raizId }) {
+  if (f.drive_pasta_id) {
+    const viva = await pastaViva(cred, f.drive_pasta_id);
+    if (viva) return { id: viva.id, nome: viva.nome, criada: false };
+  }
+  const base = nomeDaPasta(f.nome);
+  let nome = base || `NOVO – ${f.id.slice(0, 8)}`;
+  let vinculada = null;
+  if (base) {
+    const iguais = await pastasComNome(cred, base, { raizId });
+    if (iguais.length && decisao?.acao === 'vincular') {
+      vinculada = iguais.find((p) => p.id === decisao.id);
+      if (!vinculada) throw new Recusa(422, 'a pasta escolhida não está mais lá — recarregue');
+    } else if (iguais.length && decisao?.acao === 'nova') {
+      nome = null;
+      for (let n = 2; n <= 9 && !nome; n += 1) {
+        if (!(await pastasComNome(cred, `${base} (${n})`, { raizId })).length) nome = `${base} (${n})`;
+      }
+      if (!nome) throw new Recusa(409, `já existem pastas "${base} (2)" a "(9)" — organize o Drive antes`);
+    } else if (iguais.length) {
+      throw new Recusa(409, `Já existe uma pasta "${base}" no Drive. É o mesmo cliente?`, {
+        pasta_existente: iguais.map((p) => ({ id: p.id, nome: p.nome, onde: p.onde, link: linkDaPasta(p.id) })),
+      });
+    }
+  }
+  const pasta = vinculada || await criarPasta(cred, nome, raizId);
+  const antes = f.drive_pasta_id ? `drive_pasta_id=eq.${encodeURIComponent(f.drive_pasta_id)}` : 'drive_pasta_id=is.null';
+  const gravou = await sb(`acomp_ficha?id=eq.${f.id}&${antes}&select=id`, {
+    method: 'PATCH', prefer: 'return=representation', body: { drive_pasta_id: pasta.id, drive_pasta_nome: pasta.nome },
+  });
+  if (!gravou.length) {
+    if (!vinculada) await mandarParaLixeira(cred, pasta.id).catch(() => {});
+    const [atual] = await sb(`acomp_ficha?select=drive_pasta_id,drive_pasta_nome&id=eq.${f.id}`);
+    if (!atual?.drive_pasta_id) throw new Recusa(409, 'a pasta do cliente mudou no meio do envio — tente de novo');
+    return { id: atual.drive_pasta_id, nome: atual.drive_pasta_nome, criada: false };
+  }
+  console.log('[documentos] pasta', { ficha: f.id, pasta: pasta.id, criada: !vinculada });
+  return { ...pasta, criada: !vinculada };
+}
+
+/**
+ * Um arquivo: confere, lê com a IA, dá o nome, salva no Drive e grava a
+ * proposta. Corpo: { ficha_id, pessoa: 'REQ'|'CO', arquivo: { mime, base64 },
+ * pasta?: { acao, id } }. Responde { arquivo, pasta } — o arquivo pode voltar
+ * com status 'erro' (dá para mandar de novo) ou 'bloqueado' (マイナンバー).
+ */
+async function enviarDocumento(perfil, b, req) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id,nome,drive_pasta_id,drive_pasta_nome,consentimento_em');
+  if (!f.consentimento_em) throw new Recusa(409, 'marque antes o consentimento do cliente');
+  const pessoa = ['REQ', 'CO'].includes(b.pessoa) ? b.pessoa : null;
+  if (!pessoa) throw new Recusa(422, 'de quem é o documento? (requerente ou co-devedor)');
+
+  const a = b.arquivo && typeof b.arquivo === 'object' ? b.arquivo : {};
+  const mime = String(a.mime || '').toLowerCase();
+  if (!MIMES[mime]) throw new Recusa(415, 'mande foto (JPEG, PNG ou WEBP) ou PDF');
+  const b64 = String(a.base64 || '').replace(/^data:[^,]*,/, '');
+  if (b64.length > Math.ceil(MAX_BYTES / 3) * 4 + 8) throw new Recusa(413, 'arquivo grande demais (máximo 3 MB) — reduza a foto ou divida o PDF');
+  const bytes = Buffer.from(b64, 'base64');
+  if (!bytes.length) throw new Recusa(422, 'arquivo vazio');
+  if (bytes.length > MAX_BYTES) throw new Recusa(413, 'arquivo grande demais (máximo 3 MB) — reduza a foto ou divida o PDF');
+  if (!conteudoBate(bytes, mime)) throw new Recusa(415, 'o arquivo não abre como foto ou PDF — mande de novo');
+
+  if (!iaConfigurada()) throw new Recusa(503, 'a leitura por IA não está configurada (ANTHROPIC_API_KEY na Vercel)');
+  const drv = driveDaRequisicao(req);
+
+  const hoje = await sb(`acomp_ficha_arquivo?select=id&enviado_por=eq.${perfil.user_id}&criado_em=gte.${inicioDoDiaJST()}&limit=${LIMITE_POR_DIA}`)
+    .catch(semTabelaDocs);
+  if (hoje.length >= LIMITE_POR_DIA) throw new Recusa(429, `limite de ${LIMITE_POR_DIA} documentos por dia atingido — continue amanhã`);
+
+  const pasta = await pastaDoCliente(f, b.pasta, drv);
+
+  const [linha] = await sb('acomp_ficha_arquivo?select=id', {
+    method: 'POST', prefer: 'return=representation',
+    body: { ficha_id: f.id, pessoa, mime, tamanho: bytes.length, status: 'processando', enviado_por: perfil.user_id },
+  });
+  const id = linha.id;
+  const gravar = async (mudanca) => (await sb(`acomp_ficha_arquivo?id=eq.${id}&select=${CAMPOS_ARQUIVO}`, {
+    method: 'PATCH', prefer: 'return=representation', body: { ...mudanca, atualizado_em: agora() },
+  }))[0];
+  const responder = (arq) => ({ arquivo: comLink(arq), pasta: resumoPasta(pasta) });
+
+  // 1. leitura
+  let lido;
+  try {
+    lido = await lerDocumento({ bytes, mime, pessoa });
+  } catch (e) {
+    const conhecido = e instanceof ErroLeitura;
+    console.log('[documentos] erro na leitura', { id, motivo: conhecido ? e.motivo : 'inesperado', status: e?.status, ...tokensDe(e.uso) });
+    return responder(await gravar({
+      status: 'erro', erro: conhecido ? e.message : 'falha na leitura por IA', modelo: e.modelo || null, ...tokensDe(e.uso),
+    }));
+  }
+  const ex = lido.extracao;
+  const uso = { modelo: lido.modelo, ...tokensDe(lido.uso) };
+
+  // 2. マイナンバー: o arquivo para aqui — não vai para o Drive.
+  if (ex.tem_my_number) {
+    console.log('[documentos] bloqueado', { id, ...uso });
+    return responder(await gravar({
+      status: 'bloqueado', codigo: ex.codigo, extracao: { codigo: ex.codigo, lado: ex.lado, bloqueio: 'my_number' },
+      erro: AVISO_MY_NUMBER, ...uso,
+    }));
+  }
+
+  // 3. nome único na ficha (o índice único segura dois envios ao mesmo tempo)
+  const usados = new Set((await sb(`acomp_ficha_arquivo?select=nome_arquivo&ficha_id=eq.${f.id}&nome_arquivo=neq.`))
+    .map((x) => x.nome_arquivo));
+  let arq = null;
+  for (let n = 1; n <= 30 && !arq; n += 1) {
+    const nome = nomeArquivo({ codigo: ex.codigo, pessoa, detalhe: ex.detalhe, mime, n });
+    if (usados.has(nome)) continue;
+    try {
+      arq = await gravar({ codigo: ex.codigo, detalhe: ex.detalhe, nome_arquivo: nome, extracao: ex, ...uso });
+    } catch (e) {
+      if (!/23505/.test(e.message)) throw e;
+      usados.add(nome);
+    }
+  }
+  if (!arq) return responder(await gravar({ status: 'erro', erro: 'nomes demais iguais nesta ficha', extracao: ex, ...uso }));
+
+  // 4. Drive
+  let enviado;
+  try {
+    enviado = await enviarArquivo(drv.cred, { nome: arq.nome_arquivo, mime, bytes, paiId: pasta.id });
+  } catch (e) {
+    console.log('[documentos] erro no Drive', { id, status: e.status, motivo: e.motivo });
+    return responder(await gravar({ status: 'erro', erro: 'a leitura deu certo, mas o Drive não salvou o arquivo — mande de novo', nome_arquivo: '' }));
+  }
+  console.log('[documentos] lido', { id, status: 'extraido', ...uso });
+  return responder(await gravar({ status: 'extraido', drive_file_id: enviado.id, erro: null }));
+}
+
+/** Exclui o documento: o arquivo vai para a lixeira do Drive (30 dias) e o registro sai. */
+async function apagarDocumento(perfil, b, req) {
+  exigirUuid(b.id, 'documento');
+  const [arq] = await sb(`acomp_ficha_arquivo?select=id,ficha_id,drive_file_id&id=eq.${b.id}`).catch(semTabelaDocs);
+  if (!arq) throw new Recusa(404, 'documento não encontrado');
+  await exigirFicha(perfil, arq.ficha_id, 'id');   // 404 também para quem não é dono
+  if (String(b.confirmacao || '').trim().toLowerCase() !== 'apagar') throw new Recusa(422, 'confirmação ausente');
+  if (arq.drive_file_id) {
+    const { cred } = driveDaRequisicao(req);
+    await mandarParaLixeira(cred, arq.drive_file_id).catch((e) => { if (e.status !== 404) throw e; });
+  }
+  await sb(`acomp_ficha_arquivo?id=eq.${arq.id}`, { method: 'DELETE' });
+  console.log('[documentos] apagado', { id: arq.id, por: perfil.usuario });
+  return { ok: true };
+}
+
 // ── usuários ────────────────────────────────────────────────────────────────
 
 /**
@@ -923,6 +1152,10 @@ const ACOES = {
 
   // documentos do cliente (Drive + leitura por IA)
   verificar_drive:  ['GET',  'admin',  (_p, _q, req) => verificarDrive({ oidc: tokenOidcDe(req) })],   // só lê; não muda nada no Drive
+  documentos:       ['GET',  'equipe', listarDocumentos],          // dono conferido em exigirFicha()
+  consentimento_documentos: ['POST', 'equipe', registrarConsentimento],
+  enviar_documento: ['POST', 'equipe', enviarDocumento],
+  apagar_documento: ['POST', 'equipe', apagarDocumento],
 
   criar_processo:   ['POST', 'equipe', criarProcesso],
   editar_processo:  ['POST', 'equipe', editarProcesso],
@@ -1009,7 +1242,7 @@ export default async function handler(req, res) {
     const dados = await fn(perfil, req.method === 'GET' ? params : corpo, req);
     return res.status(200).json(dados ?? { ok: true });
   } catch (e) {
-    if (e instanceof Recusa) return res.status(e.status).json({ erro: e.message });
+    if (e instanceof Recusa) return res.status(e.status).json({ erro: e.message, ...(e.extra || {}) });
     console.error('[painel]', acao, e);
     return res.status(500).json({ erro: 'Algo deu errado. Tente de novo em instantes.' });
   }

@@ -1,0 +1,465 @@
+/**
+ * Aba Documentos da ficha — api/painel.mjs com Supabase, Google Drive e
+ * Anthropic falsos (tests/apoio/). Nada daqui toca serviço de verdade, e os
+ * "documentos" são bytes inventados.
+ *
+ * O que este arquivo segura:
+ *   - sem consentimento não sobe nada; só o dono da ficha (ou o admin) envia;
+ *   - マイナンバー no arquivo → descartado, nunca chega ao Drive;
+ *   - nome padrão com _2/_3, pasta do cliente com o nome da ficha, e a
+ *     pergunta quando já existe pasta com o mesmo nome;
+ *   - limite de 60 por dia; log sem conteúdo do documento.
+ * Rodar: node --test tests/*.test.mjs
+ */
+
+import { test, describe, before, beforeEach, afterEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { criarSupabaseFalso } from './apoio/supabase-falso.mjs';
+import { criarGoogleFalso, PASTA } from './apoio/google-falso.mjs';
+import { definirClienteIA } from '../lib/documentos-ia.mjs';
+import { esquecerToken, definirEspera } from '../lib/google-drive.mjs';
+
+const BASE = 'http://supabase.falso';
+process.env.SUPABASE_URL = BASE;
+process.env.SUPABASE_SERVICE_KEY = 'chave-de-teste-que-nao-abre-nada-0123456789';
+delete process.env.SESSAO_SEGREDO;
+Object.assign(process.env, {
+  GCP_PROJECT_NUMBER: '1234567890', GCP_WORKLOAD_IDENTITY_POOL_ID: 'vercel', GCP_WORKLOAD_IDENTITY_POOL_PROVIDER_ID: 'vercel',
+  GCP_SERVICE_ACCOUNT_EMAIL: 'leitor@teste-123.iam.gserviceaccount.com',
+  GDRIVE_ROOT_FOLDER_ID: 'raiz-1', GDRIVE_SHARED_DRIVE_ID: 'drive-1',
+});
+delete process.env.ANTHROPIC_API_KEY;
+delete process.env.VERCEL_OIDC_TOKEN;
+
+const U = {
+  admin: '00000000-0000-4000-8000-000000000001',
+  ana: '00000000-0000-4000-8000-000000000002',
+  bia: '00000000-0000-4000-8000-000000000003',
+  cliente: '00000000-0000-4000-8000-000000000004',
+};
+const pessoa = (user_id, usuario, nome, papel) => ({ user_id, usuario, nome, papel, ativo: true, whatsapp: null, ultimo_acesso: null });
+
+const JPEG = Buffer.from([0xFF, 0xD8, 0xFF, 0xE0, ...Buffer.from('foto ficticia 見本')]);
+const PDF = Buffer.from('%PDF-1.4\n% ficticio 見本\n');
+const foto = (bytes = JPEG, mime = 'image/jpeg') => ({ mime, base64: bytes.toString('base64') });
+
+let sbf; let g; let handler; let emitirCookie; let logs;
+
+/** Respostas da IA falsa, na ordem; cada uma é o JSON que ela "leu". */
+let fila = [];
+const ia = {
+  pedidos: 0,
+  messages: {
+    create: async (corpo) => {
+      ia.pedidos += 1;
+      const r = fila.shift();
+      if (r instanceof Error) throw r;
+      return {
+        model: corpo.model, stop_reason: 'end_turn',
+        usage: { input_tokens: 2000, output_tokens: 500, cache_read_input_tokens: 1400, cache_creation_input_tokens: 0 },
+        content: [{ type: 'text', text: JSON.stringify(r) }],
+      };
+    },
+  },
+};
+const leitura = (codigo, extra = {}) => ({
+  codigo, lado: null, detalhe: null, pessoa_nome_lido: 'TESTE MIHON', tem_my_number: false,
+  resumo: `${codigo} fictício`, avisos: [], campos: [], ...extra,
+});
+const zairyu = (lado = 'Frente') => leitura('ZairyuCard', {
+  lado, campos: [{ campo: 'nascimento', valor: '1990-05-12', confianca: 'alta', trecho_origem: '1990年05月12日' }],
+});
+const holerite = (mes) => leitura('Holerite', {
+  campos: [{ campo: 'ano_mes', valor: mes, confianca: 'alta', trecho_origem: null },
+    { campo: 'total_bruto', valor: 312345, confianca: 'alta', trecho_origem: '総支給額 312,345' }],
+});
+
+function montar() {
+  sbf = criarSupabaseFalso({
+    tabelas: {
+      acomp_usuario: [
+        pessoa(U.admin, 'teste-admin', 'Admin Teste', 'admin'),
+        pessoa(U.ana, 'teste-ana', 'Ana Teste', 'corretor'),
+        pessoa(U.bia, 'teste-bia', 'Bia Teste', 'corretor'),
+        pessoa(U.cliente, 'teste-cliente', 'Cliente Teste', 'cliente'),
+      ],
+    },
+  });
+  g = criarGoogleFalso({ raiz: 'raiz-1', drive: 'drive-1' });
+  const doSupabase = sbf.comoFetch(BASE);
+  globalThis.fetch = (url, op) => (String(url).startsWith(BASE) ? doSupabase(url, op) : g.fetch(url, op));
+  esquecerToken();
+  fila = [];
+  ia.pedidos = 0;
+}
+
+async function chamar(quem, metodo, acao, dados = {}, { oidc = 'oidc-teste' } = {}) {
+  const req = {
+    method: metodo,
+    url: metodo === 'GET' ? `/api/painel?${new URLSearchParams({ acao, ...dados })}` : '/api/painel',
+    headers: { host: 'localhost:3000', 'content-type': 'application/json', 'x-painel': '1', ...(oidc ? { 'x-vercel-oidc-token': oidc } : {}) },
+    body: metodo === 'GET' ? undefined : { acao, ...dados },
+  };
+  if (quem) req.headers.cookie = emitirCookie(req, U[quem]).split(';')[0];
+  const res = {
+    codigo: 200, corpo: null,
+    setHeader() {},
+    status(c) { this.codigo = c; return this; },
+    json(o) { this.corpo = o; return this; },
+  };
+  await handler(req, res);
+  return { status: res.codigo, ...res.corpo };
+}
+const get = (quem, acao, dados) => chamar(quem, 'GET', acao, dados);
+const post = (quem, acao, dados, op) => chamar(quem, 'POST', acao, dados, op);
+
+async function fichaCom(quem = 'ana', nome = 'Teste 見本', { consentir = true } = {}) {
+  const { id } = await post(quem, 'criar_ficha', { nome });
+  if (consentir) assert.equal((await post(quem, 'consentimento_documentos', { ficha_id: id, aceito: true })).status, 200);
+  return id;
+}
+const enviar = (quem, ficha_id, extra = {}) => post(quem, 'enviar_documento', { ficha_id, pessoa: 'REQ', arquivo: foto(), ...extra });
+const doDrive = () => Object.values(g.arquivos).filter((f) => f.mimeType !== PASTA);
+const pastas = () => Object.entries(g.arquivos).filter(([id, f]) => f.mimeType === PASTA && id !== 'raiz-1');
+
+before(async () => {
+  montar();
+  handler = (await import('../api/painel.mjs')).default;
+  ({ emitirCookie } = await import('../lib/painel-sessao.mjs'));
+  definirEspera(0);
+});
+beforeEach(() => {
+  montar();
+  definirClienteIA(ia);
+  logs = [];
+  const guardar = (...a) => logs.push(a.map((x) => (typeof x === 'string' ? x : JSON.stringify(x))).join(' '));
+  console.log = guardar; console.error = guardar;
+});
+const { log: logOriginal, error: erroOriginal } = console;
+afterEach(() => { console.log = logOriginal; console.error = erroOriginal; });
+
+describe('quem pode', () => {
+  test('cliente e visitante não chegam perto; outro corretor recebe 404', async () => {
+    const id = await fichaCom('ana');
+    for (const [metodo, acao, dados] of [
+      ['GET', 'documentos', { ficha_id: id }], ['POST', 'consentimento_documentos', { ficha_id: id, aceito: true }],
+      ['POST', 'enviar_documento', { ficha_id: id, pessoa: 'REQ', arquivo: foto() }],
+      ['POST', 'apagar_documento', { id, confirmacao: 'apagar' }],
+    ]) {
+      assert.equal((await chamar('cliente', metodo, acao, dados)).status, 403, `cliente em ${acao}`);
+      assert.equal((await chamar(null, metodo, acao, dados)).status, 401, `visitante em ${acao}`);
+    }
+    assert.equal((await get('bia', 'documentos', { ficha_id: id })).status, 404);
+    assert.equal((await enviar('bia', id)).status, 404);
+    assert.equal(ia.pedidos, 0);
+    assert.equal(pastas().length, 0);
+  });
+
+  test('sem consentimento, nada sobe; o consentimento guarda quem e quando', async () => {
+    const id = await fichaCom('ana', 'Teste 見本', { consentir: false });
+    const r = await enviar('ana', id);
+    assert.equal(r.status, 409);
+    assert.match(r.erro, /consentimento/);
+    assert.equal((await post('ana', 'consentimento_documentos', { ficha_id: id })).status, 422, 'sem aceito: true');
+    const c = await post('ana', 'consentimento_documentos', { ficha_id: id, aceito: true });
+    assert.equal(c.consentimento.por, U.ana);
+    const f = sbf.db.tabelas.acomp_ficha.find((x) => x.id === id);
+    assert.equal(f.consentimento_por, U.ana);
+    assert.ok(f.consentimento_em);
+    // marcar de novo não troca quem marcou
+    await post('admin', 'consentimento_documentos', { ficha_id: id, aceito: true });
+    assert.equal(sbf.db.tabelas.acomp_ficha.find((x) => x.id === id).consentimento_por, U.ana);
+    assert.equal((await get('ana', 'ficha', { id })).ficha.consentimento_em, f.consentimento_em);
+  });
+
+  test('admin envia em ficha de corretor', async () => {
+    const id = await fichaCom('ana');
+    fila.push(zairyu());
+    const r = await enviar('admin', id);
+    assert.equal(r.status, 200);
+    assert.equal(r.arquivo.enviado_por, U.admin);
+  });
+});
+
+describe('o arquivo', () => {
+  test('tipo, tamanho e conteúdo conferidos antes de gastar IA', async () => {
+    const id = await fichaCom();
+    assert.equal((await enviar('ana', id, { arquivo: { mime: 'image/gif', base64: 'R0lG' } })).status, 415);
+    assert.equal((await enviar('ana', id, { arquivo: foto(PDF, 'image/jpeg') })).status, 415, 'PDF dizendo ser JPEG');
+    assert.equal((await enviar('ana', id, { arquivo: { mime: 'image/jpeg', base64: '' } })).status, 422);
+    const grande = Buffer.alloc(3_000_001, 0xFF);
+    assert.equal((await enviar('ana', id, { arquivo: foto(grande) })).status, 413);
+    assert.equal((await enviar('ana', id, { pessoa: 'X' })).status, 422);
+    assert.equal(ia.pedidos, 0);
+    assert.equal(sbf.db.tabelas.acomp_ficha_arquivo.length, 0);
+  });
+
+  test('aceita data URL e PDF', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu(), leitura('Gensen', { campos: [{ campo: 'ano', valor: 2025, confianca: 'alta', trecho_origem: null }] }));
+    const r1 = await enviar('ana', id, { arquivo: { mime: 'image/jpeg', base64: `data:image/jpeg;base64,${JPEG.toString('base64')}` } });
+    assert.equal(r1.arquivo.status, 'extraido');
+    const r2 = await enviar('ana', id, { arquivo: foto(PDF, 'application/pdf') });
+    assert.equal(r2.arquivo.nome_arquivo, '05_REQ_Gensen_2025.pdf');
+    assert.ok(g.arquivos[r2.arquivo.drive_file_id].bytes.equals(PDF), 'o Drive recebe os bytes exatos');
+  });
+
+  test('sem IA ou sem Drive configurados: 503, nada gravado', async () => {
+    const id = await fichaCom();
+    definirClienteIA(null);
+    assert.equal((await enviar('ana', id)).status, 503);
+    definirClienteIA(ia);
+    const guardado = process.env.GDRIVE_ROOT_FOLDER_ID;
+    delete process.env.GDRIVE_ROOT_FOLDER_ID;
+    try { assert.equal((await enviar('ana', id)).status, 503); } finally { process.env.GDRIVE_ROOT_FOLDER_ID = guardado; }
+    assert.equal(sbf.db.tabelas.acomp_ficha_arquivo.length, 0);
+  });
+});
+
+describe('o fluxo completo', () => {
+  test('lê, dá o nome, salva na pasta do cliente e grava a proposta', async () => {
+    const id = await fichaCom('ana', '  teste   見本 ');
+    fila.push(zairyu());
+    const r = await enviar('ana', id);
+    assert.equal(r.status, 200);
+    assert.equal(r.arquivo.status, 'extraido');
+    assert.equal(r.arquivo.nome_arquivo, '01_REQ_ZairyuCard_Frente.jpg');
+    assert.equal(r.arquivo.codigo, 'ZairyuCard');
+    assert.equal(r.arquivo.detalhe, 'Frente');
+    assert.equal(r.arquivo.extracao.campos.nascimento.valor, '1990-05-12');
+    assert.equal(r.arquivo.tokens_entrada, 2000);
+    assert.equal(r.arquivo.tokens_cache_leitura, 1400);
+    assert.equal(r.arquivo.tokens_saida, 500);
+    assert.equal(r.arquivo.modelo, 'claude-sonnet-5-5');
+    assert.match(r.arquivo.link, /^https:\/\/drive\.google\.com\/file\/d\//);
+    assert.equal(r.pasta.nome, 'TESTE 見本');
+    assert.equal(r.pasta.criada, true);
+    assert.match(r.pasta.link, /^https:\/\/drive\.google\.com\/drive\/folders\//);
+
+    const pasta = g.arquivos[r.pasta.id];
+    assert.deepEqual(pasta.parents, ['raiz-1'], 'pasta do cliente direto em Processos');
+    const arq = g.arquivos[r.arquivo.drive_file_id];
+    assert.equal(arq.name, '01_REQ_ZairyuCard_Frente.jpg');
+    assert.deepEqual(arq.parents, [r.pasta.id]);
+    assert.equal(arq.mimeType, 'image/jpeg');
+    const f = sbf.db.tabelas.acomp_ficha.find((x) => x.id === id);
+    assert.equal(f.drive_pasta_id, r.pasta.id);
+    assert.equal(f.drive_pasta_nome, 'TESTE 見本');
+    // a ficha em si não muda: a leitura é só proposta
+    assert.deepEqual(f.ficha.nascimento, undefined);
+  });
+
+  test('a segunda vez usa a mesma pasta; nome repetido ganha _2', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu(), zairyu(), zairyu('Verso'), holerite('2026-08'), holerite('2026-09'), holerite('2026-10'));
+    const nomes = [];
+    for (let i = 0; i < 6; i += 1) nomes.push((await enviar('ana', id)).arquivo.nome_arquivo);
+    assert.deepEqual(nomes, [
+      '01_REQ_ZairyuCard_Frente.jpg', '01_REQ_ZairyuCard_Frente_2.jpg', '01_REQ_ZairyuCard_Verso.jpg',
+      '06_REQ_Holerite_2026-08.jpg', '06_REQ_Holerite_2026-09.jpg', '06_REQ_Holerite_2026-10.jpg',
+    ]);
+    assert.equal(pastas().length, 1);
+    assert.equal(doDrive().length, 6);
+    const lista = await get('ana', 'documentos', { ficha_id: id });
+    assert.equal(lista.arquivos.length, 6);
+    assert.equal(lista.pasta.nome, 'TESTE 見本');
+    assert.ok(lista.consentimento.em);
+  });
+
+  test('três envios ao mesmo tempo na primeira vez: uma pasta só, nomes sem colisão', async () => {
+    const id = await fichaCom();
+    fila.push(holerite('2026-08'), holerite('2026-08'), holerite('2026-08'));
+    const rs = await Promise.all([enviar('ana', id), enviar('ana', id), enviar('ana', id)]);
+    assert.deepEqual(rs.map((r) => r.status), [200, 200, 200]);
+    const vivas = pastas().filter(([, f]) => !f.trashed);
+    assert.equal(vivas.length, 1, 'só uma pasta fora da lixeira');
+    assert.ok(rs.every((r) => r.pasta.id === vivas[0][0]), 'todos na mesma pasta');
+    assert.ok(doDrive().every((f) => f.parents[0] === vivas[0][0]));
+    assert.deepEqual(rs.map((r) => r.arquivo.nome_arquivo).sort(),
+      ['06_REQ_Holerite_2026-08.jpg', '06_REQ_Holerite_2026-08_2.jpg', '06_REQ_Holerite_2026-08_3.jpg']);
+  });
+
+  test('co-devedor: CO no nome', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    assert.equal((await enviar('ana', id, { pessoa: 'CO' })).arquivo.nome_arquivo, '01_CO_ZairyuCard_Frente.jpg');
+  });
+
+  test('ficha sem nome: pasta provisória NOVO – id curto', async () => {
+    const id = await fichaCom('ana', '');
+    fila.push(zairyu());
+    const r = await enviar('ana', id);
+    assert.equal(r.pasta.nome, `NOVO – ${id.slice(0, 8)}`);
+  });
+
+  test('pasta apagada no Drive: cria outra', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu(), zairyu('Verso'));
+    const r1 = await enviar('ana', id);
+    g.arquivos[r1.pasta.id].trashed = true;
+    const r2 = await enviar('ana', id);
+    assert.notEqual(r2.pasta.id, r1.pasta.id);
+    assert.equal(r2.pasta.criada, true);
+  });
+});
+
+describe('pasta com o mesmo nome', () => {
+  const pastaExistente = (nome, pai = 'raiz-1') => {
+    const id = `existente-${Object.keys(g.arquivos).length}`;
+    g.arquivos[id] = { name: nome, mimeType: PASTA, parents: [pai], trashed: false };
+    return id;
+  };
+
+  test('pergunta antes, sem gastar IA; vincular usa a pasta existente', async () => {
+    const id = await fichaCom();
+    const existente = pastaExistente('TESTE 見本');
+    const r = await enviar('ana', id);
+    assert.equal(r.status, 409);
+    assert.match(r.erro, /mesmo cliente/);
+    assert.deepEqual(r.pasta_existente.map((p) => [p.id, p.onde]), [[existente, 'Processos']]);
+    assert.equal(ia.pedidos, 0);
+    assert.equal(sbf.db.tabelas.acomp_ficha_arquivo.length, 0);
+
+    fila.push(zairyu());
+    const v = await enviar('ana', id, { pasta: { acao: 'vincular', id: existente } });
+    assert.equal(v.pasta.id, existente);
+    assert.equal(v.pasta.criada, false);
+    assert.deepEqual(g.arquivos[v.arquivo.drive_file_id].parents, [existente]);
+  });
+
+  test('acha também dentro das pastas de status', async () => {
+    const id = await fichaCom();
+    const status = pastaExistente('0.0 JIZEN APROVADO');
+    const dentro = pastaExistente('TESTE 見本', status);
+    pastaExistente('TESTE 見本', 'outra-pasta-qualquer');   // fora de Processos: não conta
+    const r = await enviar('ana', id);
+    assert.deepEqual(r.pasta_existente.map((p) => [p.id, p.onde]), [[dentro, '0.0 JIZEN APROVADO']]);
+  });
+
+  test('"é outro cliente": cria NOME (2); vincular a pasta errada é recusado', async () => {
+    const id = await fichaCom();
+    pastaExistente('TESTE 見本');
+    assert.equal((await enviar('ana', id, { pasta: { acao: 'vincular', id: 'qualquer' } })).status, 422);
+    fila.push(zairyu());
+    const r = await enviar('ana', id, { pasta: { acao: 'nova' } });
+    assert.equal(r.pasta.nome, 'TESTE 見本 (2)');
+  });
+
+  test('nome com aspas e barra não quebra a busca no Drive', async () => {
+    const id = await fichaCom('ana', "d'ávila \\ teste");
+    const existente = pastaExistente("D'ÁVILA TESTE");
+    const r = await enviar('ana', id);
+    assert.equal(r.status, 409, r.erro);
+    assert.deepEqual(r.pasta_existente.map((p) => p.id), [existente]);
+  });
+});
+
+describe('マイナンバー', () => {
+  test('arquivo com マイナンバー é descartado: não vai para o Drive', async () => {
+    const id = await fichaCom();
+    fila.push(leitura('Gensen', {
+      tem_my_number: true,
+      campos: [{ campo: 'renda_gensen', valor: 4850000, confianca: 'alta', trecho_origem: '支払金額' }],
+    }));
+    const r = await enviar('ana', id, { arquivo: foto(PDF, 'application/pdf') });
+    assert.equal(r.status, 200);
+    assert.equal(r.arquivo.status, 'bloqueado');
+    assert.match(r.arquivo.erro, /マイナンバー/);
+    assert.equal(r.arquivo.drive_file_id, null);
+    assert.equal(r.arquivo.nome_arquivo, '');
+    assert.equal(r.arquivo.link, null);
+    assert.deepEqual(r.arquivo.extracao, { codigo: 'Gensen', lado: null, bloqueio: 'my_number' }, 'nada do que foi lido fica');
+    assert.equal(doDrive().length, 0);
+  });
+});
+
+describe('falhas', () => {
+  test('IA falhou: status erro, nada no Drive', async () => {
+    const id = await fichaCom();
+    fila.push(Object.assign(new Error('overloaded'), { status: 529 }));
+    const r = await enviar('ana', id);
+    assert.equal(r.status, 200);
+    assert.equal(r.arquivo.status, 'erro');
+    assert.match(r.arquivo.erro, /sobrecarregada/);
+    assert.equal(doDrive().length, 0);
+  });
+
+  test('Drive falhou 3 vezes: erro e o nome fica livre; 1 falha só: tenta de novo e passa', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    await enviar('ana', id);   // cria a pasta
+    g.falhar.upload = [503, 503, 503];
+    fila.push(zairyu('Verso'));
+    const r = await enviar('ana', id);
+    assert.equal(r.arquivo.status, 'erro');
+    assert.match(r.arquivo.erro, /Drive/);
+    assert.equal(r.arquivo.nome_arquivo, '');
+    assert.equal(r.arquivo.extracao.codigo, 'ZairyuCard', 'a leitura fica guardada');
+
+    g.falhar.upload = [503];
+    fila.push(zairyu('Verso'));
+    const r2 = await enviar('ana', id);
+    assert.equal(r2.arquivo.status, 'extraido');
+    assert.equal(r2.arquivo.nome_arquivo, '01_REQ_ZairyuCard_Verso.jpg');
+  });
+
+  test('limite de 60 por dia, contado no dia do Japão', async () => {
+    const id = await fichaCom();
+    const { inicioDoDiaJST } = await import('../api/painel.mjs');
+    assert.equal(inicioDoDiaJST(Date.parse('2026-11-27T14:59:00Z')), '2026-11-26T15:00:00.000Z');
+    assert.equal(inicioDoDiaJST(Date.parse('2026-11-27T15:00:00Z')), '2026-11-27T15:00:00.000Z');
+    const ontem = new Date(Date.parse(inicioDoDiaJST()) - 60_000).toISOString();
+    for (let i = 0; i < 59; i += 1) {
+      sbf.db.tabelas.acomp_ficha_arquivo.push({ id: `h${i}`, ficha_id: id, enviado_por: U.ana, criado_em: new Date().toISOString(), nome_arquivo: '' });
+    }
+    sbf.db.tabelas.acomp_ficha_arquivo.push({ id: 'ontem', ficha_id: id, enviado_por: U.ana, criado_em: ontem, nome_arquivo: '' });
+    fila.push(zairyu());
+    assert.equal((await enviar('ana', id)).status, 200, 'o 60º passa');
+    const r = await enviar('ana', id);
+    assert.equal(r.status, 429);
+    assert.match(r.erro, /60/);
+    fila.push(zairyu());
+    assert.equal((await enviar('admin', id)).status, 200, 'o limite é de cada um');
+  });
+});
+
+describe('apagar documento', () => {
+  test('vai para a lixeira do Drive e some da lista; precisa confirmar; outro corretor não', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    const { arquivo } = await enviar('ana', id);
+    assert.equal((await post('ana', 'apagar_documento', { id: arquivo.id })).status, 422);
+    assert.equal((await post('bia', 'apagar_documento', { id: arquivo.id, confirmacao: 'apagar' })).status, 404);
+    const r = await post('ana', 'apagar_documento', { id: arquivo.id, confirmacao: 'apagar' });
+    assert.equal(r.status, 200);
+    assert.equal(g.arquivos[arquivo.drive_file_id].trashed, true, 'lixeira, não exclusão');
+    assert.equal((await get('ana', 'documentos', { ficha_id: id })).arquivos.length, 0);
+  });
+
+  test('apagar a ficha leva os registros junto (o Drive fica com a equipe)', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    await enviar('ana', id);
+    assert.equal((await post('admin', 'apagar_ficha', { id, confirmacao: 'apagar' })).status, 200);
+    assert.equal(sbf.db.tabelas.acomp_ficha_arquivo.length, 0);
+    assert.equal(doDrive().length, 1);
+  });
+});
+
+describe('log', () => {
+  test('só id, status e tokens — nada do documento', async () => {
+    const id = await fichaCom();
+    fila.push(leitura('Gensen', {
+      pessoa_nome_lido: 'NOME SECRETO',
+      campos: [{ campo: 'renda_gensen', valor: 4850000, confianca: 'alta', trecho_origem: '支払金額 4,850,000' },
+        { campo: 'empresa', valor: 'EMPRESA SECRETA', confianca: 'alta', trecho_origem: null }],
+    }));
+    fila.push(Object.assign(new Error('boom'), { status: 500 }));
+    await enviar('ana', id, { arquivo: foto(PDF, 'application/pdf') });
+    await enviar('ana', id);
+    const tudo = logs.join('\n');
+    assert.ok(logs.length >= 2, 'houve log');
+    assert.doesNotMatch(tudo, /SECRET|4850000|4,850,000|ficticio|base64/);
+    assert.doesNotMatch(tudo, new RegExp(JPEG.toString('base64').slice(0, 12).replace(/[+/]/g, '.')));
+  });
+});

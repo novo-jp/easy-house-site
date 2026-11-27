@@ -1,0 +1,11 @@
+{
+  "name": "easy-house-site",
+  "private": true,
+  "description": "Site easyhouse.homes (estático) + funções da Vercel em api/. Dependências só das funções.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0"
+  }
+}
