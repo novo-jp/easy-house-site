@@ -11,7 +11,7 @@ import Anthropic from '@anthropic-ai/sdk';
 
 import {
   lerDocumento, normalizar, nomeArquivo, limparNumeros, valorDoCampo, conteudoBate, soAscii,
-  definirClienteIA, iaConfigurada, ESQUEMA, INSTRUCOES, CODIGOS, CAMPOS_DO_CODIGO, MODELO_PADRAO,
+  definirClienteIA, iaConfigurada, hojeJST, ESQUEMA, INSTRUCOES, CODIGOS, CAMPOS_DO_CODIGO, MODELO_PADRAO,
 } from '../lib/documentos-ia.mjs';
 
 const JPEG = Buffer.from([0xFF, 0xD8, 0xFF, 0xE0, 1, 2, 3, 4]);
@@ -69,6 +69,7 @@ describe('pedido à Anthropic', () => {
     assert.equal(arquivo.source.media_type, 'image/jpeg');
     assert.equal(Buffer.from(arquivo.source.data, 'base64').equals(JPEG), true);
     assert.match(texto.text, /requerente/);
+    assert.match(texto.text, /^Hoje é \d{4}-\d{2}-\d{2} \(Japão\)/);
     assert.deepEqual(r.uso, { entrada: 1800, cache_leitura: 1500, cache_escrita: 0, saida: 420 });
     assert.equal(r.extracao.codigo, 'ZairyuCard');
 
@@ -76,6 +77,12 @@ describe('pedido à Anthropic', () => {
     assert.equal(ia.pedidos[1].model, 'claude-opus-5-5');
     assert.equal(ia.pedidos[1].messages[0].content[0].type, 'document');
     assert.match(ia.pedidos[1].messages[0].content[1].text, /co-devedor/);
+  });
+
+  test('a data de hoje vai no dia do Japão', async () => {
+    const ia = iaFalsa({ json: respostaZairyu });
+    await lerDocumento({ bytes: JPEG, mime: 'image/jpeg', env: {}, agoraMs: Date.parse('2026-11-27T15:30:00Z') });
+    assert.match(ia.pedidos[0].messages[0].content[1].text, /Hoje é 2026-11-28/);
   });
 
   test('o pedido não leva nada do cliente além do arquivo', async () => {
