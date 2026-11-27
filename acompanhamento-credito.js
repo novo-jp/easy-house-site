@@ -68,7 +68,7 @@ export function iniciar(ctx) {
   pronto ||= new Promise((ok) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/acompanhamento-credito.css?v=3';
+    link.href = '/acompanhamento-credito.css?v=4';
     link.onload = link.onerror = () => ok();
     document.head.append(link);
   });
@@ -325,8 +325,8 @@ let modDocs = null;
 function abaDocumentos() {
   const f = S.f;
   const caixa = h('div', {}, h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando…')));
-  modDocs ||= import('/acompanhamento-documentos.js?v=1').then((m) => {
-    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora });
+  modDocs ||= import('/acompanhamento-documentos.js?v=2').then((m) => {
+    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha });
     return m;
   });
   modDocs.then((m) => { if (S.f === f && S.aba === 'documentos') caixa.replaceChildren(m.aba(f)); })
@@ -336,6 +336,28 @@ function abaDocumentos() {
         h('p', { class: 'cred-alerta cred-alerta--erro' }, 'Não consegui carregar a aba Documentos. Confira a internet e abra a aba de novo.')));
     });
   return caixa;
+}
+
+/**
+ * A tela de revisão da aba Documentos aplica pelo mesmo caminho de sempre:
+ * muda S.f, marca as partes e grava com salvarAgora (versão, conflito e
+ * nova tentativa incluídos). `mudar(ficha)` devolve as partes que mexeu.
+ * Devolve { salvo } — false quando a gravação ficou para a nova tentativa.
+ */
+async function aplicarNaFicha(id, mudar) {
+  if (!S.f || S.f.id !== id) throw new Error('Esta ficha não está mais aberta. Abra de novo e revise.');
+  if (S.conflito) throw new Error('A ficha foi alterada em outra tela. Recarregue antes de aplicar.');
+  await salvarAgora();   // o que já estava por gravar vai antes, com a versão certa
+  const partes = mudar(S.f);
+  if (!partes.length) return { salvo: true };
+  if (partes.includes('ficha')) {
+    S.f.nome = S.f.ficha.nome || '';
+    if (S.el.titulo) S.el.titulo.textContent = S.f.ficha.nome || 'Novo cliente';
+  }
+  for (const p of partes) marcar(p);
+  await salvarAgora();
+  if (S.conflito) throw new Error('A ficha foi alterada em outra tela — o que você aplicou agora não foi salvo. Recarregue e aplique de novo.');
+  return { salvo: !S.sujo.size };
 }
 
 // ── campos ───────────────────────────────────────────────────────────────────

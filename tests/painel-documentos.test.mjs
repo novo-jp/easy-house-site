@@ -147,7 +147,7 @@ describe('quem pode', () => {
       ['POST', 'enviar_documento', { ficha_id: id, pessoa: 'REQ', arquivo: foto() }],
       ['POST', 'apagar_documento', { id, confirmacao: 'apagar' }],
       ['POST', 'corrigir_documento', { id, detalhe: 'Verso' }], ['POST', 'reprocessar_documento', { id }],
-      ['GET', 'miniaturas', { ficha_id: id }],
+      ['GET', 'miniaturas', { ficha_id: id }], ['POST', 'marcar_aplicados', { ficha_id: id, ids: [id] }],
     ]) {
       assert.equal((await chamar('cliente', metodo, acao, dados)).status, 403, `cliente em ${acao}`);
       assert.equal((await chamar(null, metodo, acao, dados)).status, 401, `visitante em ${acao}`);
@@ -574,6 +574,24 @@ describe('reprocessar documento', () => {
     assert.equal(sumiu.status, 409);
     assert.match(sumiu.erro, /não está mais no Drive/);
     assert.equal((await post('bia', 'reprocessar_documento', { id: arquivo.id })).status, 404);
+  });
+});
+
+describe('marcar aplicados', () => {
+  test('só documentos lidos desta ficha; outro corretor não; erro/bloqueado não mudam', async () => {
+    const id = await fichaCom();
+    const outra = await fichaCom('ana', 'Outra 見本');
+    fila.push(zairyu(), Object.assign(new Error('x'), { status: 529 }), zairyu('Verso'));
+    const a = (await enviar('ana', id)).arquivo;
+    const b = (await enviar('ana', id)).arquivo;        // erro
+    const c = (await enviar('ana', outra)).arquivo;     // de outra ficha
+    assert.equal((await post('bia', 'marcar_aplicados', { ficha_id: id, ids: [a.id] })).status, 404);
+    assert.equal((await post('ana', 'marcar_aplicados', { ficha_id: id, ids: [] })).status, 422);
+    assert.equal((await post('ana', 'marcar_aplicados', { ficha_id: id, ids: ['x'] })).status, 400);
+    const r = await post('ana', 'marcar_aplicados', { ficha_id: id, ids: [a.id, b.id, c.id] });
+    assert.deepEqual(r.aplicados, [a.id]);
+    const st = Object.fromEntries(sbf.db.tabelas.acomp_ficha_arquivo.map((x) => [x.id, x.status]));
+    assert.deepEqual([st[a.id], st[b.id], st[c.id]], ['aplicado', 'erro', 'extraido']);
   });
 });
 

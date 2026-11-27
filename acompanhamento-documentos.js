@@ -17,10 +17,11 @@
  * Nada daqui aplica dado na ficha — isso é a tela de revisão (etapa 5).
  */
 
-import * as K from '/lib/documentos-checklist.mjs?v=1';
+import * as K from '/lib/documentos-checklist.mjs';
+import * as R from '/lib/documentos-revisao.mjs';
 import * as L from '/lib/acompanhamento-credito.mjs?v=2';
 
-let h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora;
+let h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha;
 
 const CONSENTIMENTO = 'O cliente autorizou o uso dos documentos para análise de financiamento, incluindo leitura por IA da '
   + 'Anthropic nos Estados Unidos e armazenamento no Google Drive da EASY HOUSE.';
@@ -46,7 +47,7 @@ const nomePessoa = (sigla, f) => (sigla === 'CO'
 
 /** Recebe do acompanhamento-credito.js o que o painel já tem. */
 export function iniciar(ctx) {
-  ({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora } = ctx);
+  ({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha } = ctx);
 }
 
 // ── estado por ficha ─────────────────────────────────────────────────────────
@@ -64,7 +65,9 @@ function estadoDa(id) {
       id, ficha: () => null, raiz: null, dados: null, erroCarga: null, carregando: null,
       minis: {}, previas: new Map(), locais: new Map(), abertos: new Set(),
       fila: [], ativos: 0, pausada: false, decisaoPasta: null, preparo: Promise.resolve(),
-      pessoa: 'REQ', seq: 0, mudou: 0,
+      pessoa: 'REQ', seq: 0, mudou: 0, modo: 'lista', rev: null,
+      // bônus e meses escolhidos na revisão: valem até fechar a página
+      opcRenda: { REQ: { incluirBonus: [], descartar: [] }, CO: { incluirBonus: [], descartar: [] } },
     };
     fichas.set(id, E);
     // memória: guarda só as últimas fichas abertas (as fotos preparadas pesam)
@@ -139,7 +142,8 @@ function pintar(E) {
     E.raiz.replaceChildren(h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando os documentos…')));
     return;
   }
-  E.raiz.replaceChildren(cartaoChecklist(E, f), cartaoEnvio(E, f), cartaoArquivos(E, f));
+  if (E.modo === 'revisao') { E.raiz.replaceChildren(...telaRevisao(E, f)); return; }
+  E.raiz.replaceChildren(cartaoChecklist(E, f), cartaoPropostas(E, f), cartaoEnvio(E, f), cartaoArquivos(E, f));
 }
 
 function cartaoChecklist(E, f) {
@@ -351,6 +355,300 @@ function trocarLinha(E, linha) {
   E.mudou += 1;
   const i = E.dados.arquivos.findIndex((x) => x.id === linha.id);
   if (i >= 0) E.dados.arquivos[i] = linha; else E.dados.arquivos.push(linha);
+}
+
+// ── revisão e aplicação na ficha ─────────────────────────────────────────────
+//
+// A proposta sai de lib/documentos-revisao.mjs. Aqui: a tabela campo | na
+// ficha | proposto | confiança | documento, as escolhas do corretor, o
+// cálculo da renda aberto e o botão que aplica pelo salvamento da ficha.
+
+/** Chamada no alto da aba: quantas propostas há e o botão para revisar. */
+function cartaoPropostas(E, f) {
+  const lidos = E.dados.arquivos.filter((a) => ['extraido', 'aplicado'].includes(a.status));
+  if (!lidos.length) return null;
+  const n = R.contarPropostas(R.propostasDaFicha(E.dados.arquivos, f, { opcoesPorPessoa: E.opcRenda }));
+  const coInativo = !f.codevedor?.ativo && lidos.some((a) => a.pessoa === 'CO');
+  let texto = 'Nada novo para a ficha: o que foi lido já está nela.';
+  if (n.total) {
+    texto = [n.novas ? `${n.novas} pronta${n.novas > 1 ? 's' : ''} para aplicar` : null,
+      n.revisar ? `${n.revisar} para conferir` : null].filter(Boolean).join(' · ');
+  }
+  return h('section', { class: 'cartao doc-chamada' },
+    h('div', {},
+      h('h2', { class: 'cred-h', style: 'margin:0 0 4px' }, 'Propostas para a ficha', h('small', { class: 'cred-jp' }, '読み取り結果の反映')),
+      h('p', { class: 'mudo pequeno', style: 'margin:0' }, texto),
+      coInativo ? h('p', { class: 'cred-alerta cred-alerta--aviso', style: 'margin-top:8px' },
+        'Há documentos do co-devedor, mas ele não está ativo na aba Co-devedor: ative para revisar os dados dele.') : null),
+    h('button', { class: `btn ${n.total ? 'btn--ouro' : ''}`, type: 'button', onclick: () => abrirRevisao(E) }, 'Revisar e aplicar'));
+}
+
+function abrirRevisao(E) {
+  E.modo = 'revisao';
+  E.rev = { opc: E.opcRenda, escolhas: new Map(), propostas: [] };
+  recalcular(E);
+  pintar(E);
+  E.raiz.scrollIntoView({ block: 'start' });
+}
+
+function fecharRevisao(E) {
+  E.modo = 'lista';
+  E.rev = null;
+  pintar(E);
+}
+
+/** Refaz a proposta (bônus/mês mudaram) e devolve as escolhas já feitas. */
+function recalcular(E) {
+  const f = E.ficha();
+  E.rev.propostas = R.propostasDaFicha(E.dados.arquivos, f, { opcoesPorPessoa: E.rev.opc });
+  for (const p of E.rev.propostas) {
+    for (const l of [...p.linhas, ...(p.renda.linha ? [p.renda.linha] : []), ...p.emprestimos]) {
+      const salvo = E.rev.escolhas.get(`${p.pessoa}:${l.k}`);
+      if (!salvo) continue;
+      l.marcado = salvo.marcado;
+      if ('escolha' in salvo && salvo.escolha !== undefined && l.opcoes?.[salvo.escolha]) l.escolha = salvo.escolha;
+    }
+  }
+}
+
+const guardar = (E, p, l) => E.rev.escolhas.set(`${p.pessoa}:${l.k}`, { marcado: l.marcado, escolha: l.escolha });
+
+function valorFicha(campo, v) {
+  if (v === null || v === undefined || v === '') return '—';
+  if (campo === 'renda_anual' && typeof v === 'object') {
+    const base = (L.BASE_RENDA.find((b) => b[0] === v.renda_obs) || [null, ''])[1];
+    return `¥${Number(v.renda_anual).toLocaleString('ja-JP')}${base && v.renda_obs ? ` · ${base}` : ''}`;
+  }
+  if (campo === 'permanente') return (L.PERMANENTE.find((c) => c[0] === v) || [v, v])[1];
+  if (campo === 'contrato_tipo') return (L.CONTRATOS.find((c) => c[0] === v) || [v, v])[1];
+  if (campo === 'carteira') return (L.SIM_NAO.find((c) => c[0] === v) || [v, v])[1];
+  return String(v);
+}
+
+function linkDoc(E, o) {
+  const a = E.dados.arquivos.find((x) => x.id === o.id);
+  const nome = o.nome_arquivo || K.TIPOS[o.codigo] || 'documento';
+  return a?.link ? h('a', { href: a.link, target: '_blank', rel: 'noopener', class: 'doc-rev__doc', title: nome }, nome)
+    : h('span', { class: 'doc-rev__doc', title: nome }, nome);
+}
+
+const selo = (c) => h('span', { class: `doc-conf doc-conf--${c}` }, CONFIANCA[c] || c);
+
+function contarMarcados(E) {
+  let n = 0;
+  for (const p of E.rev.propostas) {
+    for (const l of p.linhas) if (l.marcado && l.escolha !== null && l.estado !== 'igual') n += 1;
+    if (p.renda.linha?.marcado && p.renda.linha.estado !== 'igual') n += 1;
+    for (const e of p.emprestimos) if (e.marcado) n += 1;
+  }
+  return n;
+}
+
+function telaRevisao(E, f) {
+  const botao = h('button', { class: 'btn btn--ouro', type: 'button' });
+  const atualizarBotao = () => {
+    const n = contarMarcados(E);
+    botao.textContent = n ? `Aplicar ${n} na ficha` : 'Nada marcado';
+    botao.disabled = !n;
+  };
+  botao.onclick = () => aplicar(E, botao);
+  const topo = h('section', { class: 'cartao' },
+    h('button', { class: 'link doc-voltar', type: 'button', onclick: () => fecharRevisao(E) }, '← Voltar aos arquivos'),
+    h('h2', { class: 'cred-h', style: 'margin:8px 0 6px' }, 'Revisar e aplicar na ficha', h('small', { class: 'cred-jp' }, '確認・反映')),
+    h('p', { class: 'mudo pequeno', style: 'margin:0' },
+      'Nada vai para a ficha sem você clicar em Aplicar. Já vem marcado só o campo vazio na ficha com leitura de confiança alta. ',
+      h('span', { class: 'doc-rev__amostra' }, 'Amarelo'),
+      ' = confira: a ficha já tem outro valor, a leitura é incerta ou os documentos discordam.'));
+
+  const secoes = E.rev.propostas.map((p) => secaoPessoa(E, f, p, atualizarBotao));
+  const rodape = h('div', { class: 'doc-rev__rodape' },
+    h('button', { class: 'btn', type: 'button', onclick: () => fecharRevisao(E) }, 'Cancelar'), botao);
+  atualizarBotao();
+  return [topo, ...secoes, rodape];
+}
+
+function secaoPessoa(E, f, p, atualizarBotao) {
+  const pendentes = p.linhas.filter((l) => l.estado !== 'igual');
+  const iguais = p.linhas.filter((l) => l.estado === 'igual');
+  const renda = p.renda.linha;
+  if (renda && renda.estado === 'igual') iguais.push(renda);
+  const linhasTabela = [...pendentes, ...(renda && renda.estado !== 'igual' ? [renda] : [])];
+
+  const tabela = linhasTabela.length ? h('div', { class: 'doc-rev__rolagem' }, h('table', { class: 'doc-rev' },
+    h('thead', {}, h('tr', {}, h('th', { class: 'doc-rev__ck' }, h('span', { class: 'doc-sr' }, 'Aplicar')),
+      h('th', {}, 'Campo'), h('th', {}, 'Na ficha'), h('th', {}, 'Proposto'), h('th', {}, 'Confiança'), h('th', {}, 'Documento'))),
+    h('tbody', {}, linhasTabela.map((l) => linhaRevisao(E, p, l, atualizarBotao)))))
+    : h('p', { class: 'mudo pequeno', style: 'margin:0' }, 'Nenhum campo novo ou diferente para esta pessoa.');
+
+  return h('section', { class: 'cartao' },
+    h('h3', { class: 'doc-ck-pessoa', style: 'margin-top:0' }, nomePessoa(p.pessoa, f), p.haken ? h('small', {}, '派遣') : null),
+    tabela,
+    blocoRenda(E, p),
+    blocoEmprestimos(E, p, atualizarBotao),
+    iguais.length ? h('details', { class: 'doc-lido', style: 'margin-top:12px' },
+      h('summary', {}, `Já iguais na ficha (${iguais.length})`),
+      h('ul', { class: 'doc-rev__iguais' }, iguais.map((l) => h('li', {},
+        h('span', {}, l.rotulo[0], l.nota ? h('small', { class: 'doc-rev__nota' }, l.nota) : null),
+        h('strong', {}, valorFicha(l.campo, l.atual ?? l.opcoes[l.escolha ?? 0].valor)))))) : null);
+}
+
+function linhaRevisao(E, p, l, atualizarBotao) {
+  const conflito = l.estado === 'conflito';
+  const ck = h('input', { type: 'checkbox', checked: l.marcado, disabled: conflito && l.escolha === null,
+    'aria-label': `Aplicar ${l.rotulo[0]}` });
+  ck.onchange = () => { l.marcado = ck.checked; guardar(E, p, l); atualizarBotao(); };
+
+  let proposto;
+  if (conflito) {
+    proposto = h('div', { class: 'doc-rev__opcoes' }, h('span', { class: 'doc-rev__nota' }, 'Os documentos discordam — escolha:'),
+      l.opcoes.map((o, i) => h('label', { class: 'doc-rev__opcao' },
+        h('input', { type: 'radio', name: `rev-${E.id}-${p.pessoa}-${l.k}`, checked: l.escolha === i,
+          onchange: () => {
+            l.escolha = i; l.marcado = true; ck.disabled = false; ck.checked = true; guardar(E, p, l);
+            acoplarCep(E, p, l, o);
+            atualizarBotao();
+          } }),
+        h('span', {}, h('strong', {}, valorFicha(l.campo, o.valor)), ' ', selo(o.confianca), h('br', {}),
+          h('small', {}, o.origens.map((x) => K.TIPOS[x.codigo] || x.codigo).join(', '))))));
+  } else {
+    const o = l.opcoes[0];
+    proposto = h('div', {}, h('strong', {}, valorFicha(l.campo, o.valor)),
+      o.trecho ? h('small', { class: 'cred-pt' }, o.trecho) : null);
+  }
+  const origens = conflito ? l.opcoes.flatMap((o) => o.origens) : l.opcoes[0].origens;
+  return h('tr', { class: `doc-rev__linha${l.destaque ? ' doc-rev--destaque' : ''}` },
+    h('td', { class: 'doc-rev__ck' }, ck),
+    h('td', { 'data-rotulo': 'Campo' }, h('span', { class: 'doc-rev__campo' }, l.rotulo[0]), h('small', { class: 'cred-jp' }, l.rotulo[1]),
+      l.nota ? h('small', { class: 'doc-rev__nota' }, l.nota) : null),
+    h('td', { 'data-rotulo': 'Na ficha', class: l.atual === null ? 'mudo' : '' },
+      l.atual === null ? 'vazio' : valorFicha(l.campo, l.atual)),
+    h('td', { 'data-rotulo': 'Proposto' }, proposto),
+    h('td', { 'data-rotulo': 'Confiança' }, conflito ? '—' : selo(l.opcoes[0].confianca)),
+    h('td', { 'data-rotulo': 'Documento' }, origens.map((o) => linkDoc(E, o))));
+}
+
+/** Escolheu o endereço de um documento: o CEP vem do mesmo, se ele tiver. */
+function acoplarCep(E, p, l, opcao) {
+  if (l.campo !== 'endereco') return;
+  const cep = p.linhas.find((x) => x.campo === 'cep' && x.estado === 'conflito');
+  if (!cep) return;
+  const codigos = new Set(opcao.origens.map((o) => o.codigo));
+  const i = cep.opcoes.findIndex((o) => o.origens.some((x) => codigos.has(x.codigo)));
+  if (i < 0) return;
+  cep.escolha = i; cep.marcado = true; guardar(E, p, cep);
+  pintar(E);
+}
+
+function blocoRenda(E, p) {
+  const r = p.renda.resultado;
+  if (!r || (!r.regra && !r.calculo && !r.referencia && !r.alertas.length)) return null;
+  const opc = E.rev.opc[p.pessoa];
+  const docPorNome = (nome) => E.dados.arquivos.find((a) => a.nome_arquivo === nome);
+  const yen = (v) => (v === null || v === undefined ? '—' : `¥${Number(v).toLocaleString('ja-JP')}`);
+  const mudar = (fn) => { fn(); recalcular(E); pintar(E); };
+
+  let meses = null;
+  if (r.calculo) {
+    const usados = r.calculo.meses.map((m) => {
+      const d = docPorNome(m.documento);
+      const ck = h('input', { type: 'checkbox', checked: true, 'aria-label': `Usar ${m.ano_mes}` });
+      ck.onchange = () => mudar(() => {
+        if (m.bonus) opc.incluirBonus = opc.incluirBonus.filter((x) => x !== d?.id);
+        else opc.descartar = [...new Set([...opc.descartar, m.ano_mes])];
+      });
+      return h('tr', {}, h('td', {}, ck), h('td', {}, m.ano_mes, m.bonus ? ' (bônus)' : ''),
+        h('td', { class: 'num' }, yen(m.total_bruto)), h('td', { class: 'num' }, m.bonus ? '—' : m.transporte === null ? 'não lido' : yen(m.transporte)),
+        h('td', { class: 'num' }, h('strong', {}, yen(m.base))));
+    });
+    const fora = r.calculo.descartados.map((m) => {
+      const d = docPorNome(m.documento);
+      let ck = null;
+      if (/^bônus/.test(m.motivo) && d) {
+        ck = h('input', { type: 'checkbox', 'aria-label': `Somar o bônus de ${m.ano_mes}` });
+        ck.onchange = () => mudar(() => { opc.incluirBonus = [...new Set([...opc.incluirBonus, d.id])]; });
+      } else if (/tirado da conta/.test(m.motivo)) {
+        ck = h('input', { type: 'checkbox', 'aria-label': `Voltar ${m.ano_mes} para a conta` });
+        ck.onchange = () => mudar(() => { opc.descartar = opc.descartar.filter((x) => x !== m.ano_mes); });
+      }
+      return h('tr', { class: 'doc-rev__fora' }, h('td', {}, ck), h('td', {}, m.ano_mes || '—'),
+        h('td', { colspan: 3 }, h('small', {}, `fora da conta: ${m.motivo}`)));
+    });
+    meses = h('div', { class: 'doc-rev__rolagem' }, h('table', { class: 'cred-tabela doc-rev__meses' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Usar'), h('th', {}, 'Mês'), h('th', { class: 'num' }, '総支給額'),
+        h('th', { class: 'num' }, '通勤手当'), h('th', { class: 'num' }, 'Base'))),
+      h('tbody', {}, usados, fora)));
+  }
+
+  return h('details', { class: 'doc-rev__renda', open: true },
+    h('summary', {}, 'Cálculo da renda', r.renda_anual !== null ? h('strong', {}, ` — ${yen(r.renda_anual)}`) : ' — sem resultado'),
+    r.alertas.map(([t, m]) => h('p', { class: `cred-alerta cred-alerta--${t === 'erro' ? 'erro' : 'aviso'}` }, m)),
+    r.explicacao.length ? h('ul', { class: 'doc-rev__explica' }, r.explicacao.map((x) => h('li', {}, x))) : null,
+    meses,
+    r.calculo ? h('p', { class: 'mudo pequeno', style: 'margin:6px 0 0' },
+      'Desmarque um mês para tirá-lo da média. Bônus (賞与) só entra se você marcar.') : null,
+    r.referencia ? h('p', { class: 'mudo pequeno' },
+      `源泉徴収票 de ${r.referencia.ano}: ${yen(r.referencia.valor)} — só referência (${r.referencia.motivo}).`) : null);
+}
+
+function blocoEmprestimos(E, p, atualizarBotao) {
+  if (!p.emprestimos.length) return null;
+  const yen = (v) => (v === '' || v === null || v === undefined ? '—' : `¥${Number(v).toLocaleString('ja-JP')}`);
+  return h('div', { class: 'doc-rev__emp' },
+    h('h4', {}, 'Empréstimos — linhas novas na ficha'),
+    h('p', { class: 'mudo pequeno', style: 'margin:0 0 8px' }, '"Quitar?" fica vazio: decida com o cliente na aba da ficha.'),
+    h('div', { class: 'doc-rev__rolagem' }, h('table', { class: 'doc-rev' },
+      h('thead', {}, h('tr', {}, h('th', { class: 'doc-rev__ck' }, h('span', { class: 'doc-sr' }, 'Aplicar')),
+        h('th', {}, 'Credor'), h('th', {}, 'Finalidade'), h('th', {}, 'Início'), h('th', { class: 'num' }, 'Valor'),
+        h('th', { class: 'num' }, 'Parcela'), h('th', { class: 'num' }, 'Saldo'), h('th', {}, 'Documento'))),
+      h('tbody', {}, p.emprestimos.map((e) => {
+        const ck = h('input', { type: 'checkbox', checked: e.marcado, 'aria-label': `Aplicar ${e.linha.tipo}` });
+        ck.onchange = () => { e.marcado = ck.checked; guardar(E, p, e); atualizarBotao(); };
+        return h('tr', { class: `doc-rev__linha${e.destaque ? ' doc-rev--destaque' : ''}` },
+          h('td', { class: 'doc-rev__ck' }, ck),
+          h('td', { 'data-rotulo': 'Credor' }, h('strong', {}, e.linha.tipo), ' ', selo(e.confianca),
+            e.avisos.map((a) => h('small', { class: 'doc-rev__nota' }, a))),
+          h('td', { 'data-rotulo': 'Finalidade' }, e.linha.finalidade || '—'),
+          h('td', { 'data-rotulo': 'Início' }, e.linha.data || '—'),
+          h('td', { 'data-rotulo': 'Valor', class: 'num' }, yen(e.linha.valor)),
+          h('td', { 'data-rotulo': 'Parcela', class: 'num' }, yen(e.linha.parcela)),
+          h('td', { 'data-rotulo': 'Saldo', class: 'num' }, yen(e.linha.saldo)),
+          h('td', { 'data-rotulo': 'Documento' }, e.origens.map((o) => linkDoc(E, o))));
+      })))));
+}
+
+async function aplicar(E, botao) {
+  const f = E.ficha();
+  const ids = new Set();
+  const itens = contarMarcados(E);
+  let campos = 0;
+  await acao(botao, async () => {
+    const { salvo } = await aplicarNaFicha(f.id, (F) => {
+      const partes = [];
+      for (const p of E.rev.propostas) {
+        const r = R.aplicarEscolhas(F[p.parte] || {}, p);
+        if (!r.campos.length) continue;
+        F[p.parte] = Object.assign(F[p.parte] || {}, r.pessoa);
+        partes.push(p.parte);
+        r.ids.forEach((id) => ids.add(id));
+        campos += r.campos.length;
+      }
+      return partes;
+    });
+    if (!campos) { avisar('Nada marcado para aplicar.', 'ok'); return; }
+    if (salvo && ids.size) {
+      // o status é só informação: se falhar, a ficha já está gravada
+      const r = await post('marcar_aplicados', { ficha_id: f.id, ids: [...ids] }).catch(() => null);
+      for (const id of r?.aplicados || []) {
+        const a = E.dados.arquivos.find((x) => x.id === id);
+        if (a) a.status = 'aplicado';
+      }
+      E.mudou += 1;
+    }
+    avisar(salvo
+      ? `Aplicado na ficha: ${itens} ${itens === 1 ? 'item' : 'itens'}.`
+      : 'Aplicado na ficha. A gravação falhou agora e vai tentar de novo sozinha — confira o "Salvo" no alto.', salvo ? 'ok' : 'erro');
+    fecharRevisao(E);
+  });
 }
 
 // ── diálogos ─────────────────────────────────────────────────────────────────

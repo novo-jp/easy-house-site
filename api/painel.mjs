@@ -1162,6 +1162,23 @@ async function reprocessarDocumento(perfil, b, req) {
   return { arquivo: comLink(novo) };
 }
 
+/**
+ * Depois que a ficha gravou o que o corretor aplicou na tela de revisão, os
+ * documentos de onde veio a proposta passam a "aplicado". Corpo: { ficha_id, ids }.
+ * Só muda o status — os valores entram na ficha pelo salvar_ficha de sempre.
+ */
+async function marcarAplicados(perfil, b) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id');
+  const ids = Array.isArray(b.ids) ? [...new Set(b.ids)] : [];
+  if (!ids.length || ids.length > 100) throw new Recusa(422, 'lista de documentos inválida');
+  ids.forEach((id) => exigirUuid(id, 'documento'));
+  const linhas = await sb(`acomp_ficha_arquivo?ficha_id=eq.${f.id}&id=in.(${ids.join(',')})&status=in.(extraido,aplicado)&select=id`, {
+    method: 'PATCH', prefer: 'return=representation', body: { status: 'aplicado', atualizado_em: agora() },
+  }).catch(semTabelaDocs);
+  console.log('[documentos] aplicados', { ficha: f.id, n: linhas.length, por: perfil.usuario });
+  return { aplicados: linhas.map((l) => l.id) };
+}
+
 /** Miniaturas dos arquivos da ficha, pelo servidor (o navegador não acessa o Drive). */
 async function miniaturasDaFicha(perfil, b, req) {
   const f = await exigirFicha(perfil, b.ficha_id, 'id');
@@ -1307,6 +1324,7 @@ const ACOES = {
   corrigir_documento: ['POST', 'equipe', corrigirDocumento],
   reprocessar_documento: ['POST', 'equipe', reprocessarDocumento],
   miniaturas:       ['GET',  'equipe', miniaturasDaFicha],
+  marcar_aplicados: ['POST', 'equipe', marcarAplicados],
 
   criar_processo:   ['POST', 'equipe', criarProcesso],
   editar_processo:  ['POST', 'equipe', editarProcesso],

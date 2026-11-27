@@ -177,6 +177,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/lib/documentos-revisao.mjs",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ],
   "functions": {
