@@ -22,7 +22,7 @@ import * as R from '/lib/documentos-revisao.mjs';
 import * as A from '/lib/documentos-alertas.mjs';
 import * as L from '/lib/acompanhamento-credito.mjs?v=2';
 
-let h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou;
+let h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou, gravarAntes;
 
 const CONSENTIMENTO = 'O cliente autorizou o uso dos documentos para análise de financiamento, incluindo leitura por IA da '
   + 'Anthropic nos Estados Unidos e armazenamento no Google Drive da EASY HOUSE.';
@@ -48,7 +48,7 @@ const nomePessoa = (sigla, f) => (sigla === 'CO'
 
 /** Recebe do acompanhamento-credito.js o que o painel já tem. */
 export function iniciar(ctx) {
-  ({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou } = ctx);
+  ({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou, gravarAntes } = ctx);
 }
 
 // ── estado por ficha ─────────────────────────────────────────────────────────
@@ -67,6 +67,7 @@ function estadoDa(id) {
       minis: {}, previas: new Map(), locais: new Map(), abertos: new Set(),
       fila: [], ativos: 0, pausada: false, decisaoPasta: null, preparo: Promise.resolve(),
       pessoa: 'REQ', seq: 0, mudou: 0, modo: 'lista', rev: null,
+      pdfs: {},   // PDFs gerados nesta sessão: { kojin, ficha, sim } → { link, nome, em, paginas, fora }
       // bônus e meses escolhidos na revisão: valem até fechar a página
       opcRenda: { REQ: { incluirBonus: [], descartar: [] }, CO: { incluirBonus: [], descartar: [] } },
     };
@@ -144,7 +145,9 @@ function pintar(E) {
     return;
   }
   if (E.modo === 'revisao') { E.raiz.replaceChildren(...telaRevisao(E, f)); return; }
-  E.raiz.replaceChildren(cartaoChecklist(E, f), cartaoAlertas(E, f), cartaoPropostas(E, f), cartaoEnvio(E, f), cartaoArquivos(E, f));
+  // replaceChildren escreve null como o texto "null": cartão vazio sai da lista.
+  E.raiz.replaceChildren(...[cartaoChecklist(E, f), cartaoAlertas(E, f), cartaoPropostas(E, f), cartaoEnvio(E, f), cartaoArquivos(E, f),
+    cartaoPdfs(E, f)].filter(Boolean));
 }
 
 function cartaoChecklist(E, f) {
@@ -824,6 +827,101 @@ function dialogoPasta(E, existentes) {
   });
 }
 
+// ── PDFs para o banco ────────────────────────────────────────────────────────
+//
+// Montados no servidor e salvos na pasta do cliente no Drive (mesmo nome →
+// versão nova do mesmo arquivo). O 個人書類.pdf junta os documentos lidos na
+// ordem de K.kojinShorui — a mesma lista que aparece aqui antes de gerar. A
+// ローン審査用シート e o 資金計画書 são as folhas de "Imprimir", em PDF.
+
+const IMPRESSOS = [
+  ['ficha', 'ローン審査用シート', 'A ficha do requerente (e a do co-devedor, se ativo), como em "Imprimir ficha".'],
+  ['sim', '資金計画書', 'O plano da aba Simulação, como em "Imprimir 資金計画書".'],
+];
+
+function cartaoPdfs(E, f) {
+  const consentiu = !!E.dados.consentimento;
+  const plano = K.kojinShorui(E.dados.arquivos, f);
+  const comCo = !!f.codevedor?.ativo;
+  const porPessoa = ['REQ', 'CO'].map((p) => [p, plano.folhas.filter((x) => x.pessoa === p)]).filter(([, l]) => l.length);
+
+  const gerar = h('button', { class: 'btn btn--ouro btn--mini', type: 'button', disabled: !consentiu || !plano.folhas.length }, 'Gerar 個人書類.pdf');
+  gerar.onclick = () => acao(gerar, async () => {
+    const r = await comPasta(E, (extra) => post('gerar_kojin_shorui', { ficha_id: E.id, ...extra }));
+    if (!r) return;
+    if (r.pasta) E.dados.pasta = r.pasta;
+    E.pdfs.kojin = { ...r.arquivo, em: new Date().toISOString(), paginas: r.paginas, problemas: r.problemas || [] };
+    avisar(`${r.arquivo.nome} ${r.arquivo.substituiu ? 'atualizado' : 'salvo'} no Drive — ${r.paginas} página${r.paginas > 1 ? 's' : ''}.`, 'ok');
+    pintar(E);
+  });
+
+  const kojin = h('div', { class: 'doc-pdf' },
+    h('div', { class: 'doc-pdf__cab' },
+      h('div', {}, h('strong', {}, '個人書類.pdf'),
+        h('div', { class: 'mudo pequeno' }, 'Os documentos lidos, na ordem do banco. Frente e verso de cada cartão na mesma página.')),
+      gerar),
+    plano.folhas.length
+      ? h('ol', { class: 'doc-pdf__ordem' }, porPessoa.map(([p, folhas]) => [
+        comCo ? h('li', { class: 'doc-pdf__pessoa' }, nomePessoa(p, f)) : null,
+        folhas.map((x) => h('li', {}, x.rotulo)),
+      ]))
+      : h('p', { class: 'mudo pequeno', style: 'margin:8px 0 0' }, 'Nenhum documento lido ainda: envie os documentos acima.'),
+    plano.fora.length ? h('details', { class: 'doc-pdf__fora' },
+      h('summary', {}, `Fica de fora (${plano.fora.length})`),
+      h('ul', {}, plano.fora.map((x) => h('li', {}, h('span', { class: 'doc-arq__nome' }, x.nome), ` — ${x.motivo}`)))) : null,
+    resultadoPdf(E.pdfs.kojin));
+
+  const impressos = IMPRESSOS.map(([tipo, titulo, explica]) => {
+    const b = h('button', { class: 'btn btn--mini', type: 'button', disabled: !consentiu }, 'Salvar no Drive');
+    b.onclick = () => acao(b, async () => {
+      await gravarAntes(E.id);   // o que está na tela vai antes para o banco de dados
+      const r = await comPasta(E, (extra) => post('salvar_impresso', { ficha_id: E.id, tipo, ...extra }));
+      if (!r) return;
+      if (r.pasta) E.dados.pasta = r.pasta;
+      E.pdfs[tipo] = { ...r.arquivo, em: new Date().toISOString() };
+      avisar(`${r.arquivo.nome} ${r.arquivo.substituiu ? 'atualizado' : 'salvo'} no Drive.`, 'ok');
+      pintar(E);
+    });
+    return h('div', { class: 'doc-pdf' },
+      h('div', { class: 'doc-pdf__cab' },
+        h('div', {}, h('strong', {}, `${titulo}.pdf`), h('div', { class: 'mudo pequeno' }, explica)),
+        b),
+      resultadoPdf(E.pdfs[tipo]));
+  });
+
+  return h('section', { class: 'cartao' },
+    h('h2', { class: 'cred-h' }, 'PDFs para o banco', h('small', { class: 'cred-jp' }, '提出用')),
+    h('p', { class: 'mudo pequeno', style: 'margin:0 0 4px' }, consentiu
+      ? 'Vão para a pasta do cliente no Drive. Gerar de novo atualiza o mesmo arquivo (o Drive guarda a versão anterior).'
+      : 'Registre o consentimento do cliente (em "Enviar documentos") para salvar PDFs no Drive.'),
+    kojin, impressos);
+}
+
+function resultadoPdf(r) {
+  if (!r) return null;
+  const hora = new Date(r.em).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  return h('div', { class: 'doc-pdf__feito', role: 'status' },
+    h('a', { href: r.link, target: '_blank', rel: 'noopener' }, `Abrir ${r.nome} ↗`),
+    h('span', { class: 'mudo pequeno' }, `${r.substituiu ? 'atualizado' : 'salvo'} às ${hora}${r.paginas ? ` · ${r.paginas} página${r.paginas > 1 ? 's' : ''}` : ''}`),
+    r.problemas?.length ? h('span', { class: 'doc-erro pequeno' },
+      `Não entraram (não abriram agora): ${r.problemas.map((x) => `${x.nome} — ${x.motivo}`).join('; ')}`) : null);
+}
+
+/**
+ * Chama o servidor; se a pasta do cliente ainda não existe e já há outra com
+ * o mesmo nome no Drive, pergunta (como no envio) e chama de novo com a resposta.
+ */
+async function comPasta(E, chamar) {
+  try {
+    return await chamar(E.decisaoPasta && !E.dados.pasta ? { pasta: E.decisaoPasta } : {});
+  } catch (e) {
+    if (e.status !== 409 || !Array.isArray(e.dados?.pasta_existente)) throw e;
+    const decisao = await dialogoPasta(E, e.dados.pasta_existente);
+    if (!decisao) return null;
+    return chamar({ pasta: decisao });
+  }
+}
+
 // ── fila de envio ────────────────────────────────────────────────────────────
 
 function adicionar(E, arquivos) {
@@ -905,7 +1003,7 @@ async function enviar(E, job) {
         const fica = (j) => j.estado === 'enviando' && j !== job;
         for (const j of E.fila) if (!fica(j) && j.previa) URL.revokeObjectURL(j.previa);
         E.fila = E.fila.filter(fica);
-        avisar('Envios cancelados. Nada foi salvo no Drive.', 'info');
+        avisar('Envios cancelados. Nada foi salvo no Drive.', 'ok');
         return;
       }
       E.decisaoPasta = decisao;

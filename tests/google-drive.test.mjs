@@ -188,3 +188,49 @@ describe('conferência da configuração', () => {
     assert.equal(g.chamadas.length, 0);
   });
 });
+
+describe('PDF gerado pelo sistema na pasta do cliente', async () => {
+  const { criarGoogleFalso, PASTA } = await import('./apoio/google-falso.mjs');
+  const { gravarArquivoNaPasta, definirEspera } = await import('../lib/google-drive.mjs');
+  definirEspera(0);
+
+  const montar = () => {
+    esquecerToken();
+    const g = criarGoogleFalso({ raiz: 'raiz-1' });
+    g.arquivos.cli = { name: 'SILVA JOAO', mimeType: PASTA, parents: ['raiz-1'], trashed: false };
+    // pasta com o mesmo nome do PDF não conta; arquivo na lixeira também não
+    g.arquivos.pastaIgual = { name: '個人書類.pdf', mimeType: PASTA, parents: ['cli'], trashed: false };
+    g.arquivos.lixo = { name: '個人書類.pdf', mimeType: 'application/pdf', parents: ['cli'], trashed: true, bytes: Buffer.from('velho') };
+    const cred = credenciais({ env: { ...ENV, GDRIVE_ROOT_FOLDER_ID: 'raiz-1' }, oidc: OIDC });
+    return { g, cred };
+  };
+
+  test('cria na primeira vez; depois vira versão nova do mesmo arquivo (mesmo link)', async () => {
+    const { g, cred } = montar();
+    const a = await gravarArquivoNaPasta(cred, { nome: '個人書類.pdf', mime: 'application/pdf', bytes: Buffer.from('%PDF-1 um'), paiId: 'cli', fetch: g.fetch });
+    assert.equal(a.substituiu, false);
+    assert.equal(g.arquivos[a.id].name, '個人書類.pdf');
+    assert.deepEqual(g.arquivos[a.id].parents, ['cli']);
+    const b = await gravarArquivoNaPasta(cred, { nome: '個人書類.pdf', mime: 'application/pdf', bytes: Buffer.from('%PDF-1 dois'), paiId: 'cli', fetch: g.fetch });
+    assert.deepEqual([b.id, b.substituiu], [a.id, true]);
+    assert.equal(g.arquivos[a.id].bytes.toString(), '%PDF-1 dois');
+    assert.equal(g.arquivos[a.id].versoes, 2);
+    assert.equal(Object.values(g.arquivos).filter((f) => f.name === '個人書類.pdf' && !f.trashed && f.mimeType !== PASTA).length, 1);
+  });
+
+  test('sessão de upload fora do Google: não manda o arquivo (nem o token)', async () => {
+    const { g, cred } = montar();
+    g.falhar.sessaoFora = true;
+    await assert.rejects(
+      gravarArquivoNaPasta(cred, { nome: 'x.pdf', mime: 'application/pdf', bytes: Buffer.from('%PDF'), paiId: 'cli', fetch: g.fetch }),
+      /fora do Google/);
+    assert.ok(!g.chamadas.some((c) => c.url.hostname === 'evil.example.com'));
+  });
+
+  test('Drive instável no envio: tenta de novo', async () => {
+    const { g, cred } = montar();
+    g.falhar.envio = 503;
+    const a = await gravarArquivoNaPasta(cred, { nome: 'x.pdf', mime: 'application/pdf', bytes: Buffer.from('%PDF'), paiId: 'cli', fetch: g.fetch });
+    assert.equal(g.arquivos[a.id].bytes.toString(), '%PDF');
+  });
+});

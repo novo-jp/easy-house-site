@@ -18,6 +18,8 @@ import { criarSupabaseFalso } from './apoio/supabase-falso.mjs';
 import { criarGoogleFalso, PASTA } from './apoio/google-falso.mjs';
 import { definirClienteIA } from '../lib/documentos-ia.mjs';
 import { esquecerToken, definirEspera } from '../lib/google-drive.mjs';
+import { PDFDocument } from 'pdf-lib';
+import { png, JPEG_8x5 } from './apoio/imagens-falsas.mjs';
 
 const BASE = 'http://supabase.falso';
 process.env.SUPABASE_URL = BASE;
@@ -148,6 +150,7 @@ describe('quem pode', () => {
       ['POST', 'apagar_documento', { id, confirmacao: 'apagar' }],
       ['POST', 'corrigir_documento', { id, detalhe: 'Verso' }], ['POST', 'reprocessar_documento', { id }],
       ['GET', 'miniaturas', { ficha_id: id }], ['POST', 'marcar_aplicados', { ficha_id: id, ids: [id] }],
+      ['POST', 'gerar_kojin_shorui', { ficha_id: id }], ['POST', 'salvar_impresso', { ficha_id: id, tipo: 'ficha' }],
     ]) {
       assert.equal((await chamar('cliente', metodo, acao, dados)).status, 403, `cliente em ${acao}`);
       assert.equal((await chamar(null, metodo, acao, dados)).status, 401, `visitante em ${acao}`);
@@ -629,5 +632,124 @@ describe('log', () => {
     assert.ok(logs.length >= 2, 'houve log');
     assert.doesNotMatch(tudo, /SECRET|4850000|4,850,000|ficticio|base64/);
     assert.doesNotMatch(tudo, new RegExp(JPEG.toString('base64').slice(0, 12).replace(/[+/]/g, '.')));
+  });
+});
+
+describe('PDFs para o banco', () => {
+  const pdfsNoDrive = (nome) => doDrive().filter((f) => f.name === nome && !f.trashed);
+  const paginas = async (f) => (await PDFDocument.load(f.bytes)).getPageCount();
+
+  test('個人書類.pdf: junta os lidos na ordem do banco, na pasta do cliente; de novo, mesmo arquivo', async () => {
+    const id = await fichaCom('ana', 'Teste 見本');
+    fila.push(zairyu('Verso'), holerite('2026-09'), zairyu('Frente'), leitura('ContratoTrabalho', { detalhe: 'p1' }));
+    await enviar('ana', id, { arquivo: foto(JPEG_8x5) });
+    await enviar('ana', id, { arquivo: foto(png(5, 8), 'image/png') });
+    await enviar('ana', id, { arquivo: foto(JPEG_8x5) });
+    await enviar('ana', id, { arquivo: foto(JPEG_8x5) });
+
+    const r = await post('ana', 'gerar_kojin_shorui', { ficha_id: id });
+    assert.equal(r.status, 200, r.erro);
+    assert.equal(r.paginas, 2, '在留カード frente+verso numa página, holerite noutra');
+    assert.equal(r.incluidos, 3);
+    assert.deepEqual(r.fora, [{ nome: '04_REQ_ContratoTrabalho_p1.jpg', motivo: 'não faz parte do 個人書類' }]);
+    assert.deepEqual(r.problemas, []);
+    assert.equal(r.arquivo.nome, '個人書類.pdf');
+    assert.equal(r.arquivo.substituiu, false);
+    assert.match(r.arquivo.link, /^https:\/\/drive\.google\.com\/file\/d\//);
+    const [noDrive] = pdfsNoDrive('個人書類.pdf');
+    assert.deepEqual(noDrive.parents, [r.pasta.id]);
+    assert.equal(noDrive.mimeType, 'application/pdf');
+    assert.equal(await paginas(noDrive), 2);
+
+    // gerar de novo: o mesmo arquivo no Drive, versão nova
+    fila.push(holerite('2026-10'));
+    await enviar('ana', id, { arquivo: foto(JPEG_8x5) });
+    const r2 = await post('ana', 'gerar_kojin_shorui', { ficha_id: id });
+    assert.deepEqual([r2.status, r2.arquivo.id, r2.arquivo.substituiu, r2.paginas], [200, r.arquivo.id, true, 3]);
+    assert.equal(pdfsNoDrive('個人書類.pdf').length, 1);
+    assert.equal(await paginas(pdfsNoDrive('個人書類.pdf')[0]), 3);
+
+    // log: ficha, páginas e tamanho — nada dos documentos
+    const linha = logs.find((l) => l.includes('個人書類'));
+    assert.match(linha, /"paginas":2/);
+    assert.doesNotMatch(logs.join('\n'), /TESTE MIHON|312345|1990-05-12/);
+  });
+
+  test('sem documento lido: 422; sem consentimento: 409; outro corretor: 404', async () => {
+    const id = await fichaCom('ana');
+    assert.equal((await post('ana', 'gerar_kojin_shorui', { ficha_id: id })).status, 422);
+    const sem = await fichaCom('ana', 'Outro 見本', { consentir: false });
+    assert.equal((await post('ana', 'gerar_kojin_shorui', { ficha_id: sem })).status, 409);
+    fila.push(zairyu());
+    await enviar('ana', id, { arquivo: foto(JPEG_8x5) });
+    assert.equal((await post('bia', 'gerar_kojin_shorui', { ficha_id: id })).status, 404);
+    assert.equal(pdfsNoDrive('個人書類.pdf').length, 0);
+    assert.equal((await post('admin', 'gerar_kojin_shorui', { ficha_id: id })).status, 200, 'admin pode');
+  });
+
+  test('arquivo que sumiu do Drive fica de fora com o motivo; nenhum abriu: 422 e nada salvo', async () => {
+    const id = await fichaCom('ana');
+    fila.push(zairyu('Frente'), holerite('2026-09'));
+    const a = (await enviar('ana', id, { arquivo: foto(JPEG_8x5) })).arquivo;
+    const b = (await enviar('ana', id, { arquivo: foto(JPEG_8x5) })).arquivo;
+    g.arquivos[b.drive_file_id].trashed = true;
+    const r = await post('ana', 'gerar_kojin_shorui', { ficha_id: id });
+    assert.equal(r.status, 200);
+    assert.deepEqual(r.fora, []);
+    assert.deepEqual(r.problemas, [{ nome: b.nome_arquivo, motivo: 'não está mais no Drive (apagado ou movido)' }]);
+    g.arquivos[a.drive_file_id].trashed = true;
+    pdfsNoDrive('個人書類.pdf').forEach((f) => { f.trashed = true; });
+    const r2 = await post('ana', 'gerar_kojin_shorui', { ficha_id: id });
+    assert.equal(r2.status, 422);
+    assert.equal(r2.problemas.length, 2);
+    assert.equal(pdfsNoDrive('個人書類.pdf').length, 0);
+  });
+
+  test('ローン審査用シート e 資金計画書: o PDF da impressão na pasta do cliente (criada se preciso)', async () => {
+    const id = await fichaCom('ana', 'Silva Teste');
+    const ficha = await get('ana', 'ficha', { id });
+    const salvo = await post('ana', 'salvar_ficha', {
+      id, versao: ficha.ficha.versao,
+      mudanca: { codevedor: { ...ficha.ficha.codevedor, ativo: true, nome: 'Maria Teste' } },
+    });
+    assert.equal(salvo.status, 200, salvo.erro);
+
+    const r = await post('ana', 'salvar_impresso', { ficha_id: id, tipo: 'ficha' });
+    assert.equal(r.status, 200, r.erro);
+    assert.equal(r.arquivo.nome, 'ローン審査用シート.pdf');
+    assert.equal(r.pasta.nome, 'SILVA TESTE');
+    assert.equal(r.pasta.criada, true);
+    const [shinsa] = pdfsNoDrive('ローン審査用シート.pdf');
+    assert.deepEqual(shinsa.parents, [r.pasta.id]);
+    assert.equal(await paginas(shinsa), 2, 'requerente e 連帯');
+    assert.equal(shinsa.bytes.subarray(0, 5).toString('latin1'), '%PDF-');
+
+    const s = await post('ana', 'salvar_impresso', { ficha_id: id, tipo: 'sim' });
+    assert.equal(s.status, 200, s.erro);
+    assert.equal(s.arquivo.nome, '資金計画書.pdf');
+    assert.equal(s.pasta.id, r.pasta.id, 'mesma pasta');
+    assert.equal(await paginas(pdfsNoDrive('資金計画書.pdf')[0]), 1);
+
+    const de_novo = await post('ana', 'salvar_impresso', { ficha_id: id, tipo: 'sim' });
+    assert.deepEqual([de_novo.arquivo.id, de_novo.arquivo.substituiu], [s.arquivo.id, true]);
+    assert.equal((await post('ana', 'salvar_impresso', { ficha_id: id, tipo: 'outro' })).status, 422);
+    assert.equal((await post('bia', 'salvar_impresso', { ficha_id: id, tipo: 'ficha' })).status, 404);
+    assert.ok(logs.some((l) => l.includes('impresso no Drive')));
+    assert.doesNotMatch(logs.join('\n'), /SILVA|Maria Teste/);
+  });
+
+  test('salvar impresso: sem consentimento, 409; pasta com o mesmo nome, a mesma pergunta do envio', async () => {
+    const sem = await fichaCom('ana', 'Silva Teste', { consentir: false });
+    assert.equal((await post('ana', 'salvar_impresso', { ficha_id: sem, tipo: 'ficha' })).status, 409);
+
+    g.arquivos.antiga = { name: 'SILVA TESTE', mimeType: PASTA, parents: ['raiz-1'], trashed: false };
+    const id = await fichaCom('ana', 'Silva Teste');
+    const r = await post('ana', 'salvar_impresso', { ficha_id: id, tipo: 'sim' });
+    assert.equal(r.status, 409);
+    assert.deepEqual(r.pasta_existente.map((p) => p.id), ['antiga']);
+    assert.equal(pdfsNoDrive('資金計画書.pdf').length, 0, 'nada salvo antes da resposta');
+    const ok = await post('ana', 'salvar_impresso', { ficha_id: id, tipo: 'sim', pasta: { acao: 'vincular', id: 'antiga' } });
+    assert.equal(ok.status, 200);
+    assert.deepEqual(pdfsNoDrive('資金計画書.pdf')[0].parents, ['antiga']);
   });
 });

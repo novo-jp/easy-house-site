@@ -188,6 +188,24 @@
       ]
     },
     {
+      "source": "/lib/acompanhamento-impressos.mjs",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/lib/fontes/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
       "source": "/lib/documentos-revisao.mjs",
       "headers": [
         {

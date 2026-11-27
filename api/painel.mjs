@@ -26,8 +26,11 @@ import {
 } from '../lib/acompanhamento-credito.mjs';
 import {
   verificarDrive, tokenOidcDe, tokenDeAcesso, credenciais, pastasComNome, pastaViva, criarPasta, enviarArquivo,
-  baixarArquivo, miniatura, renomear, mandarParaLixeira, nomeDaPasta, linkDaPasta, linkDoArquivo,
+  baixarArquivo, miniatura, renomear, mandarParaLixeira, nomeDaPasta, linkDaPasta, linkDoArquivo, gravarArquivoNaPasta,
 } from '../lib/google-drive.mjs';
+import { kojinShorui } from '../lib/documentos-checklist.mjs';
+import { folhasFicha, folhaSimulacao } from '../lib/acompanhamento-impressos.mjs';
+import { montarKojinShorui, pdfDasFolhas } from '../lib/documentos-pdf.mjs';
 import {
   lerDocumento, ErroLeitura, MIMES, CODIGOS, nomeArquivo, conteudoBate, iaConfigurada,
   detalheValido, DICA_DETALHE, extracaoCorrigida,
@@ -1198,6 +1201,84 @@ async function miniaturasDaFicha(perfil, b, req) {
   return { miniaturas };
 }
 
+// ── PDFs para o banco (aba Documentos) ──────────────────────────────────────
+//
+// Os dois vão para a pasta do cliente no Drive, montados aqui (lib/documentos-pdf.mjs):
+//   gerar_kojin_shorui — o 個人書類.pdf: os documentos lidos, na ordem do banco
+//     (kojinShorui em lib/documentos-checklist.mjs);
+//   salvar_impresso    — a ローン審査用シート ou o 資金計画書, o mesmo modelo
+//     que a página imprime (lib/acompanhamento-impressos.mjs).
+// Já existe arquivo com o mesmo nome na pasta → versão nova dele (o link não
+// muda; o Drive guarda a anterior). Log: ficha, páginas e tamanho, nada do conteúdo.
+
+const NOMES_PDF = { kojin: '個人書類.pdf', ficha: 'ローン審査用シート.pdf', sim: '資金計画書.pdf' };
+const MAX_ORIGINAL = 10_000_000;   // por arquivo baixado do Drive para juntar
+const arquivoSalvo = (s) => ({ id: s.id, nome: s.nome, link: linkDoArquivo(s.id), substituiu: !!s.substituiu });
+
+/** 融資担当 das folhas: o corretor da ficha, não quem clicou (igual à impressão). */
+async function responsavelDa(f) {
+  if (!f.corretor_id) return null;
+  const [r] = await sb(`acomp_usuario?select=nome,whatsapp&user_id=eq.${f.corretor_id}`);
+  return r || null;
+}
+
+/** Corpo: { ficha_id, pasta? }. Responde o link, as páginas e o que ficou de fora (e por quê). */
+async function gerarKojinShorui(perfil, b, req) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id,nome,ficha,codevedor,drive_pasta_id,drive_pasta_nome,consentimento_em');
+  if (!f.consentimento_em) throw new Recusa(409, 'marque antes o consentimento do cliente');
+  const arquivos = await sb(`acomp_ficha_arquivo?select=id,pessoa,codigo,detalhe,nome_arquivo,drive_file_id,mime,status,extracao,criado_em&ficha_id=eq.${f.id}&order=criado_em`)
+    .catch(semTabelaDocs);
+  const plano = kojinShorui(arquivos, f);
+  if (!plano.folhas.length) throw new Recusa(422, 'nenhum documento lido para juntar — envie os documentos antes');
+  const drv = driveDaRequisicao(req);
+  const pasta = await pastaDoCliente(f, b.pasta, drv);
+
+  const porId = new Map(arquivos.map((a) => [a.id, a]));
+  const ids = plano.folhas.flatMap((x) => x.ids);
+  await tokenDeAcesso(drv.cred);   // uma troca de token só, antes das chamadas em paralelo
+  const baixados = new Map();
+  const problemas = [];
+  const fila = [...ids];
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    while (fila.length) {
+      const id = fila.shift();
+      const a = porId.get(id);
+      try {
+        baixados.set(id, { bytes: await baixarArquivo(drv.cred, a.drive_file_id, { max: MAX_ORIGINAL }), mime: a.mime });
+      } catch (e) {
+        problemas.push({ id, motivo: e.status === 404 ? 'não está mais no Drive (apagado ou movido)'
+          : e.status === 413 ? 'arquivo grande demais no Drive' : 'o Drive não entregou o arquivo — tente de novo' });
+      }
+    }
+  }));
+  const r = await montarKojinShorui(plano.folhas, baixados);
+  problemas.push(...r.problemas);
+  // fora: o que a regra deixa de fora (a página já mostra); problemas: o que não abriu agora
+  const fora = plano.fora.map((x) => ({ nome: x.nome, motivo: x.motivo }));
+  const comNome = problemas.map((p) => ({ nome: porId.get(p.id)?.nome_arquivo || 'arquivo', motivo: p.motivo }));
+  if (!r.paginas) throw new Recusa(422, 'nenhum arquivo abriu — confira os documentos no Drive', { fora, problemas: comNome });
+
+  const salvo = await gravarArquivoNaPasta(drv.cred, { nome: NOMES_PDF.kojin, mime: 'application/pdf', bytes: r.bytes, paiId: pasta.id });
+  const incluidos = ids.length - problemas.length;
+  console.log('[documentos] 個人書類', { ficha: f.id, paginas: r.paginas, incluidos, bytes: r.bytes.length, por: perfil.usuario });
+  return { arquivo: arquivoSalvo(salvo), paginas: r.paginas, incluidos, fora, problemas: comNome, pasta: resumoPasta(pasta) };
+}
+
+/** Corpo: { ficha_id, tipo: 'ficha' (ローン審査用シート) | 'sim' (資金計画書), pasta? }. */
+async function salvarImpresso(perfil, b, req) {
+  const tipo = ['ficha', 'sim'].includes(b.tipo) ? b.tipo : null;
+  if (!tipo) throw new Recusa(422, 'tipo inválido — ficha ou sim');
+  const f = await exigirFicha(perfil, b.ficha_id);
+  if (!f.consentimento_em) throw new Recusa(409, 'marque antes o consentimento do cliente (aba Documentos)');
+  const drv = driveDaRequisicao(req);
+  const pasta = await pastaDoCliente(f, b.pasta, drv);
+  const responsavel = await responsavelDa(f);
+  const bytes = await pdfDasFolhas(tipo === 'sim' ? [folhaSimulacao(f, responsavel)] : folhasFicha(f, responsavel));
+  const salvo = await gravarArquivoNaPasta(drv.cred, { nome: NOMES_PDF[tipo], mime: 'application/pdf', bytes, paiId: pasta.id });
+  console.log('[documentos] impresso no Drive', { ficha: f.id, tipo, bytes: bytes.length, por: perfil.usuario });
+  return { arquivo: arquivoSalvo(salvo), pasta: resumoPasta(pasta) };
+}
+
 // ── usuários ────────────────────────────────────────────────────────────────
 
 /**
@@ -1325,6 +1406,8 @@ const ACOES = {
   reprocessar_documento: ['POST', 'equipe', reprocessarDocumento],
   miniaturas:       ['GET',  'equipe', miniaturasDaFicha],
   marcar_aplicados: ['POST', 'equipe', marcarAplicados],
+  gerar_kojin_shorui: ['POST', 'equipe', gerarKojinShorui],
+  salvar_impresso:  ['POST', 'equipe', salvarImpresso],
 
   criar_processo:   ['POST', 'equipe', criarProcesso],
   editar_processo:  ['POST', 'equipe', editarProcesso],

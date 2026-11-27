@@ -1,8 +1,9 @@
 /**
  * Google de mentira, em memória: troca do token (STS + iamcredentials) e o
  * pedaço do Drive que o painel usa — files.get, files.list (q= com nome,
- * pasta-mãe, mimeType e trashed), criar pasta, upload multipart e PATCH
- * (renomear, lixeira). Nada sai da máquina.
+ * pasta-mãe, mimeType e trashed), criar pasta, upload multipart, upload
+ * resumable (sessão + PUT, criar ou nova versão) e PATCH (renomear, lixeira).
+ * Nada sai da máquina.
  *
  *   const g = criarGoogleFalso({ raiz: 'raiz-1' });
  *   g.arquivos  → { id: { name, mimeType, parents, trashed, bytes } }
@@ -18,9 +19,10 @@ export function criarGoogleFalso({ raiz = 'raiz-1', drive = 'drive-1', conta = '
   const falhar = {};
 
   const novoId = () => `g${(seq += 1).toString().padStart(4, '0')}`;
-  const resp = (status, corpo, tipo = 'application/json') => ({
+  const sessoes = new Map();   // upload resumable: upload_id → { meta, alvo }
+  const resp = (status, corpo, tipo = 'application/json', extra = {}) => ({
     ok: status >= 200 && status < 300, status,
-    headers: { get: (k) => (k.toLowerCase() === 'content-type' ? tipo : null) },
+    headers: { get: (k) => (k.toLowerCase() === 'content-type' ? tipo : extra[k.toLowerCase()] ?? null) },
     json: async () => corpo, text: async () => JSON.stringify(corpo),
     arrayBuffer: async () => (Buffer.isBuffer(corpo) ? corpo : Buffer.from(JSON.stringify(corpo))),
   });
@@ -40,6 +42,7 @@ export function criarGoogleFalso({ raiz = 'raiz-1', drive = 'drive-1', conta = '
     if (nomes.length && !nomes.includes(f.name)) return false;
     if (pais.length && !pais.some((p) => f.parents.includes(p))) return false;
     if (/mimeType = 'application\/vnd\.google-apps\.folder'/.test(q) && f.mimeType !== PASTA) return false;
+    if (/mimeType != 'application\/vnd\.google-apps\.folder'/.test(q) && f.mimeType === PASTA) return false;
     if (/trashed = false/.test(q) && f.trashed) return false;
     return true;
   }
@@ -70,8 +73,40 @@ export function criarGoogleFalso({ raiz = 'raiz-1', drive = 'drive-1', conta = '
       const fid = u.pathname.match(/^\/drive-thumb\/([^=]+)=s\d+$/)?.[1];
       return arquivos[fid] ? resp(200, MINIATURA, 'image/jpeg') : resp(404, { error: { message: 'sem miniatura' } });
     }
-    if (u.searchParams.get('supportsAllDrives') !== 'true') return resp(404, { error: { message: 'sem supportsAllDrives' } });
+    // a URL da sessão resumable é do Google (upload_id) e já vale para o Drive compartilhado
+    if (u.searchParams.get('supportsAllDrives') !== 'true' && !u.searchParams.get('upload_id')) return resp(404, { error: { message: 'sem supportsAllDrives' } });
 
+    // upload resumable: 1) abre a sessão (POST cria, PATCH /files/ID = nova versão); 2) PUT com o arquivo
+    if (u.pathname.startsWith('/upload/drive/v3/files') && u.searchParams.get('uploadType') === 'resumable') {
+      if (metodo === 'PUT') {
+        const s = consumirFalha('envio');
+        if (s) return resp(s, { error: { message: 'falha simulada' } });
+        const sessao = sessoes.get(u.searchParams.get('upload_id'));
+        if (!sessao) return resp(404, { error: { message: 'sessão não encontrada' } });
+        sessoes.delete(u.searchParams.get('upload_id'));
+        const bytes = Buffer.from(op.body);
+        if (sessao.alvo) {
+          const f = arquivos[sessao.alvo];
+          f.bytes = bytes; f.versoes = (f.versoes || 1) + 1;
+          return resp(200, { id: sessao.alvo, name: f.name });
+        }
+        const pai = arquivos[sessao.meta.parents?.[0]];
+        if (!pai || pai.mimeType !== PASTA) return resp(404, { error: { message: 'pasta não encontrada' } });
+        const id = novoId();
+        arquivos[id] = { name: sessao.meta.name, mimeType: sessao.meta.mimeType, parents: sessao.meta.parents, trashed: false, bytes, versoes: 1 };
+        return resp(200, { id, name: sessao.meta.name });
+      }
+      const s = consumirFalha('sessao');
+      if (s) return resp(s, { error: { message: 'falha simulada' } });
+      const alvo = u.pathname.match(/^\/upload\/drive\/v3\/files\/([^/]+)$/)?.[1];
+      if (alvo && (metodo !== 'PATCH' || !arquivos[decodeURIComponent(alvo)])) return resp(404, { error: { message: 'File not found' } });
+      if (!alvo && metodo !== 'POST') return resp(405, { error: { message: 'método não imitado' } });
+      const uid = `s${(seq += 1)}`;
+      sessoes.set(uid, { meta: JSON.parse(op.body || '{}'), alvo: alvo ? decodeURIComponent(alvo) : null });
+      return resp(200, {}, 'application/json', {
+        location: falhar.sessaoFora ? `https://evil.example.com/up?upload_id=${uid}` : `https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&upload_id=${uid}`,
+      });
+    }
     if (u.pathname === '/upload/drive/v3/files' && metodo === 'POST') {
       const s = consumirFalha('upload');
       if (s) return resp(s, { error: { message: 'falha simulada' } });

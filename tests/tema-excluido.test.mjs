@@ -48,6 +48,9 @@ const PODEM_CITAR = new Map([
   // Alerta interno da aba Documentos (mesma ferramenta, com login e noindex):
   // o 在留資格 lido não é 永住者 e o Flat 35 exige. Não é conteúdo de busca.
   ['lib/documentos-alertas.mjs', 'alerta interno do corretor: 在留資格 lido no 在留カード (regra do Flat 35)'],
+  // As folhas impressas da ficha (審査シート), agora num modelo só para a
+  // impressão e o PDF do Drive: o campo 永住権 vai ao banco. Login e noindex.
+  ['lib/acompanhamento-impressos.mjs', 'ficha de crédito do corretor: campo 永住権 da 審査シート (impressão e PDF)'],
 ]);
 
 // docs/ não é publicada (.vercelignore); _next/ é o pacote do app da /entregas,

@@ -15,6 +15,7 @@
  */
 
 import * as L from '/lib/acompanhamento-credito.mjs?v=2';
+import * as I from '/lib/acompanhamento-impressos.mjs';
 
 let h, get, post, app, dlg, estado, avisar, acao, abrirDialogo, barraEquipe, fmtDataHora, modelos;
 
@@ -68,7 +69,7 @@ export function iniciar(ctx) {
   pronto ||= new Promise((ok) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/acompanhamento-credito.css?v=5';
+    link.href = '/acompanhamento-credito.css?v=6';
     link.onload = link.onerror = () => ok();
     document.head.append(link);
   });
@@ -325,8 +326,8 @@ let modDocs = null;
 function abaDocumentos() {
   const f = S.f;
   const caixa = h('div', {}, h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando…')));
-  modDocs ||= import('/acompanhamento-documentos.js?v=3').then((m) => {
-    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou: () => estado.eu });
+  modDocs ||= import('/acompanhamento-documentos.js?v=4').then((m) => {
+    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou: () => estado.eu, gravarAntes });
     return m;
   });
   modDocs.then((m) => { if (S.f === f && S.aba === 'documentos') caixa.replaceChildren(m.aba(f)); })
@@ -358,6 +359,17 @@ async function aplicarNaFicha(id, mudar) {
   await salvarAgora();
   if (S.conflito) throw new Error('A ficha foi alterada em outra tela — o que você aplicou agora não foi salvo. Recarregue e aplique de novo.');
   return { salvo: !S.sujo.size };
+}
+
+/**
+ * Antes de o servidor montar um PDF com a ficha (aba Documentos → "Salvar no
+ * Drive"): o que está na tela precisa estar gravado, senão o PDF sai velho.
+ */
+async function gravarAntes(id) {
+  if (!S.f || S.f.id !== id) throw new Error('Esta ficha não está mais aberta. Abra de novo.');
+  await salvarAgora();
+  if (S.conflito) throw new Error('A ficha foi alterada em outra tela. Recarregue antes de salvar o PDF.');
+  if (S.sujo.size) throw new Error('Ainda há alterações por gravar — confira a internet e tente de novo.');
 }
 
 // ── campos ───────────────────────────────────────────────────────────────────
@@ -928,119 +940,38 @@ async function telaBancos() {
 
 // ── impressão (A4, em japonês) ───────────────────────────────────────────────
 //
-// Os dois documentos saem SEM endereço e SEM nome de imobiliária (decisão da
-// Easy House, 13/11/2026): data, 融資担当 com celular, e os dados do cliente.
+// O conteúdo das folhas mora em lib/acompanhamento-impressos.mjs: o mesmo
+// modelo vira HTML aqui (para imprimir) e PDF no servidor (para o Drive, na
+// aba Documentos). Aqui só o desenho em HTML, com as classes do CSS .pg.
 
-function cabecalhoImpresso(titulo) {
-  const r = S.responsavel || {};
-  return [
-    h('div', { class: 'pg__topo' },
-      h('div', {}, L.dataJP(L.hojeJST())),
-      h('div', { class: 'direita' },
-        r.nome ? h('div', {}, `融資担当　${r.nome}`) : null,
-        r.whatsapp ? h('div', {}, `携帯　${r.whatsapp}`) : null)),
-    h('h1', {}, titulo),
-  ];
+function celulaImpressa(c) {
+  const classe = [c.sec && 'sec', c.r && 'r'].filter(Boolean).join(' ');
+  return h(c.th ? 'th' : 'td', { class: classe || null, colspan: c.colspan || null }, c.b ? h('b', {}, c.texto) : c.texto);
 }
 
-const simNaoJP = (v) => (v === 'sim' ? 'はい' : v === 'nao' ? 'いいえ' : '');
-const comCep = (cep, endereco) => `${cep ? `〒${cep}　` : ''}${endereco || ''}`;
+const tabelaImpressa = (t) => h('table', t.meia ? { class: 'meia' } : {}, h('tbody', {},
+  t.linhas.map((l) => h('tr', l.cab ? { class: 'cab' } : {}, l.celulas.map(celulaImpressa)))));
 
-function paginaPessoa(p, titulo) {
-  const sec = (texto, colunas) => h('tr', {}, h('td', { class: 'sec', colspan: colunas }, texto));
-  const um = (a, b) => h('tr', {}, h('th', {}, a), h('td', { colspan: 3 }, b || ''));
-  const dois = (a, b, c, d) => h('tr', {}, h('th', {}, a), h('td', {}, b || ''), h('th', {}, c), h('td', {}, d || ''));
-  const anos = L.idade(p.nascimento);
-  const familia = (p.familia || []).map((f) => h('tr', {},
-    h('td', {}, f.nome || ''), h('td', {}, f.relacao || ''),
-    h('td', {}, f.nascimento ? `${L.dataJP(f.nascimento)}（${L.idade(f.nascimento)}歳）` : ''),
-    h('td', { class: 'r' }, f.renda ? yen(f.renda) : ''), h('td', {}, f.trabalho || '')));
-  const emprestimos = (p.emprestimos || []).map((e) => h('tr', {},
-    h('td', {}, e.tipo || ''), h('td', {}, e.finalidade || ''), h('td', {}, e.data ? L.dataJP(e.data) : ''),
-    h('td', { class: 'r' }, e.valor ? yen(e.valor) : ''), h('td', { class: 'r' }, e.parcela ? yen(e.parcela) : ''),
-    h('td', { class: 'r' }, e.saldo ? yen(e.saldo) : ''), h('td', {}, simNaoJP(e.quitar))));
-
-  return h('div', { class: 'pg' }, cabecalhoImpresso(titulo),
-    h('table', {}, h('tbody', {},
-      sec('お客様について', 4),
-      dois('フリガナ', p.furigana, '通称名', p.alias),
-      um('氏名', p.nome),
-      dois('生年月日', p.nascimento ? `${L.dataJP(p.nascimento)}${anos != null ? `（${anos}歳）` : ''}` : '', '国籍', p.nacionalidade),
-      dois('永住権', L.permanenteJP(p.permanente), '運転免許証', simNaoJP(p.carteira)),
-      um('住所', comCep(p.cep, p.endereco)),
-      dois('連絡先', p.telefone, 'E-mail', p.email),
-      dois('日本での居住期間', p.tempo_japao, '現住所居住期間', p.tempo_residencia),
-      um('家賃', p.aluguel ? `${yen(p.aluguel)} / 月` : ''))),
-    h('table', {}, h('tbody', {},
-      sec('家族構成（同居予定者）', 5),
-      h('tr', { class: 'cab' }, ['氏名', '続柄', '生年月日', '年収', '勤務先・学校'].map((t) => h('th', {}, t))),
-      familia.length ? familia : h('tr', {}, h('td', { colspan: 5 }, '—')))),
-    h('table', {}, h('tbody', {},
-      sec('勤務先及び収入について', 4),
-      dois('派遣元 会社名', p.haken_nome, '電話番号', p.haken_tel),
-      um('派遣元 住所', comCep(p.haken_cep, p.haken_endereco)),
-      dois('勤務先 会社名', p.empresa, '電話番号', p.empresa_tel),
-      um('勤務先 住所', comCep(p.empresa_cep, p.empresa_endereco)),
-      dois('業務内容', p.servico, '入社日', p.admissao ? L.dataJP(p.admissao) : ''),
-      dois('雇用形態', L.contratoJP(p.contrato_tipo), '契約期間', p.contrato_prazo),
-      dois('年収', p.renda_anual ? yen(p.renda_anual) : '', '給料日', p.dia_pagamento ? `${p.dia_pagamento}日` : ''),
-      dois('現在の通勤手段・時間', p.transporte_atual, '引越し後', p.transporte_novo))),
-    h('table', {}, h('tbody', {},
-      sec('現在の借入状況（クレジットカード分割・リボ・キャッシング・オートローン等）', 7),
-      h('tr', { class: 'cab' }, ['種類', '資金使途', '借入日', '借入額', '月額', '残高', '完済予定'].map((t) => h('th', {}, t))),
-      emprestimos.length ? emprestimos : h('tr', {}, h('td', { colspan: 7 }, 'なし')))),
-    h('table', {}, h('tbody', {},
-      sec('産休・育休', 4),
-      dois('産休・育休', simNaoJP(p.licenca), '復職予定', p.licenca_retorno ? L.dataJP(p.licenca_retorno) : ''),
-      um('期間', p.licenca_periodo))));
+function blocoImpresso(b) {
+  if (b.t === 'tabela') return tabelaImpressa(b);
+  if (b.t === 'cliente') return h('p', { class: 'pg__cliente' }, h('b', {}, b.nome), '　様');
+  if (b.t === 'nota') return h('p', { class: 'pg__nota' }, b.texto);
+  if (b.t === 'sub') return h('div', { class: 'pg__sub' }, b.texto);
+  if (b.t === 'duas') return h('div', { class: 'pg__duas' }, b.tabelas.map(tabelaImpressa));
+  return null;
 }
 
-function paginaSimulacao() {
-  const c = S.f;
-  const s = c.simulacao;
-  const r = L.simulacao(c);
-  const area = (v) => (v ? `${Number(v).toLocaleString('ja-JP')}㎡（${(L.dec(v) * 0.3025).toFixed(2)}坪）` : '');
-  const custos = r.linhas.filter((l) => l.calc).map((l) => h('tr', {},
-    h('td', {}, l.nome || ''), h('td', {}, l.obs || ''), h('td', {}, l.pagar || ''), h('td', { class: 'r' }, yen(l.calc))));
-  const plano = r.tranches.map((t) => h('table', { class: 'meia' }, h('tbody', {},
-    h('tr', {}, h('td', { class: 'sec', colspan: 2 }, `${t.nome || ''}${t.extra ? '（別途）' : ''}`)),
-    h('tr', {}, h('th', {}, '金額'), h('td', { class: 'r' }, yen(t.valor_calc))),
-    h('tr', {}, h('th', {}, '借入期間'), h('td', { class: 'r' }, `${fmtDec(t.prazo)}年`)),
-    h('tr', {}, h('th', {}, '金利プラン'), h('td', { class: 'r' }, `${t.tipo || ''}　${L.dec(t.taxa).toFixed(3)}%`)),
-    h('tr', {}, h('th', {}, '月々'), h('td', { class: 'r' }, h('b', {}, yen(t.mensal)))),
-    h('tr', {}, h('th', {}, '年間返済額'), h('td', { class: 'r' }, yen(t.anual))))));
-
-  return h('div', { class: 'pg' }, cabecalhoImpresso('資金計画書'),
-    h('p', { class: 'pg__cliente' }, h('b', {}, c.ficha.nome || ''), '　様'),
-    h('table', {}, h('tbody', {},
-      h('tr', {}, h('th', {}, '御検討物件'), h('td', { colspan: 3 }, s.imovel || '')),
-      h('tr', {}, h('th', {}, '建物面積'), h('td', {}, area(s.area_constr)), h('th', {}, '土地面積'), h('td', {}, area(s.area_terreno))),
-      h('tr', {}, h('th', {}, '物件価格'), h('td', { class: 'r' }, h('b', {}, yen(r.preco))), h('th', {}, '売主'), h('td', {}, s.vendedor || '')))),
-    h('table', {}, h('tbody', {},
-      h('tr', { class: 'cab' }, ['名目', '備考', '支払先', '金額'].map((t) => h('th', {}, t))),
-      custos,
-      r.arredondamento ? h('tr', {}, h('td', {}, '調整額'), h('td', {}, '総予算の端数調整'), h('td', {}), h('td', { class: 'r' }, yen(r.arredondamento))) : null,
-      h('tr', {}, h('td', { colspan: 3 }, h('b', {}, '諸費用合計')), h('td', { class: 'r' }, h('b', {}, yen(r.custos + r.arredondamento)))))),
-    h('table', {}, h('tbody', {},
-      h('tr', {}, h('td', { class: 'sec', colspan: 2 }, '資金計画')),
-      h('tr', {}, h('th', {}, '総予算'), h('td', { class: 'r' }, h('b', {}, `約 ${yen(r.total)}`))),
-      h('tr', {}, h('th', {}, '自己資金'), h('td', { class: 'r' }, yen(r.proprio))),
-      h('tr', {}, h('th', {}, '借入金額'), h('td', { class: 'r' }, h('b', {}, yen(r.emprestimo)))))),
-    h('p', { class: 'pg__nota' }, '＊決済時必要資金計画に固定資産税は含まれていません。金利は審査結果・実行時の金利により変動します。'),
-    plano.length ? [h('div', { class: 'pg__sub' }, '返済計画'), h('div', { class: 'pg__duas' }, plano)] : null,
-    r.tranches.length > 1 ? h('table', {}, h('tbody', {}, h('tr', {},
-      h('th', {}, '月々返済額合計'), h('td', { class: 'r' }, h('b', {}, yen(r.mensal))),
-      h('th', {}, '年間返済額合計'), h('td', { class: 'r' }, yen(r.anual))))) : null);
-}
+const folhaImpressa = (m) => h('div', { class: 'pg' },
+  h('div', { class: 'pg__topo' }, h('div', {}, m.topo.data), h('div', { class: 'direita' }, m.topo.direita.map((t) => h('div', {}, t)))),
+  h('h1', {}, m.titulo),
+  m.blocos.map(blocoImpresso));
 
 async function imprimir(tipo) {
   await salvarAgora();
   const c = S.f;
   let area = document.getElementById('impressao');
   if (!area) { area = h('div', { id: 'impressao' }); document.body.append(area); }
-  area.replaceChildren(...(tipo === 'sim'
-    ? [paginaSimulacao()]
-    : [paginaPessoa(c.ficha, 'ローン審査用情報記入シート'),
-      c.codevedor.ativo ? paginaPessoa(c.codevedor, 'ローン審査用情報記入シート（連帯）') : null].filter(Boolean)));
+  const folhas = tipo === 'sim' ? [I.folhaSimulacao(c, S.responsavel)] : I.folhasFicha(c, S.responsavel);
+  area.replaceChildren(...folhas.map(folhaImpressa));
   setTimeout(() => window.print(), 60);
 }
