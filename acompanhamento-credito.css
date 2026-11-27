@@ -247,6 +247,20 @@ input.num, td.num, th.num, .num { text-align: right; font-variant-numeric: tabul
   display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap;
   padding: 10px 0; border-top: 1px solid var(--linha);
 }
+/* alertas da leitura e mensagem de cobrança */
+.doc-alertas { display: grid; gap: 8px; }
+.doc-alertas + .doc-alertas { margin-top: 14px; }
+.doc-alerta__docs { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 4px; }
+.doc-alerta__docs .doc-rev__doc { max-width: 100%; }
+.doc-cobranca { display: flex; gap: 6px 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--linha); }
+.doc-cobranca__dlg { width: min(560px, 100%); }
+.doc-cobranca__texto {
+  display: block; width: 100%; box-sizing: border-box; min-height: 300px; resize: vertical;
+  padding: 10px 12px; border: 1px solid var(--linha-forte); border-radius: var(--r-p);
+  background: var(--papel-alto); font-size: .9rem; line-height: 1.45;
+}
+.doc-cobranca__texto:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+
 /* revisão: campo | na ficha | proposto | confiança | documento */
 .doc-chamada { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .doc-voltar { padding: 0; min-height: 32px; }

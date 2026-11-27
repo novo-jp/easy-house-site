@@ -19,9 +19,10 @@
 
 import * as K from '/lib/documentos-checklist.mjs';
 import * as R from '/lib/documentos-revisao.mjs';
+import * as A from '/lib/documentos-alertas.mjs';
 import * as L from '/lib/acompanhamento-credito.mjs?v=2';
 
-let h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha;
+let h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou;
 
 const CONSENTIMENTO = 'O cliente autorizou o uso dos documentos para análise de financiamento, incluindo leitura por IA da '
   + 'Anthropic nos Estados Unidos e armazenamento no Google Drive da EASY HOUSE.';
@@ -47,7 +48,7 @@ const nomePessoa = (sigla, f) => (sigla === 'CO'
 
 /** Recebe do acompanhamento-credito.js o que o painel já tem. */
 export function iniciar(ctx) {
-  ({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha } = ctx);
+  ({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou } = ctx);
 }
 
 // ── estado por ficha ─────────────────────────────────────────────────────────
@@ -143,7 +144,7 @@ function pintar(E) {
     return;
   }
   if (E.modo === 'revisao') { E.raiz.replaceChildren(...telaRevisao(E, f)); return; }
-  E.raiz.replaceChildren(cartaoChecklist(E, f), cartaoPropostas(E, f), cartaoEnvio(E, f), cartaoArquivos(E, f));
+  E.raiz.replaceChildren(cartaoChecklist(E, f), cartaoAlertas(E, f), cartaoPropostas(E, f), cartaoEnvio(E, f), cartaoArquivos(E, f));
 }
 
 function cartaoChecklist(E, f) {
@@ -164,7 +165,68 @@ function cartaoChecklist(E, f) {
         h('span', { class: 'doc-ck__rot' }, i.rotulo, h('span', { class: 'doc-sr' }, ` — ${TEXTO_CK[i.status]}`)),
         i.nota ? h('span', { class: 'doc-ck__nota' }, i.nota) : null)))))),
     f.codevedor?.ativo ? null
-      : h('p', { class: 'mudo pequeno', style: 'margin:12px 0 0' }, 'Co-devedor: ative na aba Co-devedor para ver a lista dele.'));
+      : h('p', { class: 'mudo pequeno', style: 'margin:12px 0 0' }, 'Co-devedor: ative na aba Co-devedor para ver a lista dele.'),
+    h('div', { class: 'doc-cobranca' }, botaoCobranca(E, f)));
+}
+
+// ── alertas e cobrança ───────────────────────────────────────────────────────
+//
+// Os dois saem de lib/documentos-alertas.mjs. Alertas: o que a leitura
+// mostrou e o banco vai olhar. Cobrança: texto para o WhatsApp do cliente
+// com o que falta; o corretor confere e ajusta antes de mandar.
+
+function cartaoAlertas(E, f) {
+  const pessoas = A.alertasDaFicha(E.dados.arquivos, f, { opcoesPorPessoa: E.opcRenda }).filter((p) => p.alertas.length);
+  if (!pessoas.length) return null;
+  const comCo = !!f.codevedor?.ativo;
+  return h('section', { class: 'cartao' },
+    h('h2', { class: 'cred-h' }, 'Alertas da leitura', h('small', { class: 'cred-jp' }, '注意事項')),
+    pessoas.map((p) => h('div', { class: 'doc-alertas' },
+      comCo ? h('h3', { class: 'doc-ck-pessoa', style: 'margin:0' }, nomePessoa(p.pessoa, f)) : null,
+      p.alertas.map((a) => h('div', { class: `cred-alerta cred-alerta--${a.tipo}` },
+        h('span', {}, a.texto),
+        a.origens.length ? h('span', { class: 'doc-alerta__docs' }, a.origens.map((o) => linkDoc(E, o))) : null)))));
+}
+
+function botaoCobranca(E, f) {
+  const eu = quemSou?.();
+  const texto = A.mensagemCobranca(E.dados.arquivos, f, { assinatura: eu?.nome ? `${eu.nome} — EASY HOUSE` : 'EASY HOUSE' });
+  const b = h('button', { class: 'btn btn--mini', type: 'button', disabled: !texto }, 'Copiar mensagem de cobrança');
+  b.onclick = () => dialogoCobranca(texto);
+  return [b, h('span', { class: 'mudo pequeno' }, texto
+    ? 'Texto para o WhatsApp do cliente com o que falta. Você confere antes de mandar.'
+    : 'Nada faltando da lista oficial.')];
+}
+
+/** Copia já no clique e mostra o texto para conferir; editou, copia de novo. */
+function dialogoCobranca(texto) {
+  const area = h('textarea', { class: 'doc-cobranca__texto', rows: 14, 'aria-label': 'Mensagem de cobrança', spellcheck: 'false' });
+  area.value = texto;
+  const situacao = h('p', { class: 'mudo pequeno', role: 'status', style: 'margin:8px 0 0' });
+  const copiar = h('button', { class: 'btn btn--ouro', type: 'button' }, 'Copiar');
+  const fazer = async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(area.value); ok = true; } catch { /* sem permissão: tenta o jeito antigo */ }
+    area.focus();
+    area.select();
+    if (!ok) { try { ok = document.execCommand('copy'); } catch { ok = false; } }
+    if (ok) {
+      area.setSelectionRange(0, 0);
+      area.scrollTop = 0;
+      situacao.textContent = 'Copiada ✓ — cole no WhatsApp do cliente.';
+      copiar.textContent = 'Copiar de novo';
+    } else {
+      situacao.textContent = 'Não consegui copiar sozinho: o texto está selecionado — use Copiar do sistema (ou Ctrl+C).';
+    }
+  };
+  copiar.onclick = fazer;
+  abrirDialogo(h('div', { class: 'doc-cobranca__dlg' },
+    h('h2', {}, 'Mensagem de cobrança'),
+    h('p', { class: 'mudo pequeno', style: 'margin:0 0 10px' },
+      'Vai só o que falta da lista oficial e o que precisa ser trocado (在留カード vencendo, 源泉徴収票 velho). Ajuste o que quiser.'),
+    area, situacao,
+    h('div', { class: 'dlg__btns' }, h('button', { class: 'btn', type: 'button', onclick: () => dlg.close() }, 'Fechar'), copiar)));
+  fazer();
 }
 
 function cartaoEnvio(E, f) {

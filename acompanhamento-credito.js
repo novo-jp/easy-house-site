@@ -68,7 +68,7 @@ export function iniciar(ctx) {
   pronto ||= new Promise((ok) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/acompanhamento-credito.css?v=4';
+    link.href = '/acompanhamento-credito.css?v=5';
     link.onload = link.onerror = () => ok();
     document.head.append(link);
   });
@@ -325,8 +325,8 @@ let modDocs = null;
 function abaDocumentos() {
   const f = S.f;
   const caixa = h('div', {}, h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando…')));
-  modDocs ||= import('/acompanhamento-documentos.js?v=2').then((m) => {
-    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha });
+  modDocs ||= import('/acompanhamento-documentos.js?v=3').then((m) => {
+    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou: () => estado.eu });
     return m;
   });
   modDocs.then((m) => { if (S.f === f && S.aba === 'documentos') caixa.replaceChildren(m.aba(f)); })
