@@ -12,6 +12,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import {
   lerDocumento, normalizar, nomeArquivo, limparNumeros, valorDoCampo, conteudoBate, soAscii,
   definirClienteIA, iaConfigurada, hojeJST, ESQUEMA, INSTRUCOES, CODIGOS, CAMPOS_DO_CODIGO, MODELO_PADRAO,
+  detalheValido, DICA_DETALHE, extracaoCorrigida,
 } from '../lib/documentos-ia.mjs';
 
 const JPEG = Buffer.from([0xFF, 0xD8, 0xFF, 0xE0, 1, 2, 3, 4]);
@@ -261,5 +262,50 @@ describe('assinatura do arquivo', () => {
     assert.equal(conteudoBate(Buffer.from('<html>'), 'application/pdf'), false);
     assert.equal(conteudoBate(Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A, 0]), 'image/png'), true);
     assert.equal(conteudoBate(Buffer.from('RIFF\0\0\0\0WEBPVP8 '), 'image/webp'), true);
+  });
+});
+
+describe('correção pelo corretor', () => {
+  test('detalhe aceito por tipo', () => {
+    const ok = [['ZairyuCard', 'Frente'], ['ZairyuCard', 'Verso'], ['Menkyo', 'p2'], ['ShakaiHoken', 'p1'],
+      ['Gensen', '2025'], ['Holerite', '2026-09'], ['Holerite', '2026-07-Bonus'], ['Emprestimo', 'ToyotaFinance'],
+      ['Emprestimo', 'JACCS-2'], ['ContratoTrabalho', 'p3'], ['Outro', 'p1']];
+    const nao = [['ZairyuCard', 'frente'], ['ZairyuCard', '2025'], ['Gensen', '25'], ['Gensen', '1890'], ['Holerite', '2026-9'],
+      ['Holerite', '2026-13'], ['Emprestimo', 'Toyota Finance'], ['Emprestimo', 'トヨタ'], ['ContratoTrabalho', 'Frente'],
+      ['Outro', ''], ['Outro', 'p0'], ['Nada', 'p1']];
+    for (const [c, d] of ok) assert.equal(detalheValido(c, d), true, `${c} ${d}`);
+    for (const [c, d] of nao) assert.equal(detalheValido(c, d), false, `${c} ${d}`);
+    for (const c of Object.keys(CODIGOS)) assert.ok(DICA_DETALHE[c], `dica para ${c}`);
+  });
+
+  test('a correção vira campo de confiança alta e tira o que não é do tipo', () => {
+    const lido = normalizar({
+      codigo: 'Outro', resumo: 'x',
+      campos: [{ campo: 'total_bruto', valor: 1, confianca: 'alta' }],
+    });
+    const h = extracaoCorrigida({ ...lido, campos: { total_bruto: { valor: 312345, confianca: 'media', trecho_origem: null }, nome: { valor: 'X' } } },
+      { codigo: 'Holerite', detalhe: '2026-07-Bonus' });
+    assert.equal(h.codigo, 'Holerite');
+    assert.equal(h.corrigido, true);
+    assert.deepEqual(h.campos.ano_mes, { valor: '2026-07', confianca: 'alta', trecho_origem: 'corrigido pelo corretor' });
+    assert.equal(h.campos.tipo_pagamento.valor, 'bonus');
+    assert.equal(h.campos.total_bruto.valor, 312345, 'campo do tipo fica');
+    assert.equal(h.campos.nome, undefined, 'campo de outro tipo sai');
+    const z = extracaoCorrigida(h, { codigo: 'Menkyo', detalhe: 'Verso' });
+    assert.equal(z.lado, 'Verso');
+    assert.equal(z.campos.carteira.valor, 'sim');
+    assert.equal(z.campos.ano_mes, undefined);
+    assert.equal(extracaoCorrigida(null, { codigo: 'Gensen', detalhe: '2025' }).campos.ano.valor, 2025);
+    assert.equal(h.campos.ano_mes.valor, '2026-07', 'não mexe no original');
+  });
+
+  test('a dica do corretor entra no pedido', async () => {
+    const c = iaFalsa({ json: { codigo: 'Gensen', lado: null, detalhe: null, pessoa_nome_lido: null, tem_my_number: false, resumo: '', avisos: [], campos: [] } });
+    definirClienteIA(c);
+    await lerDocumento({ bytes: PDF, mime: 'application/pdf', pessoa: 'REQ', env: { ANTHROPIC_API_KEY: 'x' }, dica: { codigo: 'Gensen', lado: null } });
+    await lerDocumento({ bytes: JPEG, mime: 'image/jpeg', pessoa: 'REQ', env: { ANTHROPIC_API_KEY: 'x' }, dica: { codigo: 'Inventado' } });
+    const textos = c.pedidos.map((p) => JSON.stringify(p.messages));
+    assert.match(textos[0], /o tipo é Gensen\./);
+    assert.doesNotMatch(textos[1], /O corretor conferiu/);
   });
 });

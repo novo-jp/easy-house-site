@@ -5,7 +5,7 @@
  *
  *     (vazio)           lista de fichas — cada corretor vê as dele
  *     bancos            bancos e taxas (o administrador edita)
- *     <id>/<aba>        uma ficha: ficha · codevedor · credito · simulacao
+ *     <id>/<aba>        uma ficha: documentos · ficha · codevedor · credito · simulacao
  *
  * A conta é a de lib/acompanhamento-credito.mjs — a mesma que o servidor usa
  * para limpar o que chega. Aqui não se repete fórmula.
@@ -33,6 +33,7 @@ const S = {
 };
 
 const ABAS = [
+  ['documentos', 'Documentos', '書類'],
   ['ficha', 'Ficha', '申込人'], ['codevedor', 'Co-devedor', '連帯・収入合算'],
   ['credito', 'Crédito', '借入可能額'], ['simulacao', 'Simulação', '資金計画書'],
 ];
@@ -67,7 +68,7 @@ export function iniciar(ctx) {
   pronto ||= new Promise((ok) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/acompanhamento-credito.css?v=2';
+    link.href = '/acompanhamento-credito.css?v=3';
     link.onload = link.onerror = () => ok();
     document.head.append(link);
   });
@@ -217,7 +218,7 @@ async function telaLista() {
   const novo = h('button', { class: 'btn btn--ouro', type: 'button' }, '+ Novo cliente');
   novo.onclick = () => acao(novo, async () => {
     const r = await post('criar_ficha', {});
-    location.hash = `#/credito/${r.id}/ficha`;
+    location.hash = `#/credito/${r.id}/documentos`;   // cliente novo começa pelos documentos
   });
 
   desenhar();
@@ -294,7 +295,10 @@ function desenhar(manterRolagem = true) {
     };
   }
 
-  const corpo = { ficha: () => abaPessoa('ficha'), codevedor: abaCodevedor, credito: abaCredito, simulacao: abaSimulacao }[S.aba]();
+  const corpo = {
+    documentos: abaDocumentos, ficha: () => abaPessoa('ficha'), codevedor: abaCodevedor,
+    credito: abaCredito, simulacao: abaSimulacao,
+  }[S.aba]();
 
   app.replaceChildren(h('div', { class: 'pilha' },
     h('div', { class: 'barra' }, barraEquipe('credito')),
@@ -309,6 +313,29 @@ function desenhar(manterRolagem = true) {
     corpo));
   atualizarSaidas();
   window.scrollTo(0, manterRolagem ? y : 0);
+}
+
+// ── documentos ───────────────────────────────────────────────────────────────
+//
+// A aba Documentos mora em acompanhamento-documentos.js, baixado na primeira
+// vez que alguém a abre. Enquanto baixa, um aviso; depois, o próprio módulo
+// guarda o estado de cada ficha (fila de envio inclusive).
+
+let modDocs = null;
+function abaDocumentos() {
+  const f = S.f;
+  const caixa = h('div', {}, h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando…')));
+  modDocs ||= import('/acompanhamento-documentos.js?v=1').then((m) => {
+    m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora });
+    return m;
+  });
+  modDocs.then((m) => { if (S.f === f && S.aba === 'documentos') caixa.replaceChildren(m.aba(f)); })
+    .catch(() => {
+      modDocs = null;
+      caixa.replaceChildren(h('section', { class: 'cartao' },
+        h('p', { class: 'cred-alerta cred-alerta--erro' }, 'Não consegui carregar a aba Documentos. Confira a internet e abra a aba de novo.')));
+    });
+  return caixa;
 }
 
 // ── campos ───────────────────────────────────────────────────────────────────

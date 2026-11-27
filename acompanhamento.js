@@ -44,7 +44,8 @@
   // ── API ────────────────────────────────────────────────────────────────────
 
   class ErroApi extends Error {
-    constructor(status, msg) { super(msg); this.status = status; }
+    /** `dados`: o resto da resposta de erro (ex.: pasta_existente na aba Documentos). */
+    constructor(status, msg, dados = {}) { super(msg); this.status = status; this.dados = dados; }
   }
 
   async function chamar(url, opcoes) {
@@ -57,7 +58,7 @@
       atualizarTopo();
       telaLogin('Sua sessão expirou. Entre de novo.');
     }
-    if (!r.ok) throw new ErroApi(r.status, dados.erro || 'Algo deu errado.');
+    if (!r.ok) throw new ErroApi(r.status, dados.erro || 'Algo deu errado.', dados);
     return dados;
   }
 
@@ -245,7 +246,7 @@
 
   let modCredito = null;
   function carregarCredito() {
-    modCredito ||= import('/acompanhamento-credito.js?v=2').then(async (m) => {
+    modCredito ||= import('/acompanhamento-credito.js?v=3').then(async (m) => {
       await m.iniciar({
         h, get, post, app, dlg, estado, avisar, acao, abrirDialogo, barraEquipe, fmtDataHora,
         modelos: async () => (estado.modelos ||= await get('modelos')),

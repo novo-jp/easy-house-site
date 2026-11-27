@@ -52,6 +52,7 @@ const ia = {
   messages: {
     create: async (corpo) => {
       ia.pedidos += 1;
+      ia.ultimo = corpo;
       const r = fila.shift();
       if (r instanceof Error) throw r;
       return {
@@ -145,6 +146,8 @@ describe('quem pode', () => {
       ['GET', 'documentos', { ficha_id: id }], ['POST', 'consentimento_documentos', { ficha_id: id, aceito: true }],
       ['POST', 'enviar_documento', { ficha_id: id, pessoa: 'REQ', arquivo: foto() }],
       ['POST', 'apagar_documento', { id, confirmacao: 'apagar' }],
+      ['POST', 'corrigir_documento', { id, detalhe: 'Verso' }], ['POST', 'reprocessar_documento', { id }],
+      ['GET', 'miniaturas', { ficha_id: id }],
     ]) {
       assert.equal((await chamar('cliente', metodo, acao, dados)).status, 403, `cliente em ${acao}`);
       assert.equal((await chamar(null, metodo, acao, dados)).status, 401, `visitante em ${acao}`);
@@ -443,6 +446,153 @@ describe('apagar documento', () => {
     assert.equal((await post('admin', 'apagar_ficha', { id, confirmacao: 'apagar' })).status, 200);
     assert.equal(sbf.db.tabelas.acomp_ficha_arquivo.length, 0);
     assert.equal(doDrive().length, 1);
+  });
+});
+
+describe('corrigir documento', () => {
+  test('troca tipo/detalhe/pessoa: renomeia no Drive e a leitura passa a usar o que o corretor disse', async () => {
+    const id = await fichaCom();
+    fila.push(leitura('Outro', { campos: [{ campo: 'total_bruto', valor: 300000, confianca: 'media', trecho_origem: null }] }));
+    const { arquivo } = await enviar('ana', id);
+    assert.equal(arquivo.nome_arquivo, '99_REQ_Outro_p1.jpg');
+
+    const r = await post('ana', 'corrigir_documento', { id: arquivo.id, codigo: 'Holerite', detalhe: '2026-09' });
+    assert.equal(r.status, 200, r.erro);
+    assert.equal(r.arquivo.nome_arquivo, '06_REQ_Holerite_2026-09.jpg');
+    assert.equal(r.arquivo.codigo, 'Holerite');
+    assert.equal(r.arquivo.detalhe, '2026-09');
+    assert.equal(r.arquivo.extracao.corrigido, true);
+    assert.equal(r.arquivo.extracao.campos.ano_mes.valor, '2026-09');
+    assert.equal(g.arquivos[arquivo.drive_file_id].name, '06_REQ_Holerite_2026-09.jpg', 'renomeado no Drive');
+
+    const co = await post('ana', 'corrigir_documento', { id: arquivo.id, pessoa: 'CO' });
+    assert.equal(co.arquivo.nome_arquivo, '06_CO_Holerite_2026-09.jpg');
+    assert.deepEqual(co.arquivo.extracao, r.arquivo.extracao, 'mudar de pessoa não mexe na leitura');
+    assert.equal(g.arquivos[arquivo.drive_file_id].name, '06_CO_Holerite_2026-09.jpg');
+    assert.equal(ia.pedidos, 1, 'corrigir não gasta IA');
+  });
+
+  test('detalhe fora do padrão, tipo inventado e outro corretor são recusados', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    const { arquivo } = await enviar('ana', id);
+    const tenta = (dados, quem = 'ana') => post(quem, 'corrigir_documento', { id: arquivo.id, ...dados });
+    assert.equal((await tenta({ detalhe: 'frente de novo' })).status, 422);
+    assert.match((await tenta({ codigo: 'Gensen', detalhe: '25' })).erro, /2025/);
+    assert.equal((await tenta({ codigo: 'Passaporte' })).status, 422);
+    assert.equal((await tenta({ pessoa: 'X' })).status, 422);
+    assert.equal((await tenta({ detalhe: 'Verso' }, 'bia')).status, 404);
+    assert.equal((await tenta({ detalhe: 'Verso' }, 'cliente')).status, 403);
+    assert.equal(g.arquivos[arquivo.drive_file_id].name, '01_REQ_ZairyuCard_Frente.jpg');
+  });
+
+  test('nome já usado ganha _2; o Drive falhou: o registro volta como estava', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu(), zairyu('Verso'));
+    await enviar('ana', id);
+    const { arquivo } = await enviar('ana', id);
+    const r = await post('ana', 'corrigir_documento', { id: arquivo.id, detalhe: 'Frente' });
+    assert.equal(r.arquivo.nome_arquivo, '01_REQ_ZairyuCard_Frente_2.jpg');
+
+    g.falhar.patch = [503, 503, 503];
+    const f = await post('ana', 'corrigir_documento', { id: arquivo.id, detalhe: 'Verso' });
+    assert.equal(f.status, 502);
+    const linha = sbf.db.tabelas.acomp_ficha_arquivo.find((x) => x.id === arquivo.id);
+    assert.equal(linha.nome_arquivo, '01_REQ_ZairyuCard_Frente_2.jpg');
+    assert.equal(linha.detalhe, 'Frente');
+    assert.equal(g.arquivos[arquivo.drive_file_id].name, '01_REQ_ZairyuCard_Frente_2.jpg');
+  });
+
+  test('documento que não chegou ao Drive não se corrige (manda de novo)', async () => {
+    const id = await fichaCom();
+    fila.push(Object.assign(new Error('overloaded'), { status: 529 }));
+    const { arquivo } = await enviar('ana', id);
+    assert.equal((await post('ana', 'corrigir_documento', { id: arquivo.id, codigo: 'Gensen', detalhe: '2025' })).status, 409);
+  });
+});
+
+describe('reprocessar documento', () => {
+  test('baixa do Drive, lê de novo, renomeia e soma o consumo', async () => {
+    const id = await fichaCom();
+    fila.push(leitura('Outro'));
+    const { arquivo } = await enviar('ana', id);
+    fila.push(holerite('2026-10'));
+    const r = await post('ana', 'reprocessar_documento', { id: arquivo.id });
+    assert.equal(r.status, 200, r.erro);
+    assert.equal(r.arquivo.status, 'extraido');
+    assert.equal(r.arquivo.nome_arquivo, '06_REQ_Holerite_2026-10.jpg');
+    assert.equal(r.arquivo.tokens_entrada, 4000, 'soma as duas leituras');
+    assert.equal(g.arquivos[arquivo.drive_file_id].name, '06_REQ_Holerite_2026-10.jpg');
+    const enviado = ia.ultimo.messages[0].content.find((c) => c.type === 'image');
+    assert.equal(enviado.source.data, JPEG.toString('base64'), 'a IA recebe os bytes que estão no Drive');
+    assert.doesNotMatch(JSON.stringify(ia.ultimo.messages), /O corretor conferiu/);
+  });
+
+  test('depois de corrigir, a correção vai como dica', async () => {
+    const id = await fichaCom();
+    fila.push(leitura('Outro'));
+    const { arquivo } = await enviar('ana', id);
+    await post('ana', 'corrigir_documento', { id: arquivo.id, codigo: 'ZairyuCard', detalhe: 'Verso' });
+    fila.push(zairyu('Verso'));
+    const r = await post('ana', 'reprocessar_documento', { id: arquivo.id });
+    assert.match(JSON.stringify(ia.ultimo.messages), /O corretor conferiu o arquivo e diz que o tipo é ZairyuCard, verso/);
+    assert.equal(r.arquivo.extracao.campos.nascimento.valor, '1990-05-12', 'os campos vêm da releitura');
+    assert.equal(r.arquivo.extracao.corrigido, true);
+
+    // a IA insiste em outro tipo: fica o do corretor, com aviso
+    fila.push(leitura('Menkyo', { lado: 'Frente' }));
+    const r2 = await post('ana', 'reprocessar_documento', { id: arquivo.id });
+    assert.equal(r2.arquivo.codigo, 'ZairyuCard');
+    assert.equal(r2.arquivo.nome_arquivo, '01_REQ_ZairyuCard_Verso.jpg');
+    assert.match(r2.arquivo.extracao.avisos.join(' '), /ficou o que o corretor corrigiu/);
+  });
+
+  test('マイナンバー na releitura: arquivo vai para a lixeira e o registro fica bloqueado', async () => {
+    const id = await fichaCom();
+    fila.push(leitura('Gensen', { campos: [{ campo: 'ano', valor: 2025, confianca: 'alta', trecho_origem: null }] }));
+    const { arquivo } = await enviar('ana', id, { arquivo: foto(PDF, 'application/pdf') });
+    fila.push(leitura('Gensen', { tem_my_number: true }));
+    const r = await post('ana', 'reprocessar_documento', { id: arquivo.id });
+    assert.equal(r.arquivo.status, 'bloqueado');
+    assert.equal(r.arquivo.drive_file_id, null);
+    assert.equal(r.arquivo.nome_arquivo, '');
+    assert.equal(g.arquivos[arquivo.drive_file_id].trashed, true);
+  });
+
+  test('falha da IA vira erro sem perder o arquivo; arquivo sumido do Drive dá 409', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    const { arquivo } = await enviar('ana', id);
+    fila.push(Object.assign(new Error('overloaded'), { status: 529 }));
+    const r = await post('ana', 'reprocessar_documento', { id: arquivo.id });
+    assert.equal(r.arquivo.status, 'erro');
+    assert.equal(r.arquivo.drive_file_id, arquivo.drive_file_id);
+    assert.equal(r.arquivo.nome_arquivo, arquivo.nome_arquivo);
+
+    g.arquivos[arquivo.drive_file_id].trashed = true;
+    const sumiu = await post('ana', 'reprocessar_documento', { id: arquivo.id });
+    assert.equal(sumiu.status, 409);
+    assert.match(sumiu.erro, /não está mais no Drive/);
+    assert.equal((await post('bia', 'reprocessar_documento', { id: arquivo.id })).status, 404);
+  });
+});
+
+describe('miniaturas', () => {
+  test('data: URL por documento; sem miniatura ou com falha → null; outro corretor não vê', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu(), zairyu('Verso'), Object.assign(new Error('x'), { status: 529 }));
+    const a = (await enviar('ana', id)).arquivo;
+    const b = (await enviar('ana', id)).arquivo;
+    const c = (await enviar('ana', id)).arquivo;   // erro: sem arquivo no Drive
+    g.arquivos[b.drive_file_id].miniatura = false;
+    const r = await get('ana', 'miniaturas', { ficha_id: id });
+    assert.equal(r.status, 200);
+    assert.match(r.miniaturas[a.id], /^data:image\/jpeg;base64,/);
+    assert.equal(r.miniaturas[b.id], null);
+    assert.equal(c.id in r.miniaturas, false);
+    assert.equal((await get('bia', 'miniaturas', { ficha_id: id })).status, 404);
+    const pedidosAoGoogle = g.chamadas.filter((x) => x.url.hostname === 'lh3.googleusercontent.com');
+    assert.equal(pedidosAoGoogle.length, 1);
   });
 });
 

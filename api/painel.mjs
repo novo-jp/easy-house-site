@@ -25,11 +25,12 @@ import {
   fichaNova, limparParte, PARTES_DA_FICHA, statusValido, limparBancos, completarBancos, jurosDoProcesso,
 } from '../lib/acompanhamento-credito.mjs';
 import {
-  verificarDrive, tokenOidcDe, credenciais, pastasComNome, pastaViva, criarPasta, enviarArquivo,
-  mandarParaLixeira, nomeDaPasta, linkDaPasta, linkDoArquivo,
+  verificarDrive, tokenOidcDe, tokenDeAcesso, credenciais, pastasComNome, pastaViva, criarPasta, enviarArquivo,
+  baixarArquivo, miniatura, renomear, mandarParaLixeira, nomeDaPasta, linkDaPasta, linkDoArquivo,
 } from '../lib/google-drive.mjs';
 import {
-  lerDocumento, ErroLeitura, MIMES, nomeArquivo, conteudoBate, iaConfigurada,
+  lerDocumento, ErroLeitura, MIMES, CODIGOS, nomeArquivo, conteudoBate, iaConfigurada,
+  detalheValido, DICA_DETALHE, extracaoCorrigida,
 } from '../lib/documentos-ia.mjs';
 
 const MODELOS = JSON.parse(readFileSync(new URL('../lib/acompanhamento-modelos.json', import.meta.url), 'utf8'));
@@ -926,6 +927,40 @@ async function pastaDoCliente(f, decisao, { cred, raizId }) {
 }
 
 /**
+ * Grava o arquivo com o primeiro nome livre na ficha: 01_REQ_X_Frente.jpg,
+ * depois _2, _3. O índice único (ficha_id, nome_arquivo) segura dois envios
+ * ao mesmo tempo — quem perde tenta o próximo número.
+ * `gravar(nome)` faz o PATCH; devolve a linha gravada, ou null se não achou nome.
+ */
+async function comNomeUnico(fichaId, partes, gravar, { atual = '' } = {}) {
+  const usados = new Set((await sb(`acomp_ficha_arquivo?select=nome_arquivo&ficha_id=eq.${fichaId}&nome_arquivo=neq.`))
+    .map((x) => x.nome_arquivo).filter((n) => n !== atual));
+  for (let n = 1; n <= 30; n += 1) {
+    const nome = nomeArquivo({ ...partes, n });
+    if (usados.has(nome)) continue;
+    try {
+      return await gravar(nome);
+    } catch (e) {
+      if (!/23505/.test(e.message)) throw e;
+      usados.add(nome);
+    }
+  }
+  return null;
+}
+
+async function documentoDoPerfil(perfil, id) {
+  exigirUuid(id, 'documento');
+  const [arq] = await sb(`acomp_ficha_arquivo?select=${CAMPOS_ARQUIVO}&id=eq.${id}`).catch(semTabelaDocs);
+  if (!arq) throw new Recusa(404, 'documento não encontrado');
+  await exigirFicha(perfil, arq.ficha_id, 'id');   // 404 também para quem não é dono
+  return arq;
+}
+
+const gravarDocumento = async (id, mudanca) => (await sb(`acomp_ficha_arquivo?id=eq.${id}&select=${CAMPOS_ARQUIVO}`, {
+  method: 'PATCH', prefer: 'return=representation', body: { ...mudanca, atualizado_em: agora() },
+}))[0];
+
+/**
  * Um arquivo: confere, lê com a IA, dá o nome, salva no Drive e grava a
  * proposta. Corpo: { ficha_id, pessoa: 'REQ'|'CO', arquivo: { mime, base64 },
  * pasta?: { acao, id } }. Responde { arquivo, pasta } — o arquivo pode voltar
@@ -961,9 +996,7 @@ async function enviarDocumento(perfil, b, req) {
     body: { ficha_id: f.id, pessoa, mime, tamanho: bytes.length, status: 'processando', enviado_por: perfil.user_id },
   });
   const id = linha.id;
-  const gravar = async (mudanca) => (await sb(`acomp_ficha_arquivo?id=eq.${id}&select=${CAMPOS_ARQUIVO}`, {
-    method: 'PATCH', prefer: 'return=representation', body: { ...mudanca, atualizado_em: agora() },
-  }))[0];
+  const gravar = (mudanca) => gravarDocumento(id, mudanca);
   const responder = (arq) => ({ arquivo: comLink(arq), pasta: resumoPasta(pasta) });
 
   // 1. leitura
@@ -989,20 +1022,9 @@ async function enviarDocumento(perfil, b, req) {
     }));
   }
 
-  // 3. nome único na ficha (o índice único segura dois envios ao mesmo tempo)
-  const usados = new Set((await sb(`acomp_ficha_arquivo?select=nome_arquivo&ficha_id=eq.${f.id}&nome_arquivo=neq.`))
-    .map((x) => x.nome_arquivo));
-  let arq = null;
-  for (let n = 1; n <= 30 && !arq; n += 1) {
-    const nome = nomeArquivo({ codigo: ex.codigo, pessoa, detalhe: ex.detalhe, mime, n });
-    if (usados.has(nome)) continue;
-    try {
-      arq = await gravar({ codigo: ex.codigo, detalhe: ex.detalhe, nome_arquivo: nome, extracao: ex, ...uso });
-    } catch (e) {
-      if (!/23505/.test(e.message)) throw e;
-      usados.add(nome);
-    }
-  }
+  // 3. nome único na ficha
+  const arq = await comNomeUnico(f.id, { codigo: ex.codigo, pessoa, detalhe: ex.detalhe, mime },
+    (nome) => gravar({ codigo: ex.codigo, detalhe: ex.detalhe, nome_arquivo: nome, extracao: ex, ...uso }));
   if (!arq) return responder(await gravar({ status: 'erro', erro: 'nomes demais iguais nesta ficha', extracao: ex, ...uso }));
 
   // 4. Drive
@@ -1019,10 +1041,7 @@ async function enviarDocumento(perfil, b, req) {
 
 /** Exclui o documento: o arquivo vai para a lixeira do Drive (30 dias) e o registro sai. */
 async function apagarDocumento(perfil, b, req) {
-  exigirUuid(b.id, 'documento');
-  const [arq] = await sb(`acomp_ficha_arquivo?select=id,ficha_id,drive_file_id&id=eq.${b.id}`).catch(semTabelaDocs);
-  if (!arq) throw new Recusa(404, 'documento não encontrado');
-  await exigirFicha(perfil, arq.ficha_id, 'id');   // 404 também para quem não é dono
+  const arq = await documentoDoPerfil(perfil, b.id);
   if (String(b.confirmacao || '').trim().toLowerCase() !== 'apagar') throw new Recusa(422, 'confirmação ausente');
   if (arq.drive_file_id) {
     const { cred } = driveDaRequisicao(req);
@@ -1031,6 +1050,135 @@ async function apagarDocumento(perfil, b, req) {
   await sb(`acomp_ficha_arquivo?id=eq.${arq.id}`, { method: 'DELETE' });
   console.log('[documentos] apagado', { id: arq.id, por: perfil.usuario });
   return { ok: true };
+}
+
+/**
+ * O corretor corrige de quem é, o tipo ou o detalhe (Frente/Verso, ano, mês,
+ * credor). O arquivo é renomeado no Drive e a leitura passa a usar o que ele
+ * digitou. Corpo: { id, pessoa?, codigo?, detalhe? }.
+ */
+async function corrigirDocumento(perfil, b, req) {
+  const arq = await documentoDoPerfil(perfil, b.id);
+  if (!arq.drive_file_id) throw new Recusa(409, 'este documento não está no Drive — mande o arquivo de novo');
+  const pessoa = b.pessoa === undefined ? arq.pessoa : b.pessoa;
+  if (!['REQ', 'CO'].includes(pessoa)) throw new Recusa(422, 'pessoa inválida');
+  const codigo = b.codigo === undefined ? arq.codigo : b.codigo;
+  if (!CODIGOS[codigo]) throw new Recusa(422, 'tipo de documento inválido');
+  const detalhe = b.detalhe === undefined ? arq.detalhe : String(b.detalhe ?? '').trim();
+  if (!detalheValido(codigo, detalhe)) {
+    throw new Recusa(422, `detalhe inválido para ${codigo} — use ${DICA_DETALHE[codigo]}`);
+  }
+  if (pessoa === arq.pessoa && codigo === arq.codigo && detalhe === arq.detalhe) return { arquivo: comLink(arq) };
+
+  const { cred } = driveDaRequisicao(req);
+  // só mudar de pessoa não mexe na leitura; tipo/detalhe passam a valer o que o corretor disse
+  const extracao = codigo === arq.codigo && detalhe === arq.detalhe ? arq.extracao : extracaoCorrigida(arq.extracao, { codigo, detalhe });
+  const novo = await comNomeUnico(arq.ficha_id, { codigo, pessoa, detalhe, mime: arq.mime },
+    (nome) => gravarDocumento(arq.id, { pessoa, codigo, detalhe, nome_arquivo: nome, extracao }), { atual: arq.nome_arquivo });
+  if (!novo) throw new Recusa(409, 'nomes demais iguais nesta ficha');
+  if (novo.nome_arquivo !== arq.nome_arquivo) {
+    try {
+      await renomear(cred, arq.drive_file_id, novo.nome_arquivo);
+    } catch (e) {
+      // o Drive não renomeou: volta o registro como estava, para os dois não divergirem
+      await gravarDocumento(arq.id, {
+        pessoa: arq.pessoa, codigo: arq.codigo, detalhe: arq.detalhe, nome_arquivo: arq.nome_arquivo, extracao: arq.extracao,
+      });
+      console.log('[documentos] erro ao renomear', { id: arq.id, status: e.status, motivo: e.motivo });
+      throw new Recusa(502, 'o Drive não renomeou o arquivo — nada mudou; tente de novo');
+    }
+  }
+  console.log('[documentos] corrigido', { id: arq.id, por: perfil.usuario });
+  return { arquivo: comLink(novo) };
+}
+
+/**
+ * Lê de novo com a IA, baixando o arquivo do Drive. Se o corretor tinha
+ * corrigido o tipo, ele vai como dica. O consumo soma ao da primeira leitura.
+ */
+async function reprocessarDocumento(perfil, b, req) {
+  const arq = await documentoDoPerfil(perfil, b.id);
+  if (!arq.drive_file_id) throw new Recusa(409, 'este arquivo não está no Drive — mande de novo');
+  if (!iaConfigurada()) throw new Recusa(503, 'a leitura por IA não está configurada (ANTHROPIC_API_KEY na Vercel)');
+  const { cred } = driveDaRequisicao(req);
+
+  let bytes;
+  try {
+    bytes = await baixarArquivo(cred, arq.drive_file_id, { max: MAX_BYTES });
+  } catch (e) {
+    if (e.status === 404) throw new Recusa(409, 'o arquivo não está mais no Drive (apagado ou movido para fora de Processos) — exclua e mande de novo');
+    if (e.status === 413) throw new Recusa(413, 'o arquivo no Drive passou de 3 MB — mande uma versão menor');
+    throw e;
+  }
+  const soma = (uso) => ({
+    tokens_entrada: arq.tokens_entrada + (uso?.entrada || 0),
+    tokens_cache_leitura: arq.tokens_cache_leitura + (uso?.cache_leitura || 0),
+    tokens_cache_escrita: arq.tokens_cache_escrita + (uso?.cache_escrita || 0),
+    tokens_saida: arq.tokens_saida + (uso?.saida || 0),
+  });
+  const dica = arq.extracao?.corrigido ? { codigo: arq.codigo, lado: arq.extracao.lado } : null;
+
+  let lido;
+  try {
+    lido = await lerDocumento({ bytes, mime: arq.mime, pessoa: arq.pessoa, dica });
+  } catch (e) {
+    const conhecido = e instanceof ErroLeitura;
+    console.log('[documentos] erro na releitura', { id: arq.id, motivo: conhecido ? e.motivo : 'inesperado', status: e?.status });
+    return { arquivo: comLink(await gravarDocumento(arq.id, {
+      status: 'erro', erro: conhecido ? e.message : 'falha na leitura por IA', ...soma(e.uso),
+    })) };
+  }
+  let ex = lido.extracao;
+  if (dica && !ex.tem_my_number) {
+    // o que o corretor corrigiu vale mais que a releitura; a IA só completa os campos
+    const discorda = ex.codigo !== arq.codigo || (ex.detalhe && ex.detalhe !== arq.detalhe);
+    ex = extracaoCorrigida(ex, { codigo: arq.codigo, detalhe: arq.detalhe });
+    if (discorda) ex.avisos = [...(ex.avisos || []), 'A releitura sugeriu outro tipo ou detalhe; ficou o que o corretor corrigiu.'].slice(0, 10);
+  }
+
+  if (ex.tem_my_number) {
+    await mandarParaLixeira(cred, arq.drive_file_id).catch((e) => { if (e.status !== 404) throw e; });
+    console.log('[documentos] bloqueado na releitura', { id: arq.id });
+    return { arquivo: comLink(await gravarDocumento(arq.id, {
+      status: 'bloqueado', drive_file_id: null, nome_arquivo: '', codigo: ex.codigo,
+      extracao: { codigo: ex.codigo, lado: ex.lado, bloqueio: 'my_number' }, erro: AVISO_MY_NUMBER,
+      modelo: lido.modelo, ...soma(lido.uso),
+    })) };
+  }
+
+  const mudanca = { status: 'extraido', erro: null, modelo: lido.modelo, ...soma(lido.uso) };
+  const novo = await comNomeUnico(arq.ficha_id, { codigo: ex.codigo, pessoa: arq.pessoa, detalhe: ex.detalhe, mime: arq.mime },
+    (nome) => gravarDocumento(arq.id, { ...mudanca, codigo: ex.codigo, detalhe: ex.detalhe, nome_arquivo: nome, extracao: ex }),
+    { atual: arq.nome_arquivo });
+  if (!novo) throw new Recusa(409, 'nomes demais iguais nesta ficha');
+  if (novo.nome_arquivo !== arq.nome_arquivo) {
+    await renomear(cred, arq.drive_file_id, novo.nome_arquivo).catch(async (e) => {
+      await gravarDocumento(arq.id, { nome_arquivo: arq.nome_arquivo, codigo: arq.codigo, detalhe: arq.detalhe });
+      console.log('[documentos] erro ao renomear na releitura', { id: arq.id, status: e.status });
+      throw new Recusa(502, 'a leitura nova foi gravada, mas o Drive não renomeou o arquivo — use "Corrigir"');
+    });
+  }
+  console.log('[documentos] relido', { id: arq.id, status: 'extraido', modelo: lido.modelo, ...tokensDe(lido.uso) });
+  return { arquivo: comLink(novo) };
+}
+
+/** Miniaturas dos arquivos da ficha, pelo servidor (o navegador não acessa o Drive). */
+async function miniaturasDaFicha(perfil, b, req) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id');
+  const linhas = (await sb(`acomp_ficha_arquivo?select=id,drive_file_id&ficha_id=eq.${f.id}&order=criado_em`).catch(semTabelaDocs))
+    .filter((l) => l.drive_file_id).slice(0, 60);
+  if (!linhas.length) return { miniaturas: {} };
+  const { cred } = driveDaRequisicao(req);
+  await tokenDeAcesso(cred);   // uma troca de token só, antes das chamadas em paralelo
+  const miniaturas = {};
+  const fila = [...linhas];
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (fila.length) {
+      const l = fila.shift();
+      miniaturas[l.id] = await miniatura(cred, l.drive_file_id).catch(() => null);
+    }
+  }));
+  return { miniaturas };
 }
 
 // ── usuários ────────────────────────────────────────────────────────────────
@@ -1156,6 +1304,9 @@ const ACOES = {
   consentimento_documentos: ['POST', 'equipe', registrarConsentimento],
   enviar_documento: ['POST', 'equipe', enviarDocumento],
   apagar_documento: ['POST', 'equipe', apagarDocumento],
+  corrigir_documento: ['POST', 'equipe', corrigirDocumento],
+  reprocessar_documento: ['POST', 'equipe', reprocessarDocumento],
+  miniaturas:       ['GET',  'equipe', miniaturasDaFicha],
 
   criar_processo:   ['POST', 'equipe', criarProcesso],
   editar_processo:  ['POST', 'equipe', editarProcesso],

@@ -18,7 +18,13 @@ export function criarGoogleFalso({ raiz = 'raiz-1', drive = 'drive-1', conta = '
   const falhar = {};
 
   const novoId = () => `g${(seq += 1).toString().padStart(4, '0')}`;
-  const resp = (status, corpo) => ({ ok: status >= 200 && status < 300, status, json: async () => corpo, text: async () => JSON.stringify(corpo) });
+  const resp = (status, corpo, tipo = 'application/json') => ({
+    ok: status >= 200 && status < 300, status,
+    headers: { get: (k) => (k.toLowerCase() === 'content-type' ? tipo : null) },
+    json: async () => corpo, text: async () => JSON.stringify(corpo),
+    arrayBuffer: async () => (Buffer.isBuffer(corpo) ? corpo : Buffer.from(JSON.stringify(corpo))),
+  });
+  const MINIATURA = Buffer.from([0xFF, 0xD8, 0xFF, 0xDB, 0x00, 0x01]);
   const consumirFalha = (tipo) => {
     const s = falhar[tipo];
     if (!s) return null;
@@ -58,6 +64,12 @@ export function criarGoogleFalso({ raiz = 'raiz-1', drive = 'drive-1', conta = '
       return resp(200, { accessToken: 'tok-1', expireTime: new Date(Date.now() + 3600_000).toISOString() });
     }
     if (op.headers?.Authorization !== 'Bearer tok-1') return resp(401, { error: { message: 'sem token' } });
+    if (u.hostname === 'lh3.googleusercontent.com') {
+      const s = consumirFalha('miniatura');
+      if (s) return resp(s, { error: { message: 'falha simulada' } });
+      const fid = u.pathname.match(/^\/drive-thumb\/([^=]+)=s\d+$/)?.[1];
+      return arquivos[fid] ? resp(200, MINIATURA, 'image/jpeg') : resp(404, { error: { message: 'sem miniatura' } });
+    }
     if (u.searchParams.get('supportsAllDrives') !== 'true') return resp(404, { error: { message: 'sem supportsAllDrives' } });
 
     if (u.pathname === '/upload/drive/v3/files' && metodo === 'POST') {
@@ -92,7 +104,17 @@ export function criarGoogleFalso({ raiz = 'raiz-1', drive = 'drive-1', conta = '
     }
     const f = arquivos[id];
     if (!f) return resp(404, { error: { message: 'File not found' } });
-    if (metodo === 'GET') return resp(200, { id, name: f.name, mimeType: f.mimeType, trashed: f.trashed, driveId: drive });
+    if (metodo === 'GET' && u.searchParams.get('alt') === 'media') {
+      const s = consumirFalha('baixar');
+      if (s) return resp(s, { error: { message: 'falha simulada' } });
+      return f.bytes ? resp(200, f.bytes, f.mimeType) : resp(403, { error: { message: 'não é arquivo' } });
+    }
+    if (metodo === 'GET') {
+      return resp(200, {
+        id, name: f.name, mimeType: f.mimeType, trashed: f.trashed, driveId: drive, size: f.bytes ? String(f.bytes.length) : undefined,
+        thumbnailLink: f.bytes && f.miniatura !== false ? `https://lh3.googleusercontent.com/drive-thumb/${id}=s220` : undefined,
+      });
+    }
     if (metodo === 'PATCH') {
       const s = consumirFalha('patch');
       if (s) return resp(s, { error: { message: 'falha simulada' } });
