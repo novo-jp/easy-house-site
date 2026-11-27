@@ -246,7 +246,7 @@
 
   let modCredito = null;
   function carregarCredito() {
-    modCredito ||= import('/acompanhamento-credito.js?v=6').then(async (m) => {
+    modCredito ||= import('/acompanhamento-credito.js?v=7').then(async (m) => {
       await m.iniciar({
         h, get, post, app, dlg, estado, avisar, acao, abrirDialogo, barraEquipe, fmtDataHora,
         modelos: async () => (estado.modelos ||= await get('modelos')),

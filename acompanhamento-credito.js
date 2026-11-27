@@ -326,7 +326,7 @@ let modDocs = null;
 function abaDocumentos() {
   const f = S.f;
   const caixa = h('div', {}, h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando…')));
-  modDocs ||= import('/acompanhamento-documentos.js?v=4').then((m) => {
+  modDocs ||= import('/acompanhamento-documentos.js?v=5').then((m) => {
     m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou: () => estado.eu, gravarAntes });
     return m;
   });

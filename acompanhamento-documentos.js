@@ -872,7 +872,8 @@ function cartaoPdfs(E, f) {
     resultadoPdf(E.pdfs.kojin));
 
   const impressos = IMPRESSOS.map(([tipo, titulo, explica]) => {
-    const b = h('button', { class: 'btn btn--mini', type: 'button', disabled: !consentiu }, 'Salvar no Drive');
+    // Sem consentimento também: a ficha e o plano já são combinados com o cliente (28/11/2026).
+    const b = h('button', { class: 'btn btn--mini', type: 'button' }, 'Salvar no Drive');
     b.onclick = () => acao(b, async () => {
       await gravarAntes(E.id);   // o que está na tela vai antes para o banco de dados
       const r = await comPasta(E, (extra) => post('salvar_impresso', { ficha_id: E.id, tipo, ...extra }));
@@ -891,9 +892,8 @@ function cartaoPdfs(E, f) {
 
   return h('section', { class: 'cartao' },
     h('h2', { class: 'cred-h' }, 'PDFs para o banco', h('small', { class: 'cred-jp' }, '提出用')),
-    h('p', { class: 'mudo pequeno', style: 'margin:0 0 4px' }, consentiu
-      ? 'Vão para a pasta do cliente no Drive. Gerar de novo atualiza o mesmo arquivo (o Drive guarda a versão anterior).'
-      : 'Registre o consentimento do cliente (em "Enviar documentos") para salvar PDFs no Drive.'),
+    h('p', { class: 'mudo pequeno', style: 'margin:0 0 4px' },
+      'Vão para a pasta do cliente no Drive. Gerar de novo atualiza o mesmo arquivo (o Drive guarda a versão anterior).'),
     kojin, impressos);
 }
 

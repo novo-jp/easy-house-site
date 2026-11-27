@@ -738,9 +738,12 @@ describe('PDFs para o banco', () => {
     assert.doesNotMatch(logs.join('\n'), /SILVA|Maria Teste/);
   });
 
-  test('salvar impresso: sem consentimento, 409; pasta com o mesmo nome, a mesma pergunta do envio', async () => {
-    const sem = await fichaCom('ana', 'Silva Teste', { consentir: false });
-    assert.equal((await post('ana', 'salvar_impresso', { ficha_id: sem, tipo: 'ficha' })).status, 409);
+  test('salvar impresso: não pede o consentimento da aba Documentos; pasta com o mesmo nome, a mesma pergunta do envio', async () => {
+    const sem = await fichaCom('ana', 'Souza Teste', { consentir: false });
+    const livre = await post('ana', 'salvar_impresso', { ficha_id: sem, tipo: 'ficha' });
+    assert.equal(livre.status, 200, livre.erro);
+    assert.equal(livre.pasta.nome, 'SOUZA TESTE');
+    assert.deepEqual(pdfsNoDrive('ローン審査用シート.pdf')[0].parents, [livre.pasta.id]);
 
     g.arquivos.antiga = { name: 'SILVA TESTE', mimeType: PASTA, parents: ['raiz-1'], trashed: false };
     const id = await fichaCom('ana', 'Silva Teste');

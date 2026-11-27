@@ -1268,8 +1268,10 @@ async function gerarKojinShorui(perfil, b, req) {
 async function salvarImpresso(perfil, b, req) {
   const tipo = ['ficha', 'sim'].includes(b.tipo) ? b.tipo : null;
   if (!tipo) throw new Recusa(422, 'tipo inválido — ficha ou sim');
+  // Sem exigir o consentimento da aba Documentos: a ficha e o plano já são
+  // combinados com o cliente (decisão da Easy House, 28/11/2026). O
+  // consentimento é para a leitura dos documentos dele pela IA.
   const f = await exigirFicha(perfil, b.ficha_id);
-  if (!f.consentimento_em) throw new Recusa(409, 'marque antes o consentimento do cliente (aba Documentos)');
   const drv = driveDaRequisicao(req);
   const pasta = await pastaDoCliente(f, b.pasta, drv);
   const responsavel = await responsavelDa(f);
