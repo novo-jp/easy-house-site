@@ -24,7 +24,7 @@ const AUDIENCIA = '//iam.googleapis.com/projects/1234567890/locations/global/wor
 
 /** Google falso: STS, iamcredentials, drives.get, files.get e files.list. */
 function googleFalso({
-  drive = 200, api = 'ligada', capacidades = {}, pastas = [...PASTAS_DE_STATUS, 'HAYASHIDA MARISA', 'SILVA JOAO'],
+  pasta = 200, api = 'ligada', capacidades = {}, pastas = [...PASTAS_DE_STATUS, 'HAYASHIDA MARISA', 'SILVA JOAO'],
   sts = 'ok', personificar = 'ok',
 } = {}) {
   const chamadas = [];
@@ -59,10 +59,10 @@ function googleFalso({
     if (api === 'desligada') {
       return resp(403, { error: { message: 'Google Drive API has not been used in project 1 before or it is disabled.', errors: [{ reason: 'accessNotConfigured' }] } });
     }
-    if (u.pathname === `/drive/v3/drives/${DRIVE}`) {
-      return drive === 200 ? resp(200, { id: DRIVE, name: 'EASY HOUSE' }) : resp(404, { error: { message: 'Shared drive not found', errors: [{ reason: 'notFound' }] } });
-    }
+    // a conta não é membro do Drive compartilhado: drives.get daria 404
+    assert.doesNotMatch(u.pathname, /\/drives\//);
     if (u.pathname === `/drive/v3/files/${RAIZ}`) {
+      if (pasta !== 200) return resp(404, { error: { message: `File not found: ${RAIZ}.`, errors: [{ reason: 'notFound' }] } });
       return resp(200, {
         id: RAIZ, name: 'Processos', mimeType: PASTA_MIME, driveId: DRIVE, trashed: false,
         capabilities: { canAddChildren: true, canRename: true, canListChildren: true, canTrashChildren: true, canMoveChildrenWithinDrive: true, ...capacidades },
@@ -70,7 +70,8 @@ function googleFalso({
     }
     if (u.pathname === '/drive/v3/files') {
       assert.equal(u.searchParams.get('includeItemsFromAllDrives'), 'true');
-      assert.equal(u.searchParams.get('driveId'), DRIVE);
+      assert.equal(u.searchParams.get('corpora'), 'allDrives');
+      assert.equal(u.searchParams.get('driveId'), null);
       return resp(200, { files: pastas.map((name) => ({ name })) });
     }
     throw new Error(`rota inesperada ${u.href}`);
@@ -118,7 +119,6 @@ describe('conferência da configuração', () => {
     const r = await verificarDrive({ env: ENV, fetch: g.fetch, oidc: OIDC });
     assert.equal(r.ok, true, r.problema);
     assert.equal(r.token_oidc_da_vercel, 'recebido');
-    assert.equal(r.drive_compartilhado, 'EASY HOUSE');
     assert.equal(r.pasta_raiz.nome, 'Processos');
     assert.deepEqual(Object.values(r.pastas_de_status), [true, true, true, true]);
     assert.equal(r.pastas_de_clientes_na_raiz, 2);
@@ -131,8 +131,8 @@ describe('conferência da configuração', () => {
     assert.ok(g.chamadas.filter((c) => c.url.hostname === 'www.googleapis.com').every((c) => (c.op.method || 'GET') === 'GET'));
   });
 
-  test('conta de serviço fora do Drive compartilhado → diz para adicioná-la', async () => {
-    const r = await verificarDrive({ env: ENV, oidc: OIDC, fetch: googleFalso({ drive: 404 }).fetch });
+  test('pasta Processos não compartilhada com a conta → diz para compartilhar só ela', async () => {
+    const r = await verificarDrive({ env: ENV, oidc: OIDC, fetch: googleFalso({ pasta: 404 }).fetch });
     assert.equal(r.ok, false);
     assert.match(r.o_que_fazer, /Gerente de conteúdo/);
   });
