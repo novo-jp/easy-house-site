@@ -287,7 +287,7 @@ describe('conferência do Google Drive (etapa 1 dos documentos)', () => {
   test('só o administrador; sem variáveis, diz o que falta e não chama o Google', async () => {
     novoBanco();
     const guardadas = {};
-    for (const k of ['GOOGLE_SERVICE_ACCOUNT_JSON', 'GDRIVE_ROOT_FOLDER_ID', 'GDRIVE_SHARED_DRIVE_ID', 'ANTHROPIC_API_KEY']) {
+    for (const k of ['GCP_PROJECT_NUMBER', 'GCP_WORKLOAD_IDENTITY_POOL_ID', 'GCP_WORKLOAD_IDENTITY_POOL_PROVIDER_ID', 'GCP_SERVICE_ACCOUNT_EMAIL', 'GDRIVE_ROOT_FOLDER_ID', 'GDRIVE_SHARED_DRIVE_ID', 'ANTHROPIC_API_KEY', 'VERCEL_OIDC_TOKEN']) {
       guardadas[k] = process.env[k]; delete process.env[k];
     }
     try {
@@ -297,7 +297,8 @@ describe('conferência do Google Drive (etapa 1 dos documentos)', () => {
       const r = await get('admin', 'verificar_drive');
       assert.equal(r.status, 200);
       assert.equal(r.ok, false);
-      assert.equal(r.variaveis.GOOGLE_SERVICE_ACCOUNT_JSON, 'faltando');
+      assert.equal(r.variaveis.GCP_PROJECT_NUMBER, 'faltando');
+      assert.equal(r.token_oidc_da_vercel, 'faltando');
       assert.equal(r.variaveis.GDRIVE_ROOT_FOLDER_ID, 'faltando');
     } finally {
       for (const [k, v] of Object.entries(guardadas)) if (v !== undefined) process.env[k] = v;

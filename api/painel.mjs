@@ -24,7 +24,7 @@ import { calcular, validarEntrada, entradaPadrao, MODELOS_SIMULACAO } from '../l
 import {
   fichaNova, limparParte, PARTES_DA_FICHA, statusValido, limparBancos, completarBancos, jurosDoProcesso,
 } from '../lib/acompanhamento-credito.mjs';
-import { verificarDrive } from '../lib/google-drive.mjs';
+import { verificarDrive, tokenOidcDe } from '../lib/google-drive.mjs';
 
 const MODELOS = JSON.parse(readFileSync(new URL('../lib/acompanhamento-modelos.json', import.meta.url), 'utf8'));
 const BUCKET = 'acompanhamento';
@@ -922,7 +922,7 @@ const ACOES = {
   ficha_processo:   ['POST', 'equipe', fichaParaProcesso],
 
   // documentos do cliente (Drive + leitura por IA)
-  verificar_drive:  ['GET',  'admin',  () => verificarDrive()],   // só lê; não muda nada no Drive
+  verificar_drive:  ['GET',  'admin',  (_p, _q, req) => verificarDrive({ oidc: tokenOidcDe(req) })],   // só lê; não muda nada no Drive
 
   criar_processo:   ['POST', 'equipe', criarProcesso],
   editar_processo:  ['POST', 'equipe', editarProcesso],
@@ -1005,7 +1005,8 @@ export default async function handler(req, res) {
     }
     if (!NIVEL_OK[nivel](perfil)) throw new Recusa(403, 'sem permissão');
 
-    const dados = await fn(perfil, req.method === 'GET' ? params : corpo);
+    // req vai junto só para quem precisa do token OIDC da Vercel (Google Drive)
+    const dados = await fn(perfil, req.method === 'GET' ? params : corpo, req);
     return res.status(200).json(dados ?? { ok: true });
   } catch (e) {
     if (e instanceof Recusa) return res.status(e.status).json({ erro: e.message });
