@@ -882,7 +882,8 @@ async function listarDocumentos(perfil, b) {
  * A pasta do cliente em "Processos".
  *   - Já tem e ela não foi para a lixeira → usa.
  *   - Não tem → cria com o nome da ficha em MAIÚSCULAS; ficha sem nome →
- *     "NOVO – {id curto}" (renomeada quando o nome for aplicado na ficha).
+ *     "NOVO – {id curto}" (ganha o nome em marcar_aplicados, quando a leitura
+ *     preenche a ficha).
  *   - Já existe pasta com esse nome em Processos ou numa pasta de status →
  *     409 com as pastas, e o corretor responde em b.pasta:
  *     { acao: 'vincular', id } (é o mesmo cliente) ou { acao: 'nova' } ("NOME (2)").
@@ -1076,8 +1077,10 @@ async function corrigirDocumento(perfil, b, req) {
   const { cred } = driveDaRequisicao(req);
   // só mudar de pessoa não mexe na leitura; tipo/detalhe passam a valer o que o corretor disse
   const extracao = codigo === arq.codigo && detalhe === arq.detalhe ? arq.extracao : extracaoCorrigida(arq.extracao, { codigo, detalhe });
+  // já aplicado volta a "lido": a aba Documentos põe na ficha de novo, como o corretor corrigiu
+  const status = arq.status === 'aplicado' ? 'extraido' : arq.status;
   const novo = await comNomeUnico(arq.ficha_id, { codigo, pessoa, detalhe, mime: arq.mime },
-    (nome) => gravarDocumento(arq.id, { pessoa, codigo, detalhe, nome_arquivo: nome, extracao }), { atual: arq.nome_arquivo });
+    (nome) => gravarDocumento(arq.id, { pessoa, codigo, detalhe, nome_arquivo: nome, extracao, status }), { atual: arq.nome_arquivo });
   if (!novo) throw new Recusa(409, 'nomes demais iguais nesta ficha');
   if (novo.nome_arquivo !== arq.nome_arquivo) {
     try {
@@ -1085,7 +1088,7 @@ async function corrigirDocumento(perfil, b, req) {
     } catch (e) {
       // o Drive não renomeou: volta o registro como estava, para os dois não divergirem
       await gravarDocumento(arq.id, {
-        pessoa: arq.pessoa, codigo: arq.codigo, detalhe: arq.detalhe, nome_arquivo: arq.nome_arquivo, extracao: arq.extracao,
+        pessoa: arq.pessoa, codigo: arq.codigo, detalhe: arq.detalhe, nome_arquivo: arq.nome_arquivo, extracao: arq.extracao, status: arq.status,
       });
       console.log('[documentos] erro ao renomear', { id: arq.id, status: e.status, motivo: e.motivo });
       throw new Recusa(502, 'o Drive não renomeou o arquivo — nada mudou; tente de novo');
@@ -1166,12 +1169,13 @@ async function reprocessarDocumento(perfil, b, req) {
 }
 
 /**
- * Depois que a ficha gravou o que o corretor aplicou na tela de revisão, os
- * documentos de onde veio a proposta passam a "aplicado". Corpo: { ficha_id, ids }.
- * Só muda o status — os valores entram na ficha pelo salvar_ficha de sempre.
+ * Depois que a ficha gravou a leitura (a aba Documentos aplica sozinha), os
+ * documentos passam a "aplicado". Corpo: { ficha_id, ids, nome_lido }. Só
+ * muda o status — os valores entram na ficha pelo salvar_ficha de sempre.
+ * A pasta do cliente ganha aqui o nome que a leitura pôs na ficha.
  */
-async function marcarAplicados(perfil, b) {
-  const f = await exigirFicha(perfil, b.ficha_id, 'id');
+async function marcarAplicados(perfil, b, req) {
+  const f = await exigirFicha(perfil, b.ficha_id, 'id,nome,drive_pasta_id,drive_pasta_nome');
   const ids = Array.isArray(b.ids) ? [...new Set(b.ids)] : [];
   if (!ids.length || ids.length > 100) throw new Recusa(422, 'lista de documentos inválida');
   ids.forEach((id) => exigirUuid(id, 'documento'));
@@ -1179,7 +1183,36 @@ async function marcarAplicados(perfil, b) {
     method: 'PATCH', prefer: 'return=representation', body: { status: 'aplicado', atualizado_em: agora() },
   }).catch(semTabelaDocs);
   console.log('[documentos] aplicados', { ficha: f.id, n: linhas.length, por: perfil.usuario });
-  return { aplicados: linhas.map((l) => l.id) };
+  const pasta = await nomearPasta(f, req, { nomeLido: b.nome_lido === true }).catch((e) => {
+    console.log('[documentos] pasta sem nome novo', { ficha: f.id, status: e.status });
+    return null;
+  });
+  return { aplicados: linhas.map((l) => l.id), ...(pasta ? { pasta: resumoPasta(pasta) } : {}) };
+}
+
+/**
+ * A pasta nasce com o nome que a ficha tinha no primeiro envio: "NOVO – {id
+ * curto}" (sem nome) ou o que o corretor digitou no lead ("joão"). Quando a
+ * leitura põe o nome do documento na ficha (nomeLido), ou a pasta ainda é
+ * "NOVO – …", ela passa a se chamar como o cliente. Já existe pasta com esse
+ * nome → "NOME (2)": nunca junta com outra sozinha.
+ */
+async function nomearPasta(f, req, { nomeLido = false } = {}) {
+  const base = nomeDaPasta(f.nome);
+  const atual = String(f.drive_pasta_nome || '');
+  if (!f.drive_pasta_id || !base || (!nomeLido && !atual.startsWith('NOVO – '))) return null;
+  if (atual === base || (atual.startsWith(base) && /^ \(\d\)$/.test(atual.slice(base.length)))) return null;   // já é o nome do cliente
+  const { cred, raizId } = driveDaRequisicao(req);
+  let nome = null;
+  for (let n = 1; n <= 9 && !nome; n += 1) {
+    const tentativa = n === 1 ? base : `${base} (${n})`;
+    if (!(await pastasComNome(cred, tentativa, { raizId })).length) nome = tentativa;
+  }
+  if (!nome) return null;
+  await renomear(cred, f.drive_pasta_id, nome);
+  await sb(`acomp_ficha?id=eq.${f.id}`, { method: 'PATCH', body: { drive_pasta_nome: nome } });
+  console.log('[documentos] pasta nomeada', { ficha: f.id, pasta: f.drive_pasta_id });
+  return { id: f.drive_pasta_id, nome };
 }
 
 /** Miniaturas dos arquivos da ficha, pelo servidor (o navegador não acessa o Drive). */

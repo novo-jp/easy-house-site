@@ -475,6 +475,16 @@ describe('corrigir documento', () => {
     assert.equal(ia.pedidos, 1, 'corrigir não gasta IA');
   });
 
+  test('já aplicado na ficha volta a "lido" ao ser corrigido — a aba põe na ficha de novo', async () => {
+    const id = await fichaCom();
+    fila.push(zairyu());
+    const { arquivo } = await enviar('ana', id);
+    assert.deepEqual((await post('ana', 'marcar_aplicados', { ficha_id: id, ids: [arquivo.id] })).aplicados, [arquivo.id]);
+    const r = await post('ana', 'corrigir_documento', { id: arquivo.id, detalhe: 'Verso' });
+    assert.equal(r.status, 200, r.erro);
+    assert.equal(r.arquivo.status, 'extraido');
+  });
+
   test('detalhe fora do padrão, tipo inventado e outro corretor são recusados', async () => {
     const id = await fichaCom();
     fila.push(zairyu());
@@ -595,6 +605,46 @@ describe('marcar aplicados', () => {
     assert.deepEqual(r.aplicados, [a.id]);
     const st = Object.fromEntries(sbf.db.tabelas.acomp_ficha_arquivo.map((x) => [x.id, x.status]));
     assert.deepEqual([st[a.id], st[b.id], st[c.id]], ['aplicado', 'erro', 'extraido']);
+    assert.equal(r.pasta, undefined, 'pasta com nome de cliente não muda');
+  });
+
+  test('pasta NOVO ganha o nome que a leitura pôs na ficha; nome já usado → (2); depois não mexe mais', async () => {
+    const semNome = async (nome) => {
+      const id = await fichaCom('ana', '');
+      fila.push(zairyu());
+      const { arquivo, pasta } = await enviar('ana', id);
+      assert.match(pasta.nome, /^NOVO – /);
+      const { ficha } = await get('ana', 'ficha', { id });
+      const s = await post('ana', 'salvar_ficha', { id, versao: ficha.versao, mudanca: { ficha: { ...ficha.ficha, nome } } });
+      assert.equal(s.status, 200, s.erro);
+      return { id, arquivo, pasta };
+    };
+    const um = await semNome('Silva Teste Joao');
+    const r = await post('ana', 'marcar_aplicados', { ficha_id: um.id, ids: [um.arquivo.id] });
+    assert.equal(r.status, 200, r.erro);
+    assert.equal(r.pasta.nome, 'SILVA TESTE JOAO');
+    assert.equal(r.pasta.id, um.pasta.id, 'a mesma pasta, renomeada');
+    assert.equal(g.arquivos[um.pasta.id].name, 'SILVA TESTE JOAO');
+    assert.equal((await get('ana', 'documentos', { ficha_id: um.id })).pasta.nome, 'SILVA TESTE JOAO');
+    assert.equal((await post('ana', 'marcar_aplicados', { ficha_id: um.id, ids: [um.arquivo.id] })).pasta, undefined);
+
+    const dois = await semNome('silva teste joao');
+    const r2 = await post('ana', 'marcar_aplicados', { ficha_id: dois.id, ids: [dois.arquivo.id] });
+    assert.equal(r2.pasta.nome, 'SILVA TESTE JOAO (2)', 'nunca junta com a pasta de outra ficha');
+  });
+
+  test('pasta com o nome digitado no lead: ganha o nome lido no documento só com nome_lido', async () => {
+    const id = await fichaCom('ana', 'joão');
+    fila.push(zairyu());
+    const { arquivo, pasta } = await enviar('ana', id);
+    assert.equal(pasta.nome, 'JOÃO');
+    const { ficha } = await get('ana', 'ficha', { id });
+    assert.equal((await post('ana', 'salvar_ficha', { id, versao: ficha.versao, mudanca: { ficha: { ...ficha.ficha, nome: 'TESTE MIHON' } } })).status, 200);
+    assert.equal((await post('ana', 'marcar_aplicados', { ficha_id: id, ids: [arquivo.id] })).pasta, undefined, 'sem nome_lido: fica');
+    const r = await post('ana', 'marcar_aplicados', { ficha_id: id, ids: [arquivo.id], nome_lido: true });
+    assert.equal(r.pasta.nome, 'TESTE MIHON');
+    assert.equal(g.arquivos[pasta.id].name, 'TESTE MIHON');
+    assert.equal((await post('ana', 'marcar_aplicados', { ficha_id: id, ids: [arquivo.id], nome_lido: true })).pasta, undefined, 'já tem o nome');
   });
 });
 

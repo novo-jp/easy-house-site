@@ -69,7 +69,7 @@ export function iniciar(ctx) {
   pronto ||= new Promise((ok) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/acompanhamento-credito.css?v=6';
+    link.href = '/acompanhamento-credito.css?v=7';
     link.onload = link.onerror = () => ok();
     document.head.append(link);
   });
@@ -326,7 +326,7 @@ let modDocs = null;
 function abaDocumentos() {
   const f = S.f;
   const caixa = h('div', {}, h('section', { class: 'cartao' }, h('p', { class: 'mudo' }, 'Carregando…')));
-  modDocs ||= import('/acompanhamento-documentos.js?v=5').then((m) => {
+  modDocs ||= import('/acompanhamento-documentos.js?v=6').then((m) => {
     m.iniciar({ h, get, post, avisar, acao, abrirDialogo, dlg, fmtDataHora, aplicarNaFicha, quemSou: () => estado.eu, gravarAntes });
     return m;
   });
@@ -340,14 +340,15 @@ function abaDocumentos() {
 }
 
 /**
- * A tela de revisão da aba Documentos aplica pelo mesmo caminho de sempre:
+ * A aba Documentos põe a leitura na ficha pelo mesmo caminho de sempre:
  * muda S.f, marca as partes e grava com salvarAgora (versão, conflito e
  * nova tentativa incluídos). `mudar(ficha)` devolve as partes que mexeu.
- * Devolve { salvo } — false quando a gravação ficou para a nova tentativa.
+ * Devolve { salvo } — false quando a gravação ficou para a nova tentativa —
+ * ou { fechada: true } quando o corretor já abriu outra ficha.
  */
 async function aplicarNaFicha(id, mudar) {
-  if (!S.f || S.f.id !== id) throw new Error('Esta ficha não está mais aberta. Abra de novo e revise.');
-  if (S.conflito) throw new Error('A ficha foi alterada em outra tela. Recarregue antes de aplicar.');
+  if (!S.f || S.f.id !== id) return { salvo: false, fechada: true };
+  if (S.conflito) throw new Error('A ficha foi alterada em outra tela. Recarregue a página para a leitura entrar.');
   await salvarAgora();   // o que já estava por gravar vai antes, com a versão certa
   const partes = mudar(S.f);
   if (!partes.length) return { salvo: true };
@@ -357,8 +358,25 @@ async function aplicarNaFicha(id, mudar) {
   }
   for (const p of partes) marcar(p);
   await salvarAgora();
-  if (S.conflito) throw new Error('A ficha foi alterada em outra tela — o que você aplicou agora não foi salvo. Recarregue e aplique de novo.');
+  if (S.conflito) throw new Error('A ficha foi alterada em outra tela — a leitura não foi gravada. Recarregue a página.');
+  redesenharAbaAberta();
   return { salvo: !S.sujo.size };
+}
+
+/**
+ * A leitura chega enquanto o corretor está em outra aba (Ficha, Crédito…):
+ * redesenha para ele ver os valores novos. Digitando num campo, espera ele
+ * sair do campo — o que já digitou está em S.f e volta no desenho novo.
+ */
+function redesenharAbaAberta() {
+  if (!S.f || S.aba === 'documentos') return;
+  const f = S.f;
+  const ativo = document.activeElement;
+  if (ativo && app.contains(ativo) && /^(INPUT|SELECT|TEXTAREA)$/.test(ativo.tagName)) {
+    ativo.addEventListener('blur', () => setTimeout(() => { if (S.f === f && S.aba !== 'documentos') desenhar(); }, 0), { once: true });
+    return;
+  }
+  desenhar();
 }
 
 /**

@@ -176,8 +176,6 @@ input.num, td.num, th.num, .num { text-align: right; font-variant-numeric: tabul
   display: grid; gap: 10px; justify-items: start; padding: 14px 16px; margin-bottom: 14px;
   border-radius: var(--r-p); border-left: 4px solid var(--latao); background: var(--latao-claro);
 }
-.doc-consent__linha { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; font-size: .93rem; cursor: pointer; }
-.doc-consent__linha input { width: 20px; height: 20px; margin-top: 2px; }
 .doc-pessoa { border: 0; padding: 0; margin: 0 0 12px; display: flex; gap: 8px; flex-wrap: wrap; }
 .doc-pessoa legend { font-size: .84rem; color: var(--tinta-media); font-weight: 600; padding: 0; margin-bottom: 6px; }
 .doc-pessoa__op {
@@ -251,7 +249,7 @@ input.num, td.num, th.num, .num { text-align: right; font-variant-numeric: tabul
 .doc-alertas { display: grid; gap: 8px; }
 .doc-alertas + .doc-alertas { margin-top: 14px; }
 .doc-alerta__docs { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 4px; }
-.doc-alerta__docs .doc-rev__doc { max-width: 100%; }
+.doc-alerta__docs .doc-ref { max-width: 100%; }
 .doc-cobranca { display: flex; gap: 6px 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--linha); }
 .doc-cobranca__dlg { width: min(560px, 100%); }
 .doc-cobranca__texto {
@@ -275,60 +273,16 @@ input.num, td.num, th.num, .num { text-align: right; font-variant-numeric: tabul
 .doc-pdf__feito { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; padding: 8px 10px; border-radius: var(--r-p); background: var(--papel-alto); }
 .doc-pdf__feito a { font-weight: 600; overflow-wrap: anywhere; }
 
-/* revisão: campo | na ficha | proposto | confiança | documento */
-.doc-chamada { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
-.doc-voltar { padding: 0; min-height: 32px; }
-.doc-rev__amostra { background: var(--latao-claro); padding: 0 6px; border-radius: 4px; font-weight: 600; color: var(--latao-texto); }
-.doc-rev__rolagem { overflow-x: auto; }
-.doc-rev { width: 100%; border-collapse: collapse; font-size: .9rem; }
-.doc-rev th {
-  text-align: left; font-size: .76rem; font-weight: 600; color: var(--tinta-media);
-  padding: 6px 8px; border-bottom: 1px solid var(--linha-forte); white-space: nowrap;
-}
-.doc-rev td { padding: 8px; border-bottom: 1px solid var(--linha); vertical-align: top; overflow-wrap: anywhere; }
-.doc-rev td small { display: block; }
-.doc-rev .cred-jp { margin-left: 0; }
-.doc-rev__ck { width: 36px; }
-.doc-rev__ck input { width: 20px; height: 20px; margin: 2px 0 0; cursor: pointer; }
-.doc-rev__ck input:disabled { cursor: not-allowed; }
-.doc-rev tr.doc-rev--destaque > td { background: var(--latao-claro); }
-.doc-rev__campo { font-weight: 600; }
-.doc-rev__nota { color: var(--latao-texto); font-size: .8rem; }
-.doc-rev__doc { display: block; font-size: .8rem; max-width: 190px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.doc-rev td:nth-child(3) { min-width: 7.5em; }
-.doc-rev__opcoes { display: grid; gap: 6px; }
-.doc-rev__opcao { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
-.doc-rev__opcao input { margin-top: 3px; width: 18px; height: 18px; flex: none; }
-.doc-rev__renda { margin-top: 14px; border-top: 1px solid var(--linha); padding-top: 10px; }
-.doc-rev__renda > summary { cursor: pointer; font-weight: 600; min-height: 32px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-.doc-rev__explica { margin: 6px 0 8px; padding-left: 18px; font-size: .86rem; color: var(--tinta-media); }
-.doc-rev__meses input[type="checkbox"] { width: 18px; height: 18px; }
-.doc-rev__fora td { color: var(--tinta-fraca); }
-.doc-rev__emp { margin-top: 14px; border-top: 1px solid var(--linha); padding-top: 10px; }
-.doc-rev__emp h4 { margin: 0 0 4px; font-size: .95rem; }
-.doc-rev__iguais { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 4px; font-size: .86rem; }
-.doc-rev__iguais li { display: flex; gap: 8px; justify-content: space-between; border-bottom: 1px solid var(--linha); padding: 4px 0; }
-.doc-rev__iguais strong { text-align: right; overflow-wrap: anywhere; }
-.doc-rev__iguais small { display: block; }
-.doc-rev__rodape {
-  display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap;
-  position: sticky; bottom: 0; z-index: 5; padding: 10px 0; background: var(--papel);
-  border-top: 1px solid var(--linha);
-}
-@media (max-width: 640px) {
-  /* no celular cada linha vira um bloco: rótulo à esquerda, valor à direita */
-  .doc-rev thead { display: none; }
-  .doc-rev, .doc-rev tbody, .doc-rev tr, .doc-rev td { display: block; width: auto; }
-  .doc-rev tr { position: relative; border-bottom: 1px solid var(--linha-forte); padding: 6px 0 6px 40px; }
-  .doc-rev td { border: 0; padding: 3px 8px; }
-  .doc-rev td.doc-rev__ck { position: absolute; left: 0; top: 8px; width: 36px; padding: 0 0 0 8px; background: none !important; }
-  .doc-rev td[data-rotulo]:nth-child(n+3)::before {
-    content: attr(data-rotulo); display: block; font-size: .72rem; font-weight: 600; color: var(--tinta-fraca);
-  }
-  .doc-rev td.num { text-align: left; }
-  .doc-rev tr.doc-rev--destaque { background: var(--latao-claro); }
-  .doc-rev__rodape .btn { flex: 1 1 auto; }
-}
+/* conferir na ficha: o que a leitura pôs e vale um olhar (só informa) */
+.doc-ref { display: block; font-size: .8rem; max-width: 190px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.doc-conferir + .doc-conferir { margin-top: 14px; }
+.doc-conferir__lista { list-style: none; margin: 4px 0 0; padding: 0; }
+.doc-conferir__item { display: grid; gap: 2px; padding: 8px 0; border-top: 1px solid var(--linha); font-size: .9rem; }
+.doc-conferir__cab { display: flex; gap: 2px 12px; flex-wrap: wrap; justify-content: space-between; align-items: baseline; }
+.doc-conferir__campo { font-weight: 600; }
+.doc-conferir__valor { overflow-wrap: anywhere; text-align: right; margin-left: auto; }
+.doc-conferir__texto { font-size: .82rem; color: var(--latao-texto); }
+.doc-conferir--diferente .doc-conferir__texto { color: var(--tinta-media); }
 @media (max-width: 520px) {
   .doc-arq { grid-template-columns: 56px minmax(0, 1fr); gap: 10px; }
   .doc-arq > .doc-mini { width: 56px; height: 56px; }

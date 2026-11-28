@@ -1,13 +1,13 @@
 /**
- * lib/documentos-revisao.mjs — a proposta para a ficha a partir dos
- * documentos lidos. Dados inventados.
+ * lib/documentos-revisao.mjs — o que os documentos lidos dizem para a ficha
+ * e a aplicação automática (sem tela de revisão). Dados inventados.
  * Rodar: node --test tests/*.test.mjs
  */
 
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  propostasDaPessoa, propostasDaFicha, aplicarEscolhas, contarPropostas, normEndereco,
+  propostasDaPessoa, propostasDaFicha, aplicarLeitura, paraConferir, normEndereco,
 } from '../lib/documentos-revisao.mjs';
 
 let seq = 0;
@@ -28,18 +28,17 @@ const HOJE = { hoje: '2026-11-27' };
 const L = (p, campo) => p.linhas.find((l) => l.campo === campo);
 
 describe('campos pessoais', () => {
-  test('ficha vazia + confiança alta: marcado; média: desmarcado e destacado', () => {
+  test('ficha vazia: novo, com a confiança da leitura', () => {
     const p = propostasDaPessoa([
       doc('ZairyuCard', { nome: 'SILVA JOAO', nascimento: '1990-05-12', nacionalidade: 'ブラジル', permanente: ['teiju', 'media'] }, { lado: 'Frente' }),
     ], {}, HOJE);
     assert.equal(L(p, 'nome').estado, 'novo');
-    assert.equal(L(p, 'nome').marcado, true);
-    assert.equal(L(p, 'nome').destaque, false);
-    assert.equal(L(p, 'permanente').marcado, false);
-    assert.equal(L(p, 'permanente').destaque, true);
+    assert.equal(L(p, 'nome').opcoes[0].confianca, 'alta');
+    assert.equal(L(p, 'permanente').estado, 'novo');
+    assert.equal(L(p, 'permanente').opcoes[0].confianca, 'media');
   });
 
-  test('ficha preenchida: igual (mesmo com outra grafia) ou diferente (desmarcado)', () => {
+  test('ficha preenchida: igual (mesmo com outra grafia) ou diferente', () => {
     const p = propostasDaPessoa([
       doc('ZairyuCard', { nome: 'SILVA JOAO', endereco: '愛知県碧南市見本町１丁目２番地３' }, { lado: 'Frente' }),
     ], { nome: 'joao  silva', endereco: '愛知県碧南市見本町1-2-3' }, HOJE);
@@ -47,8 +46,6 @@ describe('campos pessoais', () => {
     assert.equal(L(p, 'endereco').estado, 'igual', '丁目/番地 e largura não importam');
     const q = propostasDaPessoa([doc('ZairyuCard', { nascimento: '1990-05-12' })], { nascimento: '1990-05-21' }, HOJE);
     assert.equal(L(q, 'nascimento').estado, 'diferente');
-    assert.equal(L(q, 'nascimento').marcado, false);
-    assert.equal(L(q, 'nascimento').destaque, true);
     assert.equal(L(q, 'nascimento').atual, '1990-05-21');
   });
 
@@ -69,17 +66,15 @@ describe('campos pessoais', () => {
     const c = L(q, 'endereco');
     assert.equal(c.estado, 'conflito');
     assert.equal(c.opcoes.length, 2);
-    assert.equal(c.escolha, null, 'o corretor escolhe');
-    assert.equal(c.marcado, false);
+    assert.equal(c.escolha, null, 'sem valor na ficha: a aplicação fica com a primeira opção');
     assert.equal(L(q, 'cep').estado, 'conflito');
 
-    // depois que o corretor escolheu e aplicou, o conflito não volta a pedir revisão
+    // a ficha já tem um dos valores: igual, com o outro na nota
     const r = propostasDaPessoa(docs, { endereco: '岐阜県見本市3-3' }, HOJE);
     const d = L(r, 'endereco');
     assert.equal(d.estado, 'igual');
     assert.equal(d.opcoes[d.escolha].valor, '岐阜県見本市3-3');
     assert.match(d.nota, /outro documento diz 愛知県碧南市新町2-2/);
-    assert.equal(contarPropostas([{ linhas: [d], renda: {}, emprestimos: [] }]).total, 0);
   });
 
   test('免許 propõe carteira = sim', () => {
@@ -141,27 +136,25 @@ describe('trabalho', () => {
     const p = propostasDaPessoa([doc('Gensen', { ano: 2025, renda_gensen: 4000000, empresa: '株式会社旧職' })], {}, HOJE);
     assert.equal(L(p, 'empresa').opcoes[0].confianca, 'media');
     assert.match(L(p, 'empresa').nota, /源泉徴収票/);
-    assert.equal(L(p, 'empresa').marcado, false);
   });
 });
 
 describe('renda', () => {
-  test('源泉徴収票 de ano inteiro: proposta gensen, alta, marcada se a ficha está vazia', () => {
+  test('源泉徴収票 de ano inteiro: proposta gensen, alta', () => {
     const p = propostasDaPessoa([
       doc('Gensen', { ano: 2025, renda_gensen: 4850000, empresa: '株式会社見本' }),
     ], { admissao: '2020-04-01', empresa: '見本' }, HOJE);
     const r = p.renda.linha;
     assert.deepEqual(r.opcoes[0].valor, { renda_anual: 4850000, renda_obs: 'gensen' });
     assert.equal(r.opcoes[0].confianca, 'alta');
-    assert.equal(r.marcado, true);
+    assert.equal(r.estado, 'novo');
   });
 
-  test('holerites: poucos meses → média e desmarcado; ficha já igual → igual', () => {
+  test('holerites: poucos meses → média; ficha já igual → igual', () => {
     const hs = ['2026-09', '2026-10'].map((m) => doc('Holerite', { ano_mes: m, tipo_pagamento: 'salario', total_bruto: 300000, transporte: 0 }));
     const p = propostasDaPessoa(hs, { admissao: '2026-06-01' }, HOJE);
     assert.equal(p.renda.linha.opcoes[0].valor.renda_obs, 'mikomi');
     assert.equal(p.renda.linha.opcoes[0].confianca, 'media');
-    assert.equal(p.renda.linha.marcado, false);
     const q = propostasDaPessoa(hs, { admissao: '2026-06-01', renda_anual: 3600000, renda_obs: 'mikomi' }, HOJE);
     assert.equal(q.renda.linha.estado, 'igual');
   });
@@ -193,61 +186,105 @@ describe('empréstimos', () => {
     assert.equal(p.emprestimos.length, 1);
     const e = p.emprestimos[0];
     assert.deepEqual(e.linha, { tipo: 'TOYOTA FINANCE', finalidade: 'carro', data: '2024-03-01', valor: 2000000, parcela: 35000, saldo: 1200000, quitar: '' });
-    assert.equal(e.marcado, true);
+    assert.equal(e.duplicata, null);
     assert.equal(e.origens.length, 2);
   });
 
-  test('já na ficha (mesmo credor + valor parecido): duplicata desmarcada; sem parcela: aviso', () => {
+  test('já na ficha (mesmo credor + valor parecido): duplicata; sem parcela: aviso', () => {
     const p = propostasDaPessoa([
       doc('Emprestimo', { credor: 'AEON CARD', valor_original: 500000, parcela: 10000, saldo: 300000 }),
       doc('Emprestimo', { credor: 'JACCS', valor_original: 800000, saldo: 400000 }),
     ], { emprestimos: [{ tipo: 'Aeon Card', valor: 520000, parcela: 10000, saldo: 290000, quitar: 'nao' }] }, HOJE);
     const [aeon, jaccs] = p.emprestimos;
     assert.equal(aeon.duplicata, 0);
-    assert.equal(aeon.marcado, false);
     assert.match(aeon.avisos.join(), /já estar na ficha/);
-    assert.equal(jaccs.marcado, false);
+    assert.equal(jaccs.duplicata, null);
     assert.match(jaccs.avisos.join(), /preencher manualmente/);
   });
 });
 
-describe('aplicar', () => {
-  test('só o que está marcado; conflito precisa de escolha; o original não muda', () => {
+describe('aplicar a leitura (sem revisão)', () => {
+  const todos = (docs) => new Set(docs.map((d) => d.id));
+
+  test('ficha vazia: entra tudo, com qualquer confiança; documentos que discordam: a primeira opção; o original não muda', () => {
     const pessoa = { nome: '', endereco: '', emprestimos: [{ tipo: 'X' }] };
-    const p = propostasDaPessoa([
+    const docs = [
       doc('ZairyuCard', { nome: 'SILVA JOAO', nascimento: ['1990-05-12', 'media'], endereco: 'A市1-1' }, { lado: 'Frente' }),
       doc('Menkyo', { endereco: 'B市2-2' }, { lado: 'Frente' }),
       doc('Emprestimo', { credor: 'JACCS', valor_original: 800000, parcela: 20000, saldo: 400000 }),
       doc('Gensen', { ano: 2025, renda_gensen: 4000000 }),
-    ], pessoa, HOJE);
-    let r = aplicarEscolhas(pessoa, p);
+    ];
+    const r = aplicarLeitura(pessoa, propostasDaPessoa(docs, pessoa, HOJE), todos(docs));
     assert.equal(r.pessoa.nome, 'SILVA JOAO');
-    assert.equal(r.pessoa.nascimento, undefined, 'média não entra sem o corretor marcar');
-    assert.equal(r.pessoa.endereco, '', 'conflito sem escolha não entra');
-    assert.equal(r.pessoa.emprestimos.length, 2);
-    assert.equal(pessoa.emprestimos.length, 1, 'original intacto');
-    assert.equal(r.pessoa.renda_anual, undefined, 'renda sem admissão: média, desmarcada');
-
-    L(p, 'endereco').escolha = 1; L(p, 'endereco').marcado = true;
-    L(p, 'nascimento').marcado = true;
-    p.renda.linha.marcado = true;
-    r = aplicarEscolhas(pessoa, p);
-    assert.equal(r.pessoa.endereco, L(p, 'endereco').opcoes[1].valor);
-    assert.equal(r.pessoa.nascimento, '1990-05-12');
+    assert.equal(r.pessoa.nascimento, '1990-05-12', 'confiança média também entra');
+    assert.equal(r.pessoa.endereco, 'A市1-1', 'o 在留カード vem antes do 免許');
+    assert.equal(r.pessoa.carteira, 'sim');
     assert.equal(r.pessoa.renda_anual, 4000000);
     assert.equal(r.pessoa.renda_obs, 'gensen');
-    assert.ok(r.campos.includes('emprestimos'));
-    assert.equal(r.ids.length, 4, 'os quatro documentos entraram');
+    assert.deepEqual(r.pessoa.emprestimos.map((e) => e.tipo), ['X', 'JACCS']);
+    assert.equal(pessoa.emprestimos.length, 1, 'original intacto');
+    assert.equal(pessoa.nome, '');
+    assert.deepEqual(r.mudancas.map((m) => m.campo).sort(),
+      ['carteira', 'emprestimos', 'endereco', 'nascimento', 'nome', 'renda_anual'].sort());
+  });
+
+  test('ficha com outro valor: documento novo substitui; o que o corretor corrigiu não volta atrás', () => {
+    const zc = doc('ZairyuCard', { nome: 'SILVA JOAO', nascimento: '1990-05-12' }, { lado: 'Frente' });
+    const digitada = { nome: 'João', nascimento: '1990-05-21' };   // digitado antes de o documento chegar
+    let r = aplicarLeitura(digitada, propostasDaPessoa([zc], digitada, HOJE), new Set([zc.id]));
+    assert.equal(r.pessoa.nome, 'SILVA JOAO');
+    assert.equal(r.pessoa.nascimento, '1990-05-12');
+    assert.deepEqual(r.mudancas.find((m) => m.campo === 'nascimento'),
+      { campo: 'nascimento', rotulo: ['Nascimento', '生年月日'], antes: '1990-05-21', depois: '1990-05-12' });
+
+    // o corretor corrigiu o nascimento; chega um holerite (o 在留カード já foi aplicado)
+    const hol = doc('Holerite', { ano_mes: '2026-10', tipo_pagamento: 'salario', total_bruto: 300000, transporte: 0 });
+    const corrigida = { ...r.pessoa, nascimento: '1990-06-12' };
+    r = aplicarLeitura(corrigida, propostasDaPessoa([zc, hol], corrigida, HOJE), new Set([hol.id]));
+    assert.equal(r.pessoa.nascimento, '1990-06-12');
+    assert.ok(!r.mudancas.some((m) => m.campo === 'nascimento'));
+  });
+
+  test('aplicar de novo não muda nada; empréstimo já na ficha não duplica; o que o corretor tirou não volta', () => {
+    const docs = [doc('ZairyuCard', { nome: 'SILVA JOAO' }), doc('Emprestimo', { credor: 'JACCS', valor_original: 800000, parcela: 20000, saldo: 400000 })];
+    const r1 = aplicarLeitura({}, propostasDaPessoa(docs, {}, HOJE), todos(docs));
+    const r2 = aplicarLeitura(r1.pessoa, propostasDaPessoa(docs, r1.pessoa, HOJE), todos(docs));
+    assert.deepEqual(r2.mudancas, []);
+    assert.equal(r2.pessoa.emprestimos.length, 1);
+    const semLinha = { ...r1.pessoa, emprestimos: [] };
+    const r3 = aplicarLeitura(semLinha, propostasDaPessoa(docs, semLinha, HOJE), new Set());
+    assert.equal(r3.pessoa.emprestimos.length, 0, 'documento já aplicado não põe a linha de volta');
+  });
+});
+
+describe('conferir', () => {
+  test('leitura incerta, documentos que discordam, ficha diferente do documento e parcela não lida', () => {
+    const docs = [
+      doc('ZairyuCard', { nome: 'SILVA JOAO', nascimento: ['1990-05-12', 'media'], endereco: 'A市1-1' }, { lado: 'Frente' }),
+      doc('Menkyo', { endereco: 'B市2-2' }, { lado: 'Frente' }),
+      doc('Emprestimo', { credor: 'JACCS', valor_original: 800000, saldo: 400000 }),
+    ];
+    const { pessoa } = aplicarLeitura({}, propostasDaPessoa(docs, {}, HOJE), new Set(docs.map((d) => d.id)));
+    pessoa.nome = 'SILVA JOAO PEDRO';   // o corretor mudou na ficha
+    const itens = paraConferir(propostasDaPessoa(docs, pessoa, HOJE), pessoa);
+    const de = (k) => itens.find((i) => i.k === k);
+    assert.equal(de('nascimento').tipo, 'conferir');
+    assert.match(de('nascimento').texto, /média/);
+    assert.match(de('endereco').texto, /outro documento diz B市2-2/);
+    assert.equal(de('nome').tipo, 'diferente');
+    assert.equal(de('nome').valor, 'SILVA JOAO PEDRO');
+    assert.deepEqual(de('nome').lido, ['SILVA JOAO']);
+    assert.match(itens.find((i) => i.campo === 'emprestimos').texto, /parcela/);
+    assert.equal(de('carteira'), undefined, 'o que bate e veio com confiança alta não aparece');
   });
 });
 
 describe('ficha inteira', () => {
-  test('co-devedor só se ativo; cada um com os seus documentos; contagem', () => {
+  test('co-devedor só se ativo; cada um com os seus documentos', () => {
     const arquivos = [doc('ZairyuCard', { nome: 'A' }), doc('ZairyuCard', { nome: 'B' }, { pessoa: 'CO' })];
     assert.equal(propostasDaFicha(arquivos, { ficha: {}, codevedor: { ativo: false } }, HOJE).length, 1);
     const ps = propostasDaFicha(arquivos, { ficha: {}, codevedor: { ativo: true } }, HOJE);
     assert.deepEqual(ps.map((p) => [p.pessoa, p.parte, L(p, 'nome').opcoes[0].valor]), [['REQ', 'ficha', 'A'], ['CO', 'codevedor', 'B']]);
-    assert.deepEqual(contarPropostas(ps), { novas: 2, revisar: 0, total: 2 });
   });
 
   test('normEndereco', () => {
