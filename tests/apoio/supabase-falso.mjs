@@ -40,6 +40,12 @@ const PADROES = {
   acomp_config: () => ({ atualizado_em: agora(), atualizado_por: null }),
   acomp_auditoria: () => ({ id: randomUUID(), em: agora(), solicitante: null, alvo: null, detalhes: {}, correlacao: null }),
   acomp_idempotencia: () => ({ resposta: null, criado_em: agora(), concluido_em: null }),
+  acomp_oauth_cliente: () => ({ nome: null, metodo: 'none', segredo_hash: null, documento: null, criado_em: agora(), atualizado_em: null }),
+  acomp_oauth_codigo: () => ({ usado: false, criado_em: agora() }),
+  acomp_oauth_conexao: () => ({
+    id: randomUUID(), cliente_nome: null, refresh_anterior_hash: null, refresh_girado_em: null, ultimo_uso: null,
+    revogado_em: null, revogado_por: null, criado_em: agora(),
+  }),
 };
 
 function separar(lista) {
@@ -90,6 +96,9 @@ const RESERVADOS = new Set(['select', 'order', 'limit', 'offset', 'on_conflict']
 /** Índices únicos que o painel usa como trava (os parciais do SQL). */
 const UNICOS = {
   acomp_idempotencia: [(a, b) => a.chave === b.chave],   // primary key
+  acomp_oauth_cliente: [(a, b) => a.client_id === b.client_id],
+  acomp_oauth_codigo: [(a, b) => a.codigo_hash === b.codigo_hash],
+  acomp_oauth_conexao: [(a, b) => a.acesso_hash === b.acesso_hash, (a, b) => a.refresh_hash === b.refresh_hash],
   acomp_ficha_arquivo: [
     (a, b) => a.nome_arquivo !== '' && a.ficha_id === b.ficha_id && a.nome_arquivo === b.nome_arquivo,
     (a, b) => a.drive_file_id != null && a.drive_file_id === b.drive_file_id,

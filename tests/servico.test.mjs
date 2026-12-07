@@ -7,7 +7,8 @@
  *   - versão: gravar com a versão velha é recusado, e duas gravações juntas
  *     não apagam uma à outra;
  *   - idempotência: repetir com a mesma chave não duplica;
- *   - o limite do Gabriel: lê tudo, grava só no que é de quem o autorizou;
+ *   - o limite do Gabriel: autorizado por administrador, grava em qualquer
+ *     processo (decisão de 08/12/2026); autorizado por corretor, só nos dele;
  *   - a auditoria não guarda conteúdo (nome de cliente, título).
  */
 
@@ -240,7 +241,7 @@ describe('idempotência: repetir o pedido não duplica', () => {
   });
 });
 
-describe('o limite do Gabriel (decisão 3: lê tudo, grava só no que é de quem autorizou)', () => {
+describe('Gabriel autorizado por CORRETOR: grava só no que é dele', () => {
   test('cria sempre com quem autorizou como corretor, mesmo pedindo outro', async () => {
     const { id } = await S.proc.criarProcesso(gabriel(), { cliente_nome: 'ITO', banco: 'rokin', corretor_id: U.lu });
     assert.equal(T().acomp_processo.find((x) => x.id === id).corretor_id, U.alan);
@@ -275,18 +276,21 @@ describe('o limite do Gabriel (decisão 3: lê tudo, grava só no que é de quem
     assert.ok(a.every((x) => x.ator === 'teste-alan' && x.solicitante === 'Alan'));
   });
 
-  test('nunca: editar o cadastro (nome, banco, corretor, arquivar) nem reabrir etapa', async () => {
+  test('no que é dele: edita o cadastro e reabre etapa; nunca troca corretor nem banco', async () => {
     const { id } = await S.proc.criarProcesso(painel('alan'), { cliente_nome: 'ITO', banco: 'rokin' });
     const etapa = T().acomp_etapa.find((e) => e.processo_id === id);
-    for (const campos of [{ cliente_nome: 'Outro' }, { corretor_id: U.lu }, { arquivado: true }, { banco: 'flat35' }]) {
+    for (const campos of [{ corretor_id: U.lu }, { banco: 'flat35' }, { cliente_nome: 'Outro', banco: 'flat35' }]) {
       await recusa(S.proc.editarProcesso(gabriel(), id, campos), 403);
     }
+    await S.proc.editarProcesso(gabriel(), id, { cliente_nome: 'ITO KENJI', arquivado: true });
     await S.proc.mexerEtapa(gabriel(), etapa.id, 'concluir');
-    await recusa(S.proc.mexerEtapa(gabriel(), etapa.id, 'reabrir'), 403);
+    await S.proc.mexerEtapa(gabriel(), etapa.id, 'reabrir');
     const p = T().acomp_processo.find((x) => x.id === id);
-    assert.equal(p.cliente_nome, 'ITO');
+    assert.equal(p.cliente_nome, 'ITO KENJI');
+    assert.equal(p.arquivado, true);
     assert.equal(p.corretor_id, U.alan);
-    assert.equal(p.arquivado, false);
+    assert.equal(p.banco, 'rokin');
+    assert.equal(etapa.concluida_em, null);
   });
 
   test('agenda da equipe: só os compromissos de quem autorizou', async () => {
@@ -304,5 +308,56 @@ describe('o limite do Gabriel (decisão 3: lê tudo, grava só no que é de quem
     const cli = S.base.contexto(PERFIS.cliente, { canal: 'gabriel' });
     await recusa(S.proc.criarProcesso(cli, { cliente_nome: 'X', banco: 'rokin' }), 403);
     await recusa(S.agenda.mexerCompromissoEquipe(cli, 'adicionar', { dono_id: U.cliente, titulo: 'X', data: '2026-12-22' }), 403);
+  });
+});
+
+describe('Gabriel autorizado por ADMINISTRADOR: sem trava por corretor (decisão de 08/12/2026)', () => {
+  const adm = () => gabriel('admin');
+
+  test('cria escolhendo o corretor (ex.: processo do Alan)', async () => {
+    const { id } = await S.proc.criarProcesso(adm(), { cliente_nome: 'ITO', banco: 'rokin', corretor_id: U.alan });
+    assert.equal(T().acomp_processo.find((x) => x.id === id).corretor_id, U.alan);
+  });
+
+  test('grava no processo de outro corretor sem trocar o corretor do cadastro', async () => {
+    const { id } = await S.proc.criarProcesso(painel('alan'), { cliente_nome: 'TANI', banco: 'rokin' });
+    const etapa = T().acomp_etapa.find((e) => e.processo_id === id);
+    await S.proc.mexerEtapa(adm(), etapa.id, 'data', { data: '2026-12-20T05:00:00Z' });
+    await S.proc.mexerEtapa(adm(), etapa.id, 'concluir');
+    await S.proc.mexerEtapa(adm(), etapa.id, 'reabrir');
+    const { evento } = await S.agenda.mexerCompromisso(adm(), id, 'adicionar', { titulo: 'Banco', data: '2026-12-22T01:00:00Z' });
+    await S.agenda.mexerCompromisso(adm(), id, 'remarcar', { evento_id: evento.id, data: '2026-12-23T01:00:00Z' });
+    await S.agenda.mexerCompromisso(adm(), id, 'remover', { evento_id: evento.id });
+    await S.proc.editarProcesso(adm(), id, { casa_titulo: 'Casa em Okazaki' });
+    const p = T().acomp_processo.find((x) => x.id === id);
+    assert.equal(p.corretor_id, U.alan);
+    assert.equal(p.casa_titulo, 'Casa em Okazaki');
+    assert.equal(etapa.data_prevista, '2026-12-20T05:00:00.000Z');
+    assert.deepEqual(p.extras.eventos, []);
+    const a = T().acomp_auditoria.filter((x) => x.canal === 'gabriel');
+    assert.ok(a.length >= 7);
+    assert.ok(a.every((x) => x.ator === 'teste-admin'));
+  });
+
+  test('ainda assim: não troca corretor nem banco', async () => {
+    const { id } = await S.proc.criarProcesso(painel('alan'), { cliente_nome: 'TANI', banco: 'rokin' });
+    await recusa(S.proc.editarProcesso(adm(), id, { corretor_id: U.lu }), 403);
+    await recusa(S.proc.editarProcesso(adm(), id, { banco: 'flat35' }), 403);
+  });
+
+  test('agenda da equipe de qualquer pessoa: cria, remarca e remove', async () => {
+    const r = await S.agenda.mexerCompromissoEquipe(adm(), 'adicionar', { dono_id: U.lu, titulo: 'Visita', data: '2026-12-22T01:00:00Z' });
+    assert.equal(r.evento.criado_por, 'Gabriel (Admin Teste)');
+    const m = await S.agenda.mexerCompromissoEquipe(adm(), 'remarcar', { evento_id: r.evento.id, data: '2026-12-23T02:00:00Z', titulo: 'Visita (nova)' });
+    assert.equal(m.evento.data, '2026-12-23T02:00:00.000Z');
+    assert.equal(m.evento.titulo, 'Visita (nova)');
+    await S.agenda.mexerCompromissoEquipe(adm(), 'remover', { evento_id: r.evento.id });
+    assert.equal(T().acomp_evento_equipe.length, 0);
+  });
+
+  test('as permissões dos outros não mudaram: Gabriel de corretor continua travado', async () => {
+    const { id } = await S.proc.criarProcesso(painel('lu'), { cliente_nome: 'TANI', banco: 'rokin' });
+    const etapa = T().acomp_etapa.find((e) => e.processo_id === id);
+    await recusa(S.proc.mexerEtapa(gabriel('alan'), etapa.id, 'concluir'), 403);
   });
 });

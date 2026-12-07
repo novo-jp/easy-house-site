@@ -1529,6 +1529,7 @@
       h('div', { class: 'barra' }, barraEquipe('equipe')),
       h('section', { class: 'cartao' }, h('h2', { style: 'margin-bottom:12px' }, 'Equipe'), h('ul', { class: 'acessos' }, linhas)),
       admin ? cartaoAgendaGoogle() : null,
+      admin ? cartaoGabriel() : null,
       form));
   }
 
@@ -1610,6 +1611,44 @@
             h('strong', {}, r.titulo || r.origem), ' ', h('span', { class: 'mudo pequeno' }, `${r.status === 'falha' ? 'Falha' : 'Pendente'}${r.erro ? ` — ${r.erro}` : ''}`))))) : null,
         h('div', { class: 'acesso__btns', style: 'flex-wrap:wrap;gap:8px' }, acoes),
       ].filter(Boolean));
+    };
+    desenhar();
+    return cartao;
+  }
+
+  // ── Gabriel (ChatGPT) — só administrador ───────────────────────────────────
+  // Conexões autorizadas pelo OAuth do MCP (api/mcp.mjs). Revogar corta na
+  // hora: o próximo pedido do Gabriel já volta sem acesso.
+
+  function cartaoGabriel() {
+    const corpo = h('div', {}, h('p', { class: 'mudo' }, 'Carregando…'));
+    const cartao = h('section', { class: 'cartao' }, h('h2', { style: 'margin-bottom:8px' }, 'Gabriel (ChatGPT)'), corpo);
+    const desenhar = async () => {
+      let st;
+      try { st = await get('gabriel_conexoes'); } catch (e) { corpo.replaceChildren(h('p', { class: 'mudo' }, e.message)); return; }
+      if (!st.disponivel) { corpo.replaceChildren(h('p', { class: 'mudo' }, st.aviso)); return; }
+      const revogar = (c) => {
+        const b = h('button', { class: 'btn btn--mini btn--perigo', type: 'button' }, 'Revogar');
+        b.onclick = () => acao(b, async () => {
+          if (!confirm('Cortar o acesso desta conexão do Gabriel? Para voltar, é preciso conectar de novo pelo ChatGPT.')) return;
+          await post('gabriel_revogar', { id: c.id });
+          avisar('Acesso revogado.', 'ok');
+          desenhar();
+        });
+        return b;
+      };
+      const linhas = st.conexoes.map((c) => h('li', { style: 'display:flex;justify-content:space-between;gap:8px;align-items:center' },
+        h('span', {},
+          h('strong', {}, c.cliente_nome || 'ChatGPT'), ' ',
+          h('span', { class: 'mudo pequeno' }, `autorizado por ${c.autorizado_por || '?'} em ${fmtDataHora(c.criado_em)}${c.ultimo_uso ? ` · último uso ${fmtDataHora(c.ultimo_uso)}` : ' · ainda não usado'}`)),
+        revogar(c)));
+      corpo.replaceChildren(...[
+        h('p', { class: 'mudo pequeno', style: 'margin:0 0 8px' }, 'O Gabriel consulta e grava processos, etapas e agenda em nome de quem autorizou. Toda alteração fica registrada.'),
+        h('p', { class: 'pequeno', style: 'margin:0 0 12px' }, 'Endereço do MCP: ', h('code', {}, st.mcp)),
+        st.conexoes.length
+          ? h('ul', { class: 'lista', style: 'margin:0' }, linhas)
+          : h('p', { class: 'mudo pequeno', style: 'margin:0' }, 'Nenhuma conexão ativa.'),
+      ]);
     };
     desenhar();
     return cartao;
