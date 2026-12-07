@@ -36,6 +36,15 @@ import {
   detalheValido, DICA_DETALHE, extracaoCorrigida,
 } from '../lib/documentos-ia.mjs';
 
+import {
+  configurado as agendaConfigurada, uriRetorno, criarState, lerState, urlAutorizacao, trocarCodigo,
+  criarCalendario, calendarioVivo, cifrar, decifrar, revogar, ErroAgenda,
+} from '../lib/google-agenda.mjs';
+import {
+  sincronizar, sincronizarSemFalhar, previa as previaAgenda, estadoAgenda, lerConexao, destinoAtual, nomeCalendario, SQL_AGENDA,
+} from '../lib/agenda-sync.mjs';
+import { timingSafeEqual } from 'node:crypto';
+
 const MODELOS = JSON.parse(readFileSync(new URL('../lib/acompanhamento-modelos.json', import.meta.url), 'utf8'));
 const BUCKET = 'acompanhamento';
 const WHATSAPP_PADRAO = '818028867708';
@@ -326,6 +335,10 @@ async function editarProcesso(perfil, b) {
 
   mudanca.atualizado_em = agora();
   await sb(`acomp_processo?id=eq.${id}`, { method: 'PATCH', body: mudanca });
+  // Nome (sobrenome no título) ou arquivar (sai do Google) mudam a agenda.
+  if (['cliente_nome', 'arquivado', 'extras'].some((k) => k in mudanca)) {
+    return { ok: true, agenda: await sincronizarSemFalhar({ sb, processoId: id }) };
+  }
   return { ok: true };
 }
 
@@ -392,6 +405,8 @@ async function mexerEtapa(perfil, b) {
     sb(`acomp_etapa?id=eq.${etapaId}`, { method: 'PATCH', body: mudanca }),
     tocarProcesso(e.processo_id),
   ]);
+  // Só a data vai ao Google. Concluir não mexe no evento (o histórico fica).
+  if (b.operacao === 'data') return { ok: true, agenda: await sincronizarSemFalhar({ sb, processoId: e.processo_id }) };
   return { ok: true };
 }
 
@@ -525,7 +540,7 @@ async function mexerEvento(perfil, b) {
   }
   extras.eventos = eventos;
   await sb(`acomp_processo?id=eq.${id}`, { method: 'PATCH', body: { extras, atualizado_em: agora() } });
-  return { ok: true, eventos };
+  return { ok: true, eventos, agenda: await sincronizarSemFalhar({ sb, processoId: id }) };
 }
 
 // ── agenda própria da equipe ────────────────────────────────────────────────
@@ -627,6 +642,8 @@ async function apagarProcesso(perfil, b) {
     await sb(`acomp_usuario?user_id=eq.${uid}`, { method: 'DELETE' });
     await apagarContaAuth(uid);
   }
+  // Processo sumiu: as datas dele saem do Google (só o que nós criamos).
+  await sincronizarSemFalhar({ sb, processoId: id });
   console.log('[painel] processo apagado', { id, cliente: p.cliente_nome, por: perfil.usuario, acessos: soDeste.length, arquivos });
   return { ok: true, cliente: p.cliente_nome, acessos_apagados: soDeste.length };
 }
@@ -1409,6 +1426,109 @@ async function listarEquipe() {
   return sb('acomp_usuario?select=user_id,usuario,nome,papel,whatsapp,ativo,ultimo_acesso&papel=in.(admin,corretor)&order=nome');
 }
 
+// ── agenda no Google (lib/agenda-sync.mjs) ─────────────────────────────────
+
+/**
+ * Só o administrador conecta, vê a prévia, liga/pausa e desconecta. A conta
+ * Google aceita é uma só (AGENDA_CONTA_GOOGLE, padrão yamanaka@): outra conta
+ * é recusada no retorno, para os calendários não irem parar no lugar errado.
+ */
+const contaAgenda = () => String(process.env.AGENDA_CONTA_GOOGLE || 'yamanaka@easyhouse.homes').trim().toLowerCase();
+
+async function auditar(registro) {
+  await sb('acomp_auditoria', { method: 'POST', body: registro }).catch(() => {});   // auditoria não derruba a ação
+}
+
+function exigirAgendaConfigurada() {
+  if (!agendaConfigurada()) throw new Recusa(503, 'faltam GOOGLE_AGENDA_CLIENT_ID e GOOGLE_AGENDA_CLIENT_SECRET na Vercel');
+}
+
+async function agendaConectar(perfil, _b, req) {
+  exigirAgendaConfigurada();
+  const c = await lerConexao(sb, destinoAtual());
+  if (c?.ausente) throw new Recusa(503, SQL_AGENDA);
+  const state = criarState(perfil.user_id, destinoAtual());
+  return { url: urlAutorizacao({ state, redirectUri: uriRetorno(req), contaSugerida: contaAgenda() }) };
+}
+
+/** Volta do Google (GET no navegador do admin, com o cookie do painel). */
+async function agendaRetorno(perfil, q, req) {
+  const voltar = (msg, ok = false) => `/acompanhamento#/equipe?agenda=${ok ? 'ok' : 'erro'}${msg ? `&msg=${encodeURIComponent(msg)}` : ''}`;
+  if (q.error) return voltar(q.error === 'access_denied' ? 'autorização cancelada' : 'o Google recusou');
+  const st = lerState(q.state, perfil.user_id);
+  if (!st || st.destino !== destinoAtual()) return voltar('link de conexão vencido — tente de novo');
+  try {
+    const t = await trocarCodigo({ code: q.code, redirectUri: uriRetorno(req) });
+    if (t.email !== contaAgenda()) {
+      await revogar(t.refresh);
+      return voltar(`entre com ${contaAgenda()} (você entrou com ${t.email || 'outra conta'})`);
+    }
+    const destino = destinoAtual();
+    const atual = await lerConexao(sb, destino);
+    let calendarioId = atual?.calendario_id || null;
+    if (calendarioId && !(await calendarioVivo(t.acesso, calendarioId))) calendarioId = null;
+    const nome = nomeCalendario();
+    if (!calendarioId) calendarioId = await criarCalendario(t.acesso, nome);
+    if (atual?.refresh_cifrado) {
+      try { await revogar(decifrar(atual.refresh_cifrado)); } catch { /* token antigo ilegível: só substitui */ }
+    }
+    await sb('acomp_google_conexao?on_conflict=destino', {
+      method: 'POST', prefer: 'resolution=merge-duplicates',
+      body: {
+        destino, conta_email: t.email, refresh_cifrado: cifrar(t.refresh), calendario_id: calendarioId, calendario_nome: nome,
+        // Primeira conexão fica desligada até a prévia; reconexão volta como estava.
+        ativo: atual?.status === 'reconectar' || !!atual?.ativo,
+        status: 'conectado', ultimo_erro: null, conectado_por: perfil.nome, conectado_em: agora(), atualizado_em: agora(),
+      },
+    });
+    await auditar({ canal: 'painel', ator: perfil.usuario, operacao: 'agenda_conectar', alvo: destino, resultado: 'ok' });
+    return voltar('', true);
+  } catch (e) {
+    console.error('[painel] agenda retorno', e.message);
+    return voltar(e instanceof ErroAgenda ? e.message : 'não deu para conectar — tente de novo');
+  }
+}
+
+async function agendaAtivar(perfil, b) {
+  const destino = destinoAtual();
+  const c = await lerConexao(sb, destino);
+  if (!c || c.ausente || !c.refresh_cifrado) throw new Recusa(409, 'conecte a conta Google primeiro');
+  const ativo = !!b.ativo;
+  await sb(`acomp_google_conexao?destino=eq.${encodeURIComponent(destino)}`, { method: 'PATCH', body: { ativo, atualizado_em: agora() } });
+  await auditar({ canal: 'painel', ator: perfil.usuario, operacao: ativo ? 'agenda_ativar' : 'agenda_pausar', alvo: destino, resultado: 'ok' });
+  return { ok: true, agenda: ativo ? await sincronizar({ sb, tempoMaxMs: 7000 }) : null };
+}
+
+async function agendaSincronizar(perfil) {
+  const r = await sincronizar({ sb, tempoMaxMs: 7000 });
+  return { ok: true, agenda: r };
+}
+
+/** Para de sincronizar e revoga o acesso. NÃO apaga o que já está no Google. */
+async function agendaDesconectar(perfil) {
+  const destino = destinoAtual();
+  const c = await lerConexao(sb, destino);
+  if (c?.refresh_cifrado) {
+    try { await revogar(decifrar(c.refresh_cifrado)); } catch { /* já ilegível */ }
+  }
+  if (c && !c.ausente) {
+    await sb(`acomp_google_conexao?destino=eq.${encodeURIComponent(destino)}`, {
+      method: 'PATCH', body: { refresh_cifrado: null, ativo: false, status: 'desconectado', atualizado_em: agora() },
+    });
+  }
+  await auditar({ canal: 'painel', ator: perfil.usuario, operacao: 'agenda_desconectar', alvo: destino, resultado: 'ok' });
+  return { ok: true };
+}
+
+/** Cron diário da Vercel (plano Hobby: 1x por dia). Reconcilia tudo. */
+function cronAutorizado(req) {
+  const segredo = String(process.env.CRON_SECRET || '');
+  if (segredo.length < 16) return false;
+  const a = Buffer.from(String(req.headers?.authorization || ''));
+  const b = Buffer.from(`Bearer ${segredo}`);
+  return a.length === b.length && timingSafeEqual(a, b);
+}
+
 // ── despachante ─────────────────────────────────────────────────────────────
 
 const ACOES = {
@@ -1420,6 +1540,14 @@ const ACOES = {
   equipe:           ['GET',  'equipe', () => listarEquipe()],
   modelos:          ['GET',  'equipe', () => ({ bancos: MODELOS.bancos, etapas: MODELOS.etapas })],
   agenda_equipe:    ['GET',  'equipe', () => agendaEquipe()],
+
+  // agenda no Google (só administrador)
+  agenda_google:              ['GET',  'admin', () => estadoAgenda({ sb })],
+  agenda_google_previa:       ['GET',  'admin', () => previaAgenda({ sb }).then((eventos) => ({ eventos }))],
+  agenda_google_conectar:     ['POST', 'admin', agendaConectar],
+  agenda_google_ativar:       ['POST', 'admin', agendaAtivar],
+  agenda_google_sincronizar:  ['POST', 'admin', agendaSincronizar],
+  agenda_google_desconectar:  ['POST', 'admin', agendaDesconectar],
 
   // ficha de crédito: nível 'equipe', e o dono é conferido em exigirFicha()
   fichas:           ['GET',  'equipe', listarFichas],
@@ -1510,6 +1638,25 @@ export default async function handler(req, res) {
     if (acao === 'logout' && req.method === 'POST') {
       res.setHeader('Set-Cookie', cookieApagado(req));
       return res.status(200).json({ ok: true });
+    }
+
+    // Cron da Vercel: sem sessão, com o segredo no cabeçalho.
+    if (acao === 'cron_agenda' && req.method === 'GET') {
+      if (!cronAutorizado(req)) throw new Recusa(401, 'cron não autorizado');
+      const r = await sincronizar({ sb, tempoMaxMs: 8000 });
+      await auditar({ canal: 'cron', ator: 'cron', operacao: 'agenda_sincronizar', alvo: destinoAtual(), resultado: 'ok', detalhes: r });
+      return res.status(200).json({ ok: true, ...r });
+    }
+
+    // Volta do Google: é navegação do navegador, responde com redirecionamento.
+    if (acao === 'agenda_google_retorno' && req.method === 'GET') {
+      const perfil = await quemEsta(req);
+      if (perfil?.papel !== 'admin') {
+        res.setHeader('Location', '/acompanhamento#/equipe?agenda=erro&msg=' + encodeURIComponent('entre no painel como administrador e conecte de novo'));
+        return res.status(302).end();
+      }
+      res.setHeader('Location', await agendaRetorno(perfil, params, req));
+      return res.status(302).end();
     }
 
     const def = ACOES[acao];

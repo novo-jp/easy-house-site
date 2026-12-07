@@ -1,0 +1,286 @@
+/**
+ * Agenda do painel → Google Agenda: projeção, OAuth/cifra e sincronização.
+ * Google e Supabase aqui são falsos: nada sai da máquina.
+ * Rodar: node --test tests/*.test.mjs
+ */
+
+import { test, describe, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+
+import {
+  projetar, corpoGoogle, diferencas, sobrenomeDe, tituloGoogle, idGoogle, diaInteiro, hashCorpo,
+} from '../lib/agenda-projecao.mjs';
+import {
+  cifrar, decifrar, criarState, lerState, urlAutorizacao, gravarEvento, esquecerAcesso, ErroAgenda, ESCOPO,
+} from '../lib/google-agenda.mjs';
+import { sincronizar, previa, estadoAgenda } from '../lib/agenda-sync.mjs';
+
+const ENV = { SESSAO_SEGREDO: 'x'.repeat(40), GOOGLE_AGENDA_CLIENT_ID: 'cid', GOOGLE_AGENDA_CLIENT_SECRET: 'csec' };
+const AGORA = Date.parse('2026-12-07T01:00:00Z');   // 07/12 10:00 no Japão
+const P1 = '11111111-1111-4111-8111-111111111111';
+const P2 = '22222222-2222-4222-8222-222222222222';
+
+const processos = () => [
+  { id: P1, cliente_nome: 'HAYASHIDA MARISA CRISTINA', arquivado: false, extras: { eventos: [
+    { id: 'ev1', titulo: 'Buscar o Juminhyo', data: '2026-12-09T15:00:00.000Z' },  // 10/12 00:00 JST → dia inteiro
+  ] } },
+  { id: P2, cliente_nome: 'TANI KENJI', arquivado: false, extras: {} },
+];
+const etapas = () => [
+  { id: 'e1', processo_id: P1, chave: 'vistoria', titulo: 'Fazer a vistoria', data_prevista: '2026-12-12T05:00:00.000Z', concluida_em: null },  // 14:00 JST
+  { id: 'e2', processo_id: P2, chave: 'contrato_banco', titulo: 'Assinar com o banco', data_prevista: '2026-12-08T01:30:00.000Z', concluida_em: '2026-12-08T03:00:00Z' },
+  { id: 'e3', processo_id: P2, chave: 'chaves', titulo: 'Receber as chaves', data_prevista: null, concluida_em: null },
+  { id: 'e4', processo_id: P2, chave: 'proposta', titulo: 'Fazer a proposta', data_prevista: '2026-09-01T01:00:00.000Z', concluida_em: '2026-09-01T02:00:00Z' }, // antigo
+];
+
+describe('projeção', () => {
+  test('título = etapa – SOBRENOME, e só isso', () => {
+    assert.equal(sobrenomeDe('HAYASHIDA MARISA CRISTINA'), 'HAYASHIDA');
+    assert.equal(sobrenomeDe('tani kenji'), 'TANI');
+    assert.equal(sobrenomeDe('X Y', 'Hayashida-Silva'), 'HAYASHIDA-SILVA');
+    assert.equal(tituloGoogle('Assinar com o banco', 'TANI KENJI'), 'Assinar com o banco – TANI');
+  });
+
+  test('etapas com data e compromissos avulsos; sem data fica de fora; concluída continua', () => {
+    const ev = projetar({ processos: processos(), etapas: etapas() }, { agoraMs: AGORA });
+    const origens = ev.map((e) => e.origem);
+    assert.ok(origens.includes(`etapa:${P1}:e1`));
+    assert.ok(origens.includes(`etapa:${P2}:e2`), 'etapa concluída mantém o evento (histórico)');
+    assert.ok(origens.includes(`evento:${P1}:ev1`));
+    assert.ok(!origens.some((o) => o.endsWith(':e3')), 'sem data não vai');
+    assert.equal(ev.find((e) => e.origem.endsWith(':e4')).antigo, true);
+  });
+
+  test('processo arquivado não vai', () => {
+    const ps = processos(); ps[1].arquivado = true;
+    const ev = projetar({ processos: ps, etapas: etapas() }, { agoraMs: AGORA });
+    assert.ok(!ev.some((e) => e.processo_id === P2));
+  });
+
+  test('meia-noite no Japão = dia inteiro, com fim exclusivo', () => {
+    assert.equal(diaInteiro('2026-12-09T15:00:00.000Z'), true);
+    assert.equal(diaInteiro('2026-12-12T05:00:00.000Z'), false);
+    const ev = projetar({ processos: processos(), etapas: [] }, { agoraMs: AGORA })[0];
+    const c = corpoGoogle(ev);
+    assert.deepEqual(c.start, { date: '2026-12-10' });
+    assert.deepEqual(c.end, { date: '2026-12-11' });
+  });
+
+  test('horário no fuso do Japão, duração por etapa', () => {
+    const ev = projetar({ processos: processos(), etapas: etapas() }, { agoraMs: AGORA });
+    const vist = corpoGoogle(ev.find((e) => e.origem.endsWith(':e1')));
+    assert.deepEqual(vist.start, { dateTime: '2026-12-12T14:00:00+09:00', timeZone: 'Asia/Tokyo' });
+    assert.deepEqual(vist.end, { dateTime: '2026-12-12T15:00:00+09:00', timeZone: 'Asia/Tokyo' });
+    const banco = corpoGoogle(ev.find((e) => e.origem.endsWith(':e2')));
+    assert.equal(banco.end.dateTime, '2026-12-08T12:00:00+09:00');   // 10:30 + 1h30
+  });
+
+  test('corpo sem dados do cliente, sem convidados, sem lembretes', () => {
+    const c = corpoGoogle(projetar({ processos: processos(), etapas: etapas() }, { agoraMs: AGORA })[0]);
+    assert.equal(c.description, 'Easy House');
+    assert.ok(!('attendees' in c));
+    assert.deepEqual(c.reminders, { useDefault: false, overrides: [] });
+    assert.ok(!JSON.stringify(c).includes('MARISA'));
+  });
+
+  test('id estável e aceito pelo Google (a–v, 0–9)', () => {
+    assert.equal(idGoogle('etapa:a:b'), idGoogle('etapa:a:b'));
+    assert.notEqual(idGoogle('etapa:a:b'), idGoogle('etapa:a:c'));
+    assert.match(idGoogle('x'), /^[a-v0-9]{5,1024}$/);
+  });
+
+  test('diferenças: novo/alterado/falha vão; igual não; sumido sai; antigo não sai', () => {
+    const ev = projetar({ processos: processos(), etapas: etapas() }, { agoraMs: AGORA });
+    const vist = ev.find((e) => e.origem.endsWith(':e1'));
+    const regs = [
+      { origem: vist.origem, hash: hashCorpo(corpoGoogle(vist)), status: 'sincronizado' },
+      { origem: `etapa:${P2}:e4`, hash: 'antigo', status: 'sincronizado', google_id: 'g4' },
+      { origem: `evento:${P1}:apagado`, hash: 'h', status: 'sincronizado', google_id: 'g9' },
+      { origem: `etapa:${P2}:e2`, hash: 'velho', status: 'sincronizado' },
+    ];
+    const { enviar, remover } = diferencas(ev, regs);
+    const env = enviar.map((x) => x.ev.origem);
+    assert.ok(!env.includes(vist.origem), 'igual não reenvia');
+    assert.ok(env.includes(`etapa:${P2}:e2`), 'mudou, reenvia');
+    assert.ok(env.includes(`evento:${P1}:ev1`), 'novo vai');
+    assert.deepEqual(remover.map((r) => r.origem), [`evento:${P1}:apagado`]);
+  });
+});
+
+describe('google-agenda', () => {
+  beforeEach(() => esquecerAcesso());
+
+  test('refresh token cifrado e de volta; adulterado é recusado', () => {
+    const c = cifrar('1//refresh-secreto', ENV);
+    assert.ok(!c.includes('refresh-secreto'));
+    assert.equal(decifrar(c, ENV), '1//refresh-secreto');
+    const ruim = c.slice(0, -3) + (c.endsWith('a') ? 'bbb' : 'aaa');
+    assert.throws(() => decifrar(ruim, ENV), ErroAgenda);
+  });
+
+  test('state amarrado a quem clicou e com validade', () => {
+    const s = criarState('u1', 'trabalho', ENV, AGORA);
+    assert.deepEqual(lerState(s, 'u1', ENV, AGORA + 1000), { destino: 'trabalho' });
+    assert.equal(lerState(s, 'u2', ENV, AGORA), null);
+    assert.equal(lerState(s, 'u1', ENV, AGORA + 11 * 60_000), null);
+    assert.equal(lerState(`${s}x`, 'u1', ENV, AGORA), null);
+  });
+
+  test('URL de autorização: offline, só o escopo dos calendários do app', () => {
+    const u = new URL(urlAutorizacao({ state: 's', redirectUri: 'https://easyhouse.homes/agenda-google/retorno', contaSugerida: 'yamanaka@easyhouse.homes', env: ENV }));
+    assert.equal(u.searchParams.get('access_type'), 'offline');
+    assert.ok(u.searchParams.get('scope').split(' ').includes(ESCOPO));
+    assert.ok(!u.searchParams.get('scope').includes('auth/calendar '), 'nada de escopo amplo');
+    assert.equal(u.searchParams.get('login_hint'), 'yamanaka@easyhouse.homes');
+  });
+
+  test('gravar: timeout depois de criar não duplica (409 vira atualização)', async () => {
+    const chamadas = [];
+    const fetchFn = async (url, op) => {
+      chamadas.push(`${op.method} ${new URL(url).pathname.split('/').slice(-1)[0]}`);
+      if (op.method === 'PUT' && chamadas.length === 1) return { ok: false, status: 404, json: async () => ({}) };
+      if (op.method === 'POST') return { ok: false, status: 409, json: async () => ({ error: { message: 'duplicate' } }) };
+      return { ok: true, status: 200, json: async () => ({}) };
+    };
+    const r = await gravarEvento('tok', 'cal', { id: 'ehabc', summary: 'x' }, { fetchFn });
+    assert.equal(r, 'atualizado');
+    assert.deepEqual(chamadas.map((c) => c.split(' ')[0]), ['PUT', 'POST', 'PUT']);
+  });
+});
+
+// ── sincronização com Supabase e Google falsos ─────────────────────────────
+
+function mundo({ conexao = {}, regs = [], google = {} } = {}) {
+  const tabelas = {
+    acomp_google_conexao: [{ destino: 'trabalho', ativo: true, refresh_cifrado: cifrar('rt', ENV), calendario_id: 'cal1', status: 'conectado', ...conexao }],
+    acomp_agenda_sync: regs.map((r) => ({ destino: 'trabalho', tentativas: 0, ...r })),
+    acomp_processo: processos(),
+    acomp_etapa: etapas(),
+  };
+  const sb = async (caminho, { method = 'GET', body } = {}) => {
+    const [tab, qs] = caminho.split('?');
+    const q = new URLSearchParams(qs || '');
+    if (tab === 'acomp_agenda_sync' && method === 'POST') {
+      const i = tabelas.acomp_agenda_sync.findIndex((r) => r.destino === body.destino && r.origem === body.origem);
+      if (i >= 0) Object.assign(tabelas.acomp_agenda_sync[i], body); else tabelas.acomp_agenda_sync.push({ tentativas: 0, ...body });
+      return null;
+    }
+    if (method === 'PATCH') {
+      const [campo, val] = [...q.entries()][0];
+      tabelas[tab].filter((r) => `eq.${r[campo]}` === val).forEach((r) => Object.assign(r, body));
+      return null;
+    }
+    let linhas = [...tabelas[tab]];
+    for (const [k, v] of q.entries()) {
+      if (k === 'select' || k === 'order' || k === 'limit') continue;
+      if (v.startsWith('eq.')) linhas = linhas.filter((r) => String(r[k]) === v.slice(3));
+      if (v.startsWith('neq.')) linhas = linhas.filter((r) => String(r[k]) !== v.slice(4));
+      if (v.startsWith('in.(')) { const ids = v.slice(4, -1).split(','); linhas = linhas.filter((r) => ids.includes(r[k])); }
+      if (v === 'not.is.null') linhas = linhas.filter((r) => r[k] !== null && r[k] !== undefined);
+    }
+    return linhas;
+  };
+  const noGoogle = new Map();
+  const log = [];
+  const fetchFn = async (url, op = {}) => {
+    const u = new URL(url);
+    if (u.hostname === 'oauth2.googleapis.com') {
+      if (google.token === 'revogado') return { ok: false, status: 400, json: async () => ({ error: 'invalid_grant' }) };
+      return { ok: true, status: 200, json: async () => ({ access_token: 'at', expires_in: 3600 }) };
+    }
+    const id = u.pathname.split('/').pop();
+    log.push(`${op.method} ${id}`);
+    if (google.falhar && op.method !== 'DELETE') return { ok: false, status: 503, json: async () => ({ error: { message: 'backend' } }) };
+    if (op.method === 'PUT') {
+      if (!noGoogle.has(id)) return { ok: false, status: 404, json: async () => ({}) };
+      noGoogle.set(id, JSON.parse(op.body)); return { ok: true, status: 200, json: async () => ({}) };
+    }
+    if (op.method === 'POST') { const c = JSON.parse(op.body); noGoogle.set(c.id, c); return { ok: true, status: 200, json: async () => c }; }
+    if (op.method === 'DELETE') { noGoogle.delete(id); return { ok: true, status: 204, json: async () => ({}) }; }
+    return { ok: true, status: 200, json: async () => ({}) };
+  };
+  return { tabelas, sb, fetchFn, noGoogle, log };
+}
+
+describe('sincronizar', () => {
+  beforeEach(() => esquecerAcesso());
+  const opc = (m, extra = {}) => ({ sb: m.sb, fetchFn: m.fetchFn, env: ENV, agoraMs: AGORA, pausaMs: 1, ...extra });
+
+  test('primeira carga manda as datas atuais, não as antigas; repetir não chama o Google', async () => {
+    const m = mundo();
+    const r = await sincronizar(opc(m));
+    assert.equal(r.enviados, 3);
+    assert.equal(m.noGoogle.size, 3);
+    const titulos = [...m.noGoogle.values()].map((c) => c.summary).sort();
+    assert.deepEqual(titulos, ['Assinar com o banco – TANI', 'Buscar o Juminhyo – HAYASHIDA', 'Fazer a vistoria – HAYASHIDA']);
+    m.log.length = 0;
+    const r2 = await sincronizar(opc(m));
+    assert.equal(r2.enviados, 0);
+    assert.deepEqual(m.log, []);
+  });
+
+  test('remarcar atualiza o MESMO evento; tirar a data remove', async () => {
+    const m = mundo();
+    await sincronizar(opc(m));
+    const id = idGoogle(`etapa:${P1}:e1`);
+    m.tabelas.acomp_etapa.find((e) => e.id === 'e1').data_prevista = '2026-12-13T06:00:00.000Z';
+    await sincronizar(opc(m, { processoId: P1 }));
+    assert.equal(m.noGoogle.get(id).start.dateTime, '2026-12-13T15:00:00+09:00');
+    assert.equal(m.noGoogle.size, 3, 'sem cópia extra');
+    m.tabelas.acomp_etapa.find((e) => e.id === 'e1').data_prevista = null;
+    const r = await sincronizar(opc(m, { processoId: P1 }));
+    assert.equal(r.removidos, 1);
+    assert.ok(!m.noGoogle.has(id));
+  });
+
+  test('processo apagado: as datas dele saem; as de outro processo ficam', async () => {
+    const m = mundo();
+    await sincronizar(opc(m));
+    m.tabelas.acomp_processo = m.tabelas.acomp_processo.filter((p) => p.id !== P2);
+    m.tabelas.acomp_etapa = m.tabelas.acomp_etapa.filter((e) => e.processo_id !== P2);
+    await sincronizar(opc(m, { processoId: P2 }));
+    assert.equal(m.noGoogle.size, 2);
+  });
+
+  test('pausada ou sem conexão: não chama o Google', async () => {
+    const m = mundo({ conexao: { ativo: false } });
+    assert.equal((await sincronizar(opc(m))).pulado, 'pausado');
+    assert.deepEqual(m.log, []);
+  });
+
+  test('autorização revogada: pausa e pede reconexão, sem insistir', async () => {
+    const m = mundo({ google: { token: 'revogado' } });
+    const r = await sincronizar(opc(m));
+    assert.ok(r.autorizacao);
+    const c = m.tabelas.acomp_google_conexao[0];
+    assert.equal(c.ativo, false);
+    assert.equal(c.status, 'reconectar');
+    assert.deepEqual(m.log, []);
+  });
+
+  test('Google fora do ar: marca falha e tenta de novo na próxima', async () => {
+    const m = mundo({ google: { falhar: true } });
+    const r = await sincronizar(opc(m));
+    assert.equal(r.falhas, 3);
+    assert.ok(m.tabelas.acomp_agenda_sync.every((x) => x.status === 'falha' && x.tentativas === 1));
+    assert.ok(!JSON.stringify(m.tabelas.acomp_agenda_sync.map((x) => x.erro)).includes('MARISA'));
+  });
+
+  test('sem tempo: o resto fica pendente e a próxima rodada completa', async () => {
+    const m = mundo();
+    const r = await sincronizar(opc(m, { tempoMaxMs: -1 }));
+    assert.equal(r.enviados, 0);
+    assert.equal(r.pendentes, 3);
+    const r2 = await sincronizar(opc(m));
+    assert.equal(r2.enviados, 3);
+  });
+
+  test('prévia e estado não vazam o token', async () => {
+    const m = mundo();
+    const p = await previa({ sb: m.sb, agoraMs: AGORA });
+    assert.equal(p.length, 3);
+    const st = await estadoAgenda({ sb: m.sb, env: ENV });
+    assert.ok(!JSON.stringify(st).includes('refresh'));
+    assert.ok(!JSON.stringify(st).includes(m.tabelas.acomp_google_conexao[0].refresh_cifrado));
+  });
+});

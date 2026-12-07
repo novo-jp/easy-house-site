@@ -213,6 +213,23 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/agenda-google/retorno",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
     }
   ],
   "functions": {
@@ -258,6 +275,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/agenda-google/retorno",
+      "destination": "/api/painel?acao=agenda_google_retorno"
+    },
     {
       "source": "/comprar/imoveis",
       "destination": "/api/casas-lista"
@@ -317,6 +338,12 @@
     {
       "source": "/es/casas-usadas",
       "destination": "/api/casas-lista?seo=tipo&tipo=usadas&lang=es"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/painel?acao=cron_agenda",
+      "schedule": "0 18 * * *"
     }
   ]
 }
