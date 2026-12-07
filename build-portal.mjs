@@ -225,7 +225,6 @@ writeFileSync('404.html', documento({
   <p>O endereço pode ter mudado ou o imóvel saiu do ar. Por aqui você continua:</p>
   <ul style="margin:18px 0 0 20px;line-height:2">
     <li><a href="/comprar/imoveis">Casas à venda</a></li>
-    <li><a href="/imoveis">Apartamentos para alugar</a></li>
     <li><a href="/casas-a-venda">Casas por cidade</a></li>
     <li><a href="${HUBS.guias}">Guias para comprar casa no Japão</a></li>
     <li><a href="${HUBS.duvidas}">Dúvidas frequentes</a></li>
