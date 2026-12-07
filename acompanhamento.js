@@ -1585,13 +1585,15 @@
         }, 'btn btn--mini btn--perigo'));
       }
       const problemas = [...st.falhas, ...st.pendentes];
-      corpo.replaceChildren(
+      // filter(Boolean): replaceChildren(null) escreveria o texto "null".
+      corpo.replaceChildren(...[
         h('p', { class: 'mudo pequeno', style: 'margin:0 0 8px' }, 'As datas dos processos vão para o calendário da empresa no Google e aparecem no iPhone. Edite sempre aqui no painel.'),
         h('ul', { class: 'lista', style: 'margin:0 0 12px' }, linhas.map((t) => h('li', {}, t))),
         problemas.length ? h('details', {}, h('summary', {}, `Ver ${problemas.length} data(s) com problema`),
           h('ul', { class: 'lista' }, problemas.map((r) => h('li', {},
             h('strong', {}, r.titulo || r.origem), ' ', h('span', { class: 'mudo pequeno' }, `${r.status === 'falha' ? 'Falha' : 'Pendente'}${r.erro ? ` — ${r.erro}` : ''}`))))) : null,
-        h('div', { class: 'acesso__btns', style: 'flex-wrap:wrap;gap:8px' }, acoes));
+        h('div', { class: 'acesso__btns', style: 'flex-wrap:wrap;gap:8px' }, acoes),
+      ].filter(Boolean));
     };
     desenhar();
     return cartao;
