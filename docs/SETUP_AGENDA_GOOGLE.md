@@ -42,16 +42,18 @@ git push -u origin agenda-gabriel
 A Vercel cria o preview sozinha. Pegue a URL do preview, volte ao passo 2.3 e cadastre o redirecionamento dela.
 
 ## 5. Testar no preview
+> **Atenção:** o preview grava no **mesmo banco** do site no ar. O que você remarcar ou arquivar lá muda o processo de verdade, e o cliente vê. Para os passos 6 a 8, crie um processo de teste, por exemplo "TESTE AGENDA", e marque as datas nele. Apague esse processo antes da etapa 6 (Produção), senão as datas dele vão para o calendário de trabalho.
+
 1. Abra `<preview>/acompanhamento`, entre como administrador e vá em **Equipe** → cartão **Google Agenda**.
 2. **Conectar conta Google**: escolha **yamanaka@easyhouse.homes**. Outra conta é recusada.
-3. **Ver prévia**: confira se os títulos estão no formato `Fazer a vistoria – HAYASHIDA`, sem nome completo, banco ou valor.
+3. **Ver prévia**: confira se os títulos estão no formato `Fazer a vistoria – HAYASHIDA`, sem nome completo, banco ou valor. O sobrenome é a **primeira palavra** do nome do processo, como no 在留カード. Um processo cadastrado como "Marisa Hayashida" sairia como "– MARISA": corrija o nome no processo.
 4. **Ativar sincronização**. No Google Agenda (computador) aparece o calendário **"Easy House · teste"**.
 5. **iPhone:**
    - Ajustes → Calendário → Contas → a conta yamanaka@ → ligue **Calendários**.
    - No app Calendário → **Calendários** → marque "Easy House · teste".
    - Se o calendário não aparecer: abra `https://calendar.google.com/calendar/syncselect` no navegador e marque esse calendário.
-6. No painel, **remarque** uma data. O mesmo evento muda no Google, sem cópia. **Tire** a data: o evento some.
-7. **Arquive** um processo de teste: as datas dele saem do Google.
+6. No processo de teste, **remarque** uma data. O mesmo evento muda no Google, sem cópia. **Tire** a data: o evento some. **Marque de novo**: ele volta.
+7. **Arquive** o processo de teste: as datas dele saem do Google. Desarquive: voltam.
 8. Feche o navegador e remarque pelo celular: continua sincronizando, porque o token fica no servidor.
 
 ## 6. Produção (só depois do teste)

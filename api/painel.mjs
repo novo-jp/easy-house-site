@@ -1469,9 +1469,9 @@ async function agendaRetorno(perfil, q, req) {
     if (calendarioId && !(await calendarioVivo(t.acesso, calendarioId))) calendarioId = null;
     const nome = nomeCalendario();
     if (!calendarioId) calendarioId = await criarCalendario(t.acesso, nome);
-    if (atual?.refresh_cifrado) {
-      try { await revogar(decifrar(atual.refresh_cifrado)); } catch { /* token antigo ilegível: só substitui */ }
-    }
+    // O token antigo NÃO é revogado: no Google, revogar derruba a autorização
+    // inteira do app nessa conta — inclusive o token novo que acabou de chegar.
+    // Ele só deixa de existir aqui (é sobrescrito abaixo).
     await sb('acomp_google_conexao?on_conflict=destino', {
       method: 'POST', prefer: 'resolution=merge-duplicates',
       body: {

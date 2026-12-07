@@ -13,7 +13,7 @@ import {
 import {
   cifrar, decifrar, criarState, lerState, urlAutorizacao, gravarEvento, esquecerAcesso, ErroAgenda, ESCOPO,
 } from '../lib/google-agenda.mjs';
-import { sincronizar, previa, estadoAgenda } from '../lib/agenda-sync.mjs';
+import { sincronizar, previa, estadoAgenda, lerTudo } from '../lib/agenda-sync.mjs';
 
 const ENV = { SESSAO_SEGREDO: 'x'.repeat(40), GOOGLE_AGENDA_CLIENT_ID: 'cid', GOOGLE_AGENDA_CLIENT_SECRET: 'csec' };
 const AGORA = Date.parse('2026-12-07T01:00:00Z');   // 07/12 10:00 no Japão
@@ -191,15 +191,27 @@ function mundo({ conexao = {}, regs = [], google = {} } = {}) {
     const id = u.pathname.split('/').pop();
     log.push(`${op.method} ${id}`);
     if (google.falhar && op.method !== 'DELETE') return { ok: false, status: 503, json: async () => ({ error: { message: 'backend' } }) };
+    // Como o Google: apagar deixa o evento "cancelled" com o mesmo id; criar
+    // de novo com esse id dá 409; PUT sem status mantém o status que estava.
     if (op.method === 'PUT') {
       if (!noGoogle.has(id)) return { ok: false, status: 404, json: async () => ({}) };
-      noGoogle.set(id, JSON.parse(op.body)); return { ok: true, status: 200, json: async () => ({}) };
+      const c = JSON.parse(op.body);
+      noGoogle.set(id, { ...c, status: c.status || noGoogle.get(id).status }); return { ok: true, status: 200, json: async () => ({}) };
     }
-    if (op.method === 'POST') { const c = JSON.parse(op.body); noGoogle.set(c.id, c); return { ok: true, status: 200, json: async () => c }; }
-    if (op.method === 'DELETE') { noGoogle.delete(id); return { ok: true, status: 204, json: async () => ({}) }; }
+    if (op.method === 'POST') {
+      const c = JSON.parse(op.body);
+      if (noGoogle.has(c.id)) return { ok: false, status: 409, json: async () => ({ error: { message: 'The requested identifier already exists.' } }) };
+      noGoogle.set(c.id, { status: 'confirmed', ...c }); return { ok: true, status: 200, json: async () => c };
+    }
+    if (op.method === 'DELETE') {
+      if (!noGoogle.has(id) || noGoogle.get(id).status === 'cancelled') return { ok: false, status: 410, json: async () => ({}) };
+      noGoogle.get(id).status = 'cancelled'; return { ok: true, status: 204, json: async () => ({}) };
+    }
     return { ok: true, status: 200, json: async () => ({}) };
   };
-  return { tabelas, sb, fetchFn, noGoogle, log };
+  /** O que aparece no calendário (apagado não conta). */
+  const visiveis = () => [...noGoogle.values()].filter((c) => c.status !== 'cancelled');
+  return { tabelas, sb, fetchFn, noGoogle, visiveis, log };
 }
 
 describe('sincronizar', () => {
@@ -210,8 +222,8 @@ describe('sincronizar', () => {
     const m = mundo();
     const r = await sincronizar(opc(m));
     assert.equal(r.enviados, 3);
-    assert.equal(m.noGoogle.size, 3);
-    const titulos = [...m.noGoogle.values()].map((c) => c.summary).sort();
+    assert.equal(m.visiveis().length, 3);
+    const titulos = m.visiveis().map((c) => c.summary).sort();
     assert.deepEqual(titulos, ['Assinar com o banco – TANI', 'Buscar o Juminhyo – HAYASHIDA', 'Fazer a vistoria – HAYASHIDA']);
     m.log.length = 0;
     const r2 = await sincronizar(opc(m));
@@ -226,11 +238,41 @@ describe('sincronizar', () => {
     m.tabelas.acomp_etapa.find((e) => e.id === 'e1').data_prevista = '2026-12-13T06:00:00.000Z';
     await sincronizar(opc(m, { processoId: P1 }));
     assert.equal(m.noGoogle.get(id).start.dateTime, '2026-12-13T15:00:00+09:00');
-    assert.equal(m.noGoogle.size, 3, 'sem cópia extra');
+    assert.equal(m.visiveis().length, 3, 'sem cópia extra');
     m.tabelas.acomp_etapa.find((e) => e.id === 'e1').data_prevista = null;
     const r = await sincronizar(opc(m, { processoId: P1 }));
     assert.equal(r.removidos, 1);
-    assert.ok(!m.noGoogle.has(id));
+    assert.equal(m.noGoogle.get(id).status, 'cancelled');
+    assert.equal(m.visiveis().length, 2);
+  });
+
+  test('tirar a data e marcar de novo: o MESMO evento volta a aparecer', async () => {
+    const m = mundo();
+    await sincronizar(opc(m));
+    const id = idGoogle(`etapa:${P1}:e1`);
+    const etapa = m.tabelas.acomp_etapa.find((e) => e.id === 'e1');
+    etapa.data_prevista = null;
+    await sincronizar(opc(m, { processoId: P1 }));
+    assert.equal(m.noGoogle.get(id).status, 'cancelled');
+    etapa.data_prevista = '2026-12-14T02:00:00.000Z';
+    const r = await sincronizar(opc(m, { processoId: P1 }));
+    assert.equal(r.enviados, 1);
+    assert.equal(r.falhas, 0);
+    assert.equal(m.noGoogle.get(id).status, 'confirmed');
+    assert.equal(m.noGoogle.get(id).start.dateTime, '2026-12-14T11:00:00+09:00');
+    assert.equal(m.visiveis().length, 3);
+  });
+
+  test('processo arquivado e desarquivado: as datas saem e voltam', async () => {
+    const m = mundo();
+    await sincronizar(opc(m));
+    const p2 = m.tabelas.acomp_processo.find((p) => p.id === P2);
+    p2.arquivado = true;
+    await sincronizar(opc(m, { processoId: P2 }));
+    assert.equal(m.visiveis().length, 2);
+    p2.arquivado = false;
+    await sincronizar(opc(m, { processoId: P2 }));
+    assert.equal(m.visiveis().length, 3);
   });
 
   test('processo apagado: as datas dele saem; as de outro processo ficam', async () => {
@@ -239,7 +281,7 @@ describe('sincronizar', () => {
     m.tabelas.acomp_processo = m.tabelas.acomp_processo.filter((p) => p.id !== P2);
     m.tabelas.acomp_etapa = m.tabelas.acomp_etapa.filter((e) => e.processo_id !== P2);
     await sincronizar(opc(m, { processoId: P2 }));
-    assert.equal(m.noGoogle.size, 2);
+    assert.equal(m.visiveis().length, 2);
   });
 
   test('pausada ou sem conexão: não chama o Google', async () => {
@@ -282,5 +324,22 @@ describe('sincronizar', () => {
     const st = await estadoAgenda({ sb: m.sb, env: ENV });
     assert.ok(!JSON.stringify(st).includes('refresh'));
     assert.ok(!JSON.stringify(st).includes(m.tabelas.acomp_google_conexao[0].refresh_cifrado));
+  });
+});
+
+describe('leitura do banco', () => {
+  test('lê todas as páginas: o Supabase corta em silêncio no limite', async () => {
+    const linhas = Array.from({ length: 7 }, (_, i) => ({ i }));
+    const pedidos = [];
+    const sb = async (caminho) => {
+      pedidos.push(caminho);
+      const q = new URLSearchParams(caminho.split('?')[1]);
+      const ini = Number(q.get('offset')); const lim = Number(q.get('limit'));
+      return linhas.slice(ini, ini + lim);
+    };
+    const todas = await lerTudo(sb, 'acomp_agenda_sync?select=*&order=origem', { tamanho: 3 });
+    assert.deepEqual(todas.map((l) => l.i), [0, 1, 2, 3, 4, 5, 6]);
+    assert.equal(pedidos.length, 3);
+    assert.ok(pedidos.every((c) => c.includes('order=origem')), 'ordem estável em toda página');
   });
 });
