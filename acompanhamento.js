@@ -204,7 +204,16 @@
       if (m && !equipe) return await telaCliente(m[1], { aba: m[2] });
       if (m && m[2] === 'cliente') return await telaCliente(m[1], { previa: true });
       if (m) return await telaProcesso(m[1]);
-      if (equipe && hash === '#/equipe') return await telaEquipe();
+      if (equipe && /^#\/equipe(\?|$)/.test(hash)) {
+        // Volta da conexão com o Google: mostra o resultado e limpa o endereço.
+        const q = new URLSearchParams(hash.split('?')[1] || '');
+        if (q.get('agenda')) {
+          history.replaceState(null, '', '#/equipe');
+          if (q.get('agenda') === 'ok') avisar('Conta Google conectada. Confira a prévia e ative a sincronização.', 'ok');
+          else avisar(`Google Agenda: ${q.get('msg') || 'não deu para conectar'}`);
+        }
+        return await telaEquipe();
+      }
       if (equipe) return await telaLista();
 
       const meus = await get('meus_processos');
@@ -1519,7 +1528,91 @@
     app.replaceChildren(h('div', { class: 'pilha' },
       h('div', { class: 'barra' }, barraEquipe('equipe')),
       h('section', { class: 'cartao' }, h('h2', { style: 'margin-bottom:12px' }, 'Equipe'), h('ul', { class: 'acessos' }, linhas)),
+      admin ? cartaoAgendaGoogle() : null,
       form));
+  }
+
+  // ── Google Agenda (só administrador) ───────────────────────────────────────
+  // As datas dos processos vão para o calendário "Easy House · Trabalho" na
+  // conta Google da empresa (e dali para o iPhone). Título: "Etapa – SOBRENOME".
+  // Direção única: o painel manda; mudar no Google não volta para cá.
+
+  function cartaoAgendaGoogle() {
+    const corpo = h('div', {}, h('p', { class: 'mudo' }, 'Carregando…'));
+    const cartao = h('section', { class: 'cartao' }, h('h2', { style: 'margin-bottom:8px' }, 'Google Agenda'), corpo);
+    const desenhar = async () => {
+      let st;
+      try { st = await get('agenda_google'); } catch (e) { corpo.replaceChildren(h('p', { class: 'mudo' }, e.message)); return; }
+      if (!st.disponivel) { corpo.replaceChildren(h('p', { class: 'mudo' }, st.aviso)); return; }
+      const botao = (txt, fn, cls = 'btn btn--mini') => { const b = h('button', { class: cls, type: 'button' }, txt); b.onclick = () => acao(b, fn); return b; };
+      const conectar = botao(st.conectado ? 'Reconectar' : 'Conectar conta Google', async () => {
+        const r = await post('agenda_google_conectar');
+        location.href = r.url;
+      }, st.conectado ? 'btn btn--mini' : 'btn btn--ouro btn--mini');
+      // Cada chamada tem ~7 s de Google (limite da função). A primeira carga não
+      // cabe numa só: repete enquanto sobrar pendente e houver avanço.
+      const ateTerminar = async (primeira) => {
+        let r = await primeira();
+        const total = { ...(r?.agenda || {}) };
+        for (let i = 0; i < 8 && r?.agenda?.pendentes > 0 && !r.agenda.autorizacao && (r.agenda.enviados || r.agenda.removidos); i += 1) {
+          avisar(`Google: ${total.enviados || 0} enviado(s) até agora, ${r.agenda.pendentes} na fila…`, 'ok');
+          r = await post('agenda_google_sincronizar');
+          for (const k of ['enviados', 'removidos', 'falhas']) total[k] = (total[k] || 0) + (r?.agenda?.[k] || 0);
+          total.pendentes = r?.agenda?.pendentes || 0;
+          total.autorizacao = r?.agenda?.autorizacao;
+        }
+        return { agenda: total };
+      };
+      const resumo = (r) => r?.agenda && avisar(r.agenda.autorizacao
+        ? `Google: ${r.agenda.autorizacao}`
+        : `Google: ${r.agenda.enviados || 0} enviado(s), ${r.agenda.removidos || 0} removido(s)${r.agenda.falhas ? `, ${r.agenda.falhas} com falha` : ''}${r.agenda.pendentes ? `, ${r.agenda.pendentes} pendente(s)` : ''}.`, r.agenda.falhas || r.agenda.autorizacao ? 'erro' : 'ok');
+      const linhas = [
+        st.conectado ? `Conta: ${st.conta} · calendário "${st.calendario}"` : 'Nenhuma conta conectada.',
+        st.status === 'reconectar' ? 'A autorização do Google venceu ou foi revogada — clique em Reconectar.' : null,
+        st.conectado ? (st.ativo ? 'Sincronização LIGADA.' : 'Sincronização desligada.') : null,
+        st.ultima_sync ? `Última sincronização: ${fmtDataHora(st.ultima_sync)}` : null,
+        st.conectado ? `${st.contagem.sincronizado} sincronizado(s) · ${st.contagem.pendente} pendente(s) · ${st.contagem.falha} com falha` : null,
+        st.ultimo_erro ? `Último erro: ${st.ultimo_erro}` : null,
+      ].filter(Boolean);
+      const acoes = [conectar];
+      if (st.conectado) {
+        acoes.push(botao('Ver prévia', async () => {
+          const { eventos } = await get('agenda_google_previa');
+          const passadas = eventos.filter((e) => e.passado).length;
+          abrirDialogo(h('div', {},
+            h('h2', {}, `Prévia — ${eventos.length} data(s)`),
+            h('p', { class: 'mudo pequeno' }, 'É isto que vai para o Google: só o nome da etapa e o sobrenome. Nada de banco, valores ou notas.'),
+            passadas ? h('p', { class: 'mudo pequeno' }, `${passadas} já passaram: as dos últimos 30 dias também vão, como histórico recente.`) : null,
+            h('ul', { class: 'lista', style: 'max-height:50vh;overflow:auto' }, eventos.map((e) => h('li', {},
+              h('strong', {}, e.titulo), h('br'),
+              h('span', { class: 'mudo pequeno' }, e.dia_inteiro ? `${fmtData(e.inicio)} · dia inteiro` : `${fmtDataHora(e.inicio)} · ${e.duracao_min} min`)))),
+            h('form', { method: 'dialog' }, h('button', { class: 'btn' }, 'Fechar'))));
+        }));
+        acoes.push(st.ativo
+          ? botao('Pausar', async () => { await post('agenda_google_ativar', { ativo: false }); desenhar(); })
+          : botao('Ativar sincronização', async () => {
+            if (!confirm('Mandar as datas da prévia para o Google Agenda agora?')) return;
+            resumo(await ateTerminar(() => post('agenda_google_ativar', { ativo: true }))); desenhar();
+          }, 'btn btn--ouro btn--mini'));
+        if (st.ativo) acoes.push(botao('Sincronizar agora', async () => { resumo(await ateTerminar(() => post('agenda_google_sincronizar'))); desenhar(); }));
+        acoes.push(botao('Desconectar', async () => {
+          if (!confirm('Parar de sincronizar e revogar o acesso? O que já está no Google continua lá.')) return;
+          await post('agenda_google_desconectar'); desenhar();
+        }, 'btn btn--mini btn--perigo'));
+      }
+      const problemas = [...st.falhas, ...st.pendentes];
+      // filter(Boolean): replaceChildren(null) escreveria o texto "null".
+      corpo.replaceChildren(...[
+        h('p', { class: 'mudo pequeno', style: 'margin:0 0 8px' }, 'As datas dos processos vão para o calendário da empresa no Google e aparecem no iPhone. Edite sempre aqui no painel.'),
+        h('ul', { class: 'lista', style: 'margin:0 0 12px' }, linhas.map((t) => h('li', {}, t))),
+        problemas.length ? h('details', {}, h('summary', {}, `Ver ${problemas.length} data(s) com problema`),
+          h('ul', { class: 'lista' }, problemas.map((r) => h('li', {},
+            h('strong', {}, r.titulo || r.origem), ' ', h('span', { class: 'mudo pequeno' }, `${r.status === 'falha' ? 'Falha' : 'Pendente'}${r.erro ? ` — ${r.erro}` : ''}`))))) : null,
+        h('div', { class: 'acesso__btns', style: 'flex-wrap:wrap;gap:8px' }, acoes),
+      ].filter(Boolean));
+    };
+    desenhar();
+    return cartao;
   }
 
   // ── diálogos ───────────────────────────────────────────────────────────────
