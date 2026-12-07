@@ -14,8 +14,6 @@
  * política, então a chave pública não enxerga nada delas.
  */
 
-import { readFileSync } from 'node:fs';
-import { randomUUID } from 'node:crypto';
 import {
   sb, entrar, quemEsta, ehEquipe, emitirCookie, cookieApagado,
   normalizarUsuario, gerarSenha, criarContaAuth, trocarSenhaAuth, apagarContaAuth,
@@ -44,29 +42,17 @@ import {
   sincronizar, sincronizarSemFalhar, previa as previaAgenda, estadoAgenda, lerConexao, destinoAtual, nomeCalendario, SQL_AGENDA,
 } from '../lib/agenda-sync.mjs';
 import { timingSafeEqual } from 'node:crypto';
+import {
+  Recusa, agora, uuidOk, txt, exigirUuid, tabelaAusente, contexto,
+} from '../lib/servico-base.mjs';
+import { MODELOS, criarProcesso, editarProcesso, mexerEtapa } from '../lib/servico-processos.mjs';
+import { mexerCompromisso, mexerCompromissoEquipe } from '../lib/servico-agenda.mjs';
 
-const MODELOS = JSON.parse(readFileSync(new URL('../lib/acompanhamento-modelos.json', import.meta.url), 'utf8'));
 const BUCKET = 'acompanhamento';
 const WHATSAPP_PADRAO = '818028867708';
 
-class Recusa extends Error {
-  // extra: campos a mais na resposta de erro (ex.: as pastas com o mesmo nome)
-  constructor(status, msg, extra = null) { super(msg); this.status = status; this.extra = extra; }
-}
-
-// ── helpers ─────────────────────────────────────────────────────────────────
-
-const agora = () => new Date().toISOString();
-const uuidOk = (v) => /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(v || ''));
-const txt = (v, max = 500) => {
-  const s = String(v ?? '').trim();
-  return s ? s.slice(0, max) : null;
-};
-
-function exigirUuid(v, nome = 'id') {
-  if (!uuidOk(v)) throw new Recusa(400, `${nome} inválido`);
-  return v;
-}
+// Recusa, agora, uuidOk, txt e exigirUuid vêm de lib/servico-base.mjs (a
+// camada de serviço usa os mesmos).
 
 /** Equipe vê qualquer processo; cliente só os ligados ao login dele. */
 async function exigirProcesso(perfil, processoId) {
@@ -103,29 +89,6 @@ function etapaAtual(etapas) {
 }
 
 const nomeBanco = (b) => MODELOS.bancos[b]?.nome || b;
-
-// ── montagem de processo a partir do modelo ─────────────────────────────────
-
-function etapasDoBanco(banco) {
-  const caminho = MODELOS.caminhos[MODELOS.bancos[banco].caminho];
-  return caminho.map((chave, i) => ({
-    ordem: i + 1, chave,
-    titulo: MODELOS.etapas[chave].titulo,
-    descricao: MODELOS.etapas[chave].descricao,
-  }));
-}
-
-/** Documentos do modelo. A lista depende do caminho: o FLAT35 pede coisas que
- *  os bancos privados não pedem (Nozei Shomeisho, Shotoku de 2 anos, 3 vias
- *  para o contrato com o banco). */
-function documentosIniciais(banco) {
-  const caminho = MODELOS.bancos[banco].caminho;
-  const lista = [];
-  for (const [grupo, docs] of Object.entries(MODELOS.documentos[caminho] || {})) {
-    docs.forEach((d, i) => lista.push({ grupo, ordem: i, nome: d.nome, detalhe: d.detalhe || null }));
-  }
-  return lista;
-}
 
 // ── leitura ─────────────────────────────────────────────────────────────────
 
@@ -252,163 +215,23 @@ async function listarProcessos() {
   });
 }
 
-// ── escrita: processo ───────────────────────────────────────────────────────
+// ── escrita: processo, etapas e compromissos → lib/servico-*.mjs ──────────
+//
+// Criar processo, editar o cadastro, mexer em etapa e em compromisso moram na
+// camada de serviço (fase 1 do plano Gabriel): o painel e o Gabriel chamam as
+// mesmas funções. Aqui só a tradução do pedido da página para elas.
 
-async function criarProcesso(perfil, b) {
-  const cliente_nome = txt(b.cliente_nome, 120);
-  if (!cliente_nome) throw new Recusa(422, 'informe o nome do cliente');
-  if (!MODELOS.bancos[b.banco]) throw new Recusa(422, 'banco inválido');
-  let corretor_id = b.corretor_id && uuidOk(b.corretor_id) ? b.corretor_id : perfil.user_id;
+const doPainel = (perfil) => contexto(perfil, { canal: 'painel' });
 
-  const [p] = await sb('acomp_processo', {
-    method: 'POST', prefer: 'return=representation',
-    body: {
-      cliente_nome, banco: b.banco, corretor_id,
-      lead_code: txt(b.lead_code, 20),
-    },
-  });
-  try {
-    await sb('acomp_etapa', { method: 'POST', body: etapasDoBanco(b.banco).map((e) => ({ ...e, processo_id: p.id })) });
-    await sb('acomp_documento', { method: 'POST', body: documentosIniciais(b.banco).map((d) => ({ ...d, processo_id: p.id })) });
-  } catch (e) {
-    // sem etapas o processo fica inútil e confuso na lista — desfaz
-    await sb(`acomp_processo?id=eq.${p.id}`, { method: 'DELETE' });
-    throw e;
-  }
-  return { id: p.id };
-}
-
-const CAMPOS_PROCESSO = {
-  cliente_nome: (v) => txt(v, 120),
-  lead_code: (v) => txt(v, 20),
-  casa_titulo: (v) => txt(v, 160),
-  casa_endereco: (v) => txt(v, 240),
-  casa_url: (v) => {
-    const s = txt(v, 400);
-    if (!s) return null;
-    if (!/^https:\/\//i.test(s)) throw new Recusa(422, 'o link da casa precisa começar com https://');
-    return s;
-  },
-  casa_preco_yen: (v) => {
-    if (v === null || v === '' || v === undefined) return null;
-    const n = Math.round(Number(String(v).replace(/[^\d.]/g, '')));
-    if (!Number.isFinite(n) || n < 0 || n > 10_000_000_000) throw new Recusa(422, 'preço inválido');
-    // ¥26.990 chegou a ser gravado no lugar de ¥26.990.000 — faltaram os
-    // zeros, e o cliente viu a casa "custando" 27 mil ienes.
-    if (n > 0 && n < 1_000_000) throw new Recusa(422, `preço da casa: ${n.toLocaleString('ja-JP')} ienes parece sem os zeros — digite o valor inteiro (ex.: 26990000)`);
-    return n;
-  },
-  arquivado: (v) => !!v,
-};
-
-async function editarProcesso(perfil, b) {
-  const id = exigirUuid(b.processo_id, 'processo');
-  const mudanca = {};
-  for (const [campo, limpar] of Object.entries(CAMPOS_PROCESSO)) {
-    if (campo in (b.campos || {})) mudanca[campo] = limpar(b.campos[campo]);
-  }
-  if ('cliente_nome' in mudanca && !mudanca.cliente_nome) throw new Recusa(422, 'o nome do cliente não pode ficar vazio');
-
-  if (b.campos && 'corretor_id' in b.campos) {
-    const c = b.campos.corretor_id;
-    if (c && !uuidOk(c)) throw new Recusa(422, 'corretor inválido');
-    mudanca.corretor_id = c || null;
-  }
-
-  if (b.campos && 'extras' in b.campos) {
-    // Só chaves conhecidas dos guias — nada de JSON livre vindo do navegador.
-    const permitidas = new Set(
-      Object.values(MODELOS.guias).flatMap((g) => g.itens.map((i) => i.campo).filter(Boolean))
-    );
-    const [atual] = await sb(`acomp_processo?select=extras&id=eq.${id}`);
-    const extras = { ...(atual?.extras || {}) };
-    for (const [k, v] of Object.entries(b.campos.extras || {})) {
-      if (permitidas.has(k)) extras[k] = txt(v, 120);
-    }
-    mudanca.extras = extras;
-  }
-
-  if (b.campos && 'banco' in b.campos && b.campos.banco) {
-    await trocarBanco(id, b.campos.banco);
-    mudanca.banco = b.campos.banco;
-  }
-
-  mudanca.atualizado_em = agora();
-  await sb(`acomp_processo?id=eq.${id}`, { method: 'PATCH', body: mudanca });
-  // Nome (sobrenome no título) ou arquivar (sai do Google) mudam a agenda.
-  if (['cliente_nome', 'arquivado', 'extras'].some((k) => k in mudanca)) {
-    return { ok: true, agenda: await sincronizarSemFalhar({ sb, processoId: id }) };
-  }
-  return { ok: true };
-}
-
-/**
- * Trocar o banco muda o caminho. As 7 etapas têm as mesmas chaves nos dois
- * caminhos — só a ordem muda —, então basta reordenar: o que já foi concluído
- * e os documentos (presos à chave da etapa) seguem junto.
- */
-async function trocarBanco(processoId, banco) {
-  if (!MODELOS.bancos[banco]) throw new Recusa(422, 'banco inválido');
-  const [atual] = await sb(`acomp_processo?select=banco&id=eq.${processoId}`);
-  const caminhoAntes = MODELOS.bancos[atual?.banco]?.caminho;
-  const caminhoNovo = MODELOS.bancos[banco].caminho;
-  const nova = MODELOS.caminhos[caminhoNovo];
-  const etapas = await sb(`acomp_etapa?select=id,chave,ordem&processo_id=eq.${processoId}`);
-  if (etapas.some((e) => !nova.includes(e.chave))) {
-    throw new Recusa(409, 'as etapas deste processo não batem com o caminho do banco novo');
-  }
-  // Duas passadas: a ordem é única por processo, e trocar 3↔4 direto colidiria.
-  for (const e of etapas) {
-    await sb(`acomp_etapa?id=eq.${e.id}`, { method: 'PATCH', body: { ordem: e.ordem + 100 } });
-  }
-  for (const e of etapas) {
-    await sb(`acomp_etapa?id=eq.${e.id}`, { method: 'PATCH', body: { ordem: nova.indexOf(e.chave) + 1 } });
-  }
-  if (caminhoAntes !== caminhoNovo) await trocarDocumentos(processoId, banco);
-}
-
-/**
- * Mudou de caminho (privado ↔ FLAT35): a lista de documentos é outra.
- * Sai só o que veio do modelo antigo e ninguém tocou ainda (pendente). Fica o
- * que já foi marcado ("já tenho"/"entregue") e o que o corretor adicionou à
- * mão — esses têm ordem 999. Do modelo novo, entra o que ainda não existe.
- */
-async function trocarDocumentos(processoId, banco) {
-  const docs = await sb(`acomp_documento?select=id,grupo,nome,status,ordem&processo_id=eq.${processoId}`);
-  const intocados = docs.filter((d) => d.status === 'pendente' && d.ordem < 999 && d.grupo !== 'outros');
-  if (intocados.length) {
-    await sb(`acomp_documento?id=in.(${intocados.map((d) => d.id).join(',')})`, { method: 'DELETE' });
-  }
-  const ficam = new Set(docs.filter((d) => !intocados.includes(d)).map((d) => `${d.grupo}|${d.nome}`));
-  const novos = documentosIniciais(banco).filter((d) => !ficam.has(`${d.grupo}|${d.nome}`));
-  if (novos.length) {
-    await sb('acomp_documento', { method: 'POST', body: novos.map((d) => ({ ...d, processo_id: processoId })) });
-  }
-}
+const acaoCriarProcesso = (perfil, b) => criarProcesso(doPainel(perfil), b);
+const acaoEditarProcesso = (perfil, b) => editarProcesso(doPainel(perfil), exigirUuid(b.processo_id, 'processo'), b.campos || {}, { versao: b.versao });
+const acaoEtapa = (perfil, b) => mexerEtapa(doPainel(perfil), b.etapa_id, b.operacao, { data: b.data, versao: b.versao });
+const acaoEvento = (perfil, b) => mexerCompromisso(doPainel(perfil), b.processo_id, b.operacao,
+  { evento_id: b.evento_id, titulo: b.titulo, data: b.data }, { versao: b.versao });
+const acaoEventoEquipe = (perfil, b) => mexerCompromissoEquipe(doPainel(perfil), b.operacao,
+  { evento_id: b.evento_id, dono_id: b.dono_id, titulo: b.titulo, data: b.data });
 
 // ── escrita: etapas, documentos, notas ──────────────────────────────────────
-
-async function mexerEtapa(perfil, b) {
-  const etapaId = exigirUuid(b.etapa_id, 'etapa');
-  const [e] = await sb(`acomp_etapa?select=processo_id&id=eq.${etapaId}`);
-  if (!e) throw new Recusa(404, 'etapa não encontrada');
-
-  const mudanca = {};
-  if (b.operacao === 'concluir') mudanca.concluida_em = agora();
-  else if (b.operacao === 'reabrir') mudanca.concluida_em = null;
-  else if (b.operacao === 'data') {
-    if (b.data && Number.isNaN(Date.parse(b.data))) throw new Recusa(422, 'data inválida');
-    mudanca.data_prevista = b.data ? new Date(b.data).toISOString() : null;
-  } else throw new Recusa(400, 'operação inválida');
-
-  await Promise.all([
-    sb(`acomp_etapa?id=eq.${etapaId}`, { method: 'PATCH', body: mudanca }),
-    tocarProcesso(e.processo_id),
-  ]);
-  // Só a data vai ao Google. Concluir não mexe no evento (o histórico fica).
-  if (b.operacao === 'data') return { ok: true, agenda: await sincronizarSemFalhar({ sb, processoId: e.processo_id }) };
-  return { ok: true };
-}
 
 async function mexerDocumento(perfil, b) {
   const equipe = ehEquipe(perfil);
@@ -512,37 +335,6 @@ async function subirFoto(perfil, b) {
   return { ok: true, url: await urlFoto(caminho) };
 }
 
-// ── compromissos do calendário ──────────────────────────────────────────────
-
-/**
- * Datas que não são de uma etapa ("Ir à prefeitura buscar o Juminhyo",
- * "Reunião no banco"). Ficam em extras.eventos — sem tabela nova, sem SQL.
- * As datas das etapas continuam em acomp_etapa.data_prevista; a página junta
- * as duas numa lista só.
- */
-async function mexerEvento(perfil, b) {
-  const id = exigirUuid(b.processo_id, 'processo');
-  const [p] = await sb(`acomp_processo?select=extras&id=eq.${id}`);
-  if (!p) throw new Recusa(404, 'processo não encontrado');
-  const extras = { ...(p.extras || {}) };
-  let eventos = Array.isArray(extras.eventos) ? [...extras.eventos] : [];
-
-  if (b.operacao === 'remover') {
-    eventos = eventos.filter((e) => e.id !== b.evento_id);
-  } else if (b.operacao === 'adicionar') {
-    const titulo = txt(b.titulo, 120);
-    if (!titulo) throw new Recusa(422, 'escreva o que é o compromisso');
-    if (!b.data || Number.isNaN(Date.parse(b.data))) throw new Recusa(422, 'informe a data');
-    if (eventos.length >= 60) throw new Recusa(422, 'compromissos demais neste processo');
-    eventos.push({ id: randomUUID(), titulo, data: new Date(b.data).toISOString(), criado_por: perfil.nome, criado_em: agora() });
-  } else {
-    throw new Recusa(400, 'operação inválida');
-  }
-  extras.eventos = eventos;
-  await sb(`acomp_processo?id=eq.${id}`, { method: 'PATCH', body: { extras, atualizado_em: agora() } });
-  return { ok: true, eventos, agenda: await sincronizarSemFalhar({ sb, processoId: id }) };
-}
-
 // ── agenda própria da equipe ────────────────────────────────────────────────
 
 /**
@@ -554,8 +346,6 @@ async function mexerEvento(perfil, b) {
  * tabela não existe: a resposta diz disponivel=false e a página não oferece a
  * opção, em vez de quebrar a lista de processos.
  */
-const tabelaAusente = (e) => /PGRST205|42P01/.test(e.message);
-
 async function agendaEquipe() {
   // Desde anteontem: a página decide o que já passou pelo dia local dela.
   const desde = new Date(Date.now() - 2 * 86_400_000).toISOString();
@@ -565,26 +355,6 @@ async function agendaEquipe() {
       .catch((e) => { if (tabelaAusente(e)) return null; throw e; }),
   ]);
   return { disponivel: eventos !== null, membros, eventos: eventos || [] };
-}
-
-async function mexerEventoEquipe(perfil, b) {
-  if (b.operacao === 'remover') {
-    const id = exigirUuid(b.evento_id, 'evento');
-    await sb(`acomp_evento_equipe?id=eq.${id}`, { method: 'DELETE' });
-    return { ok: true };
-  }
-  if (b.operacao !== 'adicionar') throw new Recusa(400, 'operação inválida');
-  const dono = exigirUuid(b.dono_id, 'pessoa');
-  const titulo = txt(b.titulo, 120);
-  if (!titulo) throw new Recusa(422, 'escreva o que é o compromisso');
-  if (!b.data || Number.isNaN(Date.parse(b.data))) throw new Recusa(422, 'informe a data');
-  const [m] = await sb(`acomp_usuario?select=user_id&user_id=eq.${dono}&papel=in.(admin,corretor)`);
-  if (!m) throw new Recusa(404, 'pessoa da equipe não encontrada');
-  const [evento] = await sb('acomp_evento_equipe?select=id,dono_id,titulo,data,criado_por', {
-    method: 'POST', prefer: 'return=representation',
-    body: { dono_id: dono, titulo, data: new Date(b.data).toISOString(), criado_por: perfil.nome },
-  });
-  return { evento };
 }
 
 // ── apagar processo (só administrador) ──────────────────────────────────────
@@ -819,7 +589,7 @@ async function fichaParaProcesso(perfil, b) {
   if (f.processo_id) throw new Recusa(409, 'esta ficha já tem um processo');
   if (!txt(f.nome, 120)) throw new Recusa(422, 'preencha o nome do cliente na Ficha antes de criar o processo');
 
-  const { id } = await criarProcesso(perfil, {
+  const { id } = await criarProcesso(doPainel(perfil), {
     cliente_nome: f.nome, banco: b.banco, corretor_id: f.corretor_id || perfil.user_id,
   });
   const s = f.simulacao || {};
@@ -1572,16 +1342,16 @@ const ACOES = {
   gerar_kojin_shorui: ['POST', 'equipe', gerarKojinShorui],
   salvar_impresso:  ['POST', 'equipe', salvarImpresso],
 
-  criar_processo:   ['POST', 'equipe', criarProcesso],
-  editar_processo:  ['POST', 'equipe', editarProcesso],
-  etapa:            ['POST', 'equipe', mexerEtapa],
+  criar_processo:   ['POST', 'equipe', acaoCriarProcesso],
+  editar_processo:  ['POST', 'equipe', acaoEditarProcesso],
+  etapa:            ['POST', 'equipe', acaoEtapa],
   documento:        ['POST', 'logado', mexerDocumento],   // cliente só alterna "já tenho"
   nota:             ['POST', 'equipe', mexerNota],
   foto:             ['POST', 'equipe', subirFoto],
   simulacao:        ['POST', 'equipe', salvarSimulacao],
   apagar_processo:  ['POST', 'admin',  apagarProcesso],
-  evento:           ['POST', 'equipe', mexerEvento],
-  evento_equipe:    ['POST', 'equipe', mexerEventoEquipe],
+  evento:           ['POST', 'equipe', acaoEvento],
+  evento_equipe:    ['POST', 'equipe', acaoEventoEquipe],
   criar_acesso:     ['POST', 'equipe', criarAcessoCliente],
   criar_membro:     ['POST', 'admin',  criarMembroEquipe],
   redefinir_senha:  ['POST', 'equipe', redefinirSenha],

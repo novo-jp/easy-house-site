@@ -1,6 +1,18 @@
 # Plano de implementação — Agenda sincronizada + Gabriel (MCP)
 
 > Fase 0 concluída em 07/12/2026: leitura do código e `docs/MANUAL_SISTEMA.md`.
+>
+> **Andamento (08/12/2026):**
+> - **Fase 2:** no ar em produção. Calendário "Easy House · Trabalho" na conta yamanaka@, conferido no iPhone. Passo a passo em `docs/SETUP_AGENDA_GOOGLE.md`.
+> - **Fase 1:** pronta. Camada de serviço com versão, idempotência, auditoria e o limite do Gabriel, tudo com testes.
+> - **Próxima:** fase 3.
+>
+> **Decisões tomadas:**
+> 1. Continua no Hobby.
+> 2. Opção B, OAuth da conta yamanaka@.
+> 3. O Gabriel **lê todos os processos e grava só nos de quem o autorizou**.
+> 4. A Luciana tem login `luciana.yamanaka` e é corretora.
+> 5. Durações: as propostas na seção 2.
 > Este plano substitui as partes das specs (`prompt-gabriel-agenda.md`) que pressupunham uma arquitetura diferente da real.
 
 ## 1. Como o sistema é de verdade (e o que muda nas specs)
