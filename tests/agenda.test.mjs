@@ -146,6 +146,24 @@ describe('google-agenda', () => {
     assert.equal(r, 'atualizado');
     assert.deepEqual(chamadas.map((c) => c.split(' ')[0]), ['PUT', 'POST', 'PUT']);
   });
+
+  test('gravar evento novo: só o POST (a primeira carga cabe no tempo da função)', async () => {
+    const chamadas = [];
+    const fetchFn = async (url, op) => { chamadas.push(op.method); return { ok: true, status: 200, json: async () => ({}) }; };
+    assert.equal(await gravarEvento('tok', 'cal', { id: 'ehabc', summary: 'x' }, { fetchFn, novo: true }), 'criado');
+    assert.deepEqual(chamadas, ['POST']);
+  });
+
+  test('gravar "novo" que já existia apagado: 409 e PUT confirmado', async () => {
+    const corpos = [];
+    const fetchFn = async (url, op) => {
+      corpos.push([op.method, op.body && JSON.parse(op.body).status]);
+      if (op.method === 'POST') return { ok: false, status: 409, json: async () => ({}) };
+      return { ok: true, status: 200, json: async () => ({}) };
+    };
+    assert.equal(await gravarEvento('tok', 'cal', { id: 'ehabc', summary: 'x' }, { fetchFn, novo: true }), 'atualizado');
+    assert.deepEqual(corpos, [['POST', undefined], ['PUT', 'confirmed']]);
+  });
 });
 
 // ── sincronização com Supabase e Google falsos ─────────────────────────────
@@ -324,6 +342,20 @@ describe('sincronizar', () => {
     const st = await estadoAgenda({ sb: m.sb, env: ENV });
     assert.ok(!JSON.stringify(st).includes('refresh'));
     assert.ok(!JSON.stringify(st).includes(m.tabelas.acomp_google_conexao[0].refresh_cifrado));
+  });
+
+  test('a prévia anuncia exatamente o que a primeira carga manda (inclusive os últimos 30 dias)', async () => {
+    const m = mundo();
+    // 12 dias antes de AGORA: dentro da janela, vai ao Google.
+    m.tabelas.acomp_etapa.push({ id: 'e9', processo_id: P1, chave: 'proposta', titulo: 'Fazer a proposta', data_prevista: '2026-11-25T01:00:00.000Z', concluida_em: null });
+    const p = await previa({ sb: m.sb, agoraMs: AGORA });
+    assert.deepEqual(p.filter((e) => e.passado).map((e) => e.origem), [`etapa:${P1}:e9`]);
+    assert.equal(p.length, 4);   // e1, e2, ev1 e e9; e4 (setembro) fica de fora
+    const r = await sincronizar(opc(m));
+    assert.equal(r.enviados, p.length);
+    assert.deepEqual(new Set(m.visiveis().map((c) => c.extendedProperties.private.easyhouse_origem)), new Set(p.map((e) => e.origem)));
+    // Primeira carga: tudo novo, um POST por evento e nenhum PUT perdido.
+    assert.ok(m.log.every((l) => l.startsWith('POST')), m.log.join(','));
   });
 });
 

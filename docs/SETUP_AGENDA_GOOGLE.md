@@ -47,7 +47,7 @@ A Vercel cria o preview sozinha. Pegue a URL do preview, volte ao passo 2.3 e ca
 1. Abra `<preview>/acompanhamento`, entre como administrador e vá em **Equipe** → cartão **Google Agenda**.
 2. **Conectar conta Google**: escolha **yamanaka@easyhouse.homes**. Outra conta é recusada.
 3. **Ver prévia**: confira se os títulos estão no formato `Fazer a vistoria – HAYASHIDA`, sem nome completo, banco ou valor. O sobrenome é a **primeira palavra** do nome do processo, como no 在留カード. Um processo cadastrado como "Marisa Hayashida" sairia como "– MARISA": corrija o nome no processo.
-4. **Ativar sincronização**. No Google Agenda (computador) aparece o calendário **"Easy House · teste"**.
+4. **Ativar sincronização**. No Google Agenda (computador) aparece o calendário **"Easy House · teste"**. Como o banco é o mesmo, ele recebe também as datas dos clientes reais (só "Etapa – SOBRENOME"). Depois do teste, apague esse calendário no Google Agenda: ⋮ → Configurações → Excluir.
 5. **iPhone:**
    - Ajustes → Calendário → Contas → a conta yamanaka@ → ligue **Calendários**.
    - No app Calendário → **Calendários** → marque "Easy House · teste".
@@ -71,6 +71,7 @@ A Vercel cria o preview sozinha. Pegue a URL do preview, volte ao passo 2.3 e ca
   
   No plano Hobby da Vercel o cron só roda uma vez por dia. Por isso o que falhar na hora fica "pendente" até o botão ou a madrugada.
 - **O que vai para o Google:** só datas de **processos**, com o título "Etapa – SOBRENOME" e a descrição "Easy House". A **agenda própria da equipe** (compromissos do Alan e da Luciana sem cliente) **ainda não vai**, porque pode ter compromisso pessoal. Isso é a fase 5, com categoria e privacidade.
+- **Quais datas:** de hoje em diante e as dos **últimos 30 dias** (histórico recente). A prévia mostra o total e quantas já passaram. Na primeira carga, o botão segue mandando em levas até acabar. Cada chamada tem uns 7 segundos, cerca de 1 evento por segundo.
 - **Durações:** vistoria 1 h · assinaturas 1 h 30 · chaves 2 h · outros 1 h · data sem hora = dia inteiro.
 - **Sem convites e sem lembretes automáticos.** Ninguém recebe e-mail.
 - **Desconectar** para de sincronizar e revoga o acesso, mas **não apaga** o que já está no Google.

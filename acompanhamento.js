@@ -1549,6 +1549,20 @@
         const r = await post('agenda_google_conectar');
         location.href = r.url;
       }, st.conectado ? 'btn btn--mini' : 'btn btn--ouro btn--mini');
+      // Cada chamada tem ~7 s de Google (limite da função). A primeira carga não
+      // cabe numa só: repete enquanto sobrar pendente e houver avanço.
+      const ateTerminar = async (primeira) => {
+        let r = await primeira();
+        const total = { ...(r?.agenda || {}) };
+        for (let i = 0; i < 8 && r?.agenda?.pendentes > 0 && !r.agenda.autorizacao && (r.agenda.enviados || r.agenda.removidos); i += 1) {
+          avisar(`Google: ${total.enviados || 0} enviado(s) até agora, ${r.agenda.pendentes} na fila…`, 'ok');
+          r = await post('agenda_google_sincronizar');
+          for (const k of ['enviados', 'removidos', 'falhas']) total[k] = (total[k] || 0) + (r?.agenda?.[k] || 0);
+          total.pendentes = r?.agenda?.pendentes || 0;
+          total.autorizacao = r?.agenda?.autorizacao;
+        }
+        return { agenda: total };
+      };
       const resumo = (r) => r?.agenda && avisar(r.agenda.autorizacao
         ? `Google: ${r.agenda.autorizacao}`
         : `Google: ${r.agenda.enviados || 0} enviado(s), ${r.agenda.removidos || 0} removido(s)${r.agenda.falhas ? `, ${r.agenda.falhas} com falha` : ''}${r.agenda.pendentes ? `, ${r.agenda.pendentes} pendente(s)` : ''}.`, r.agenda.falhas || r.agenda.autorizacao ? 'erro' : 'ok');
@@ -1564,9 +1578,11 @@
       if (st.conectado) {
         acoes.push(botao('Ver prévia', async () => {
           const { eventos } = await get('agenda_google_previa');
+          const passadas = eventos.filter((e) => e.passado).length;
           abrirDialogo(h('div', {},
             h('h2', {}, `Prévia — ${eventos.length} data(s)`),
             h('p', { class: 'mudo pequeno' }, 'É isto que vai para o Google: só o nome da etapa e o sobrenome. Nada de banco, valores ou notas.'),
+            passadas ? h('p', { class: 'mudo pequeno' }, `${passadas} já passaram: as dos últimos 30 dias também vão, como histórico recente.`) : null,
             h('ul', { class: 'lista', style: 'max-height:50vh;overflow:auto' }, eventos.map((e) => h('li', {},
               h('strong', {}, e.titulo), h('br'),
               h('span', { class: 'mudo pequeno' }, e.dia_inteiro ? `${fmtData(e.inicio)} · dia inteiro` : `${fmtDataHora(e.inicio)} · ${e.duracao_min} min`)))),
@@ -1576,9 +1592,9 @@
           ? botao('Pausar', async () => { await post('agenda_google_ativar', { ativo: false }); desenhar(); })
           : botao('Ativar sincronização', async () => {
             if (!confirm('Mandar as datas da prévia para o Google Agenda agora?')) return;
-            resumo(await post('agenda_google_ativar', { ativo: true })); desenhar();
+            resumo(await ateTerminar(() => post('agenda_google_ativar', { ativo: true }))); desenhar();
           }, 'btn btn--ouro btn--mini'));
-        if (st.ativo) acoes.push(botao('Sincronizar agora', async () => { resumo(await post('agenda_google_sincronizar')); desenhar(); }));
+        if (st.ativo) acoes.push(botao('Sincronizar agora', async () => { resumo(await ateTerminar(() => post('agenda_google_sincronizar'))); desenhar(); }));
         acoes.push(botao('Desconectar', async () => {
           if (!confirm('Parar de sincronizar e revogar o acesso? O que já está no Google continua lá.')) return;
           await post('agenda_google_desconectar'); desenhar();
