@@ -74,5 +74,5 @@ A Vercel cria o preview sozinha. Pegue a URL do preview, volte ao passo 2.3 e ca
 - **Quais datas:** de hoje em diante e as dos **últimos 30 dias** (histórico recente). A prévia mostra o total e quantas já passaram. Na primeira carga, o botão segue mandando em levas até acabar. Cada chamada tem uns 7 segundos, cerca de 1 evento por segundo.
 - **Durações:** vistoria 1 h · assinaturas 1 h 30 · chaves 2 h · outros 1 h · data sem hora = dia inteiro.
 - **Sem convites e sem lembretes automáticos.** Ninguém recebe e-mail.
-- **Desconectar** para de sincronizar e revoga o acesso, mas **não apaga** o que já está no Google.
+- **Desconectar** para de sincronizar e revoga o acesso, mas **não apaga** o que já está no Google. **Cuidado:** no Google, revogar derruba a autorização do app inteira nessa conta. Desconectar no preview desliga também a produção, que vai pedir "Reconectar". O preview de teste foi desconectado em 08/12, antes de conectar a produção. Para testar de novo no preview, conecte, teste e só desconecte se for reconectar a produção em seguida.
 - O botão antigo "Calendário" (.ics) continua funcionando, mas depois de ativar a sincronização ele cria uma **cópia duplicada**. Prefira o calendário sincronizado.
