@@ -38,6 +38,8 @@ const PADROES = {
     tokens_cache_escrita: 0, tokens_saida: 0, erro: null, enviado_por: null, criado_em: agora(), atualizado_em: agora(),
   }),
   acomp_config: () => ({ atualizado_em: agora(), atualizado_por: null }),
+  acomp_auditoria: () => ({ id: randomUUID(), em: agora(), solicitante: null, alvo: null, detalhes: {}, correlacao: null }),
+  acomp_idempotencia: () => ({ resposta: null, criado_em: agora(), concluido_em: null }),
 };
 
 function separar(lista) {
@@ -87,6 +89,7 @@ const RESERVADOS = new Set(['select', 'order', 'limit', 'offset', 'on_conflict']
 
 /** Índices únicos que o painel usa como trava (os parciais do SQL). */
 const UNICOS = {
+  acomp_idempotencia: [(a, b) => a.chave === b.chave],   // primary key
   acomp_ficha_arquivo: [
     (a, b) => a.nome_arquivo !== '' && a.ficha_id === b.ficha_id && a.nome_arquivo === b.nome_arquivo,
     (a, b) => a.drive_file_id != null && a.drive_file_id === b.drive_file_id,

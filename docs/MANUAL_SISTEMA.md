@@ -12,6 +12,10 @@
 
 Tudo passa pelo servidor do site (função `api/painel`). O navegador nunca fala direto com o banco de dados.
 
+Criar processo, mexer em etapa e em compromisso passam pela **camada de serviço** (`lib/servico-*.mjs`). O painel e o Gabriel usam as mesmas regras:
+- cada gravação fica registrada na auditoria;
+- quem grava com uma versão velha do processo recebe a recusa, em vez de passar por cima do que outra pessoa salvou.
+
 ## 2. Acesso
 
 - **Login com usuário e senha** (não é e-mail). O usuário tem de 3 a 40 caracteres: letras minúsculas, números, ponto, hífen e _.
@@ -109,6 +113,8 @@ O cliente vê as datas e as notas não internas. **Nunca** vê fichas de crédit
 ## 5. Onde ficam os dados
 - **Banco de dados (Supabase, projeto igtqdhesorahhdyvsjrl):**
   - tabelas `acomp_usuario`, `acomp_processo`, `acomp_etapa`, `acomp_documento`, `acomp_nota`, `acomp_evento_equipe`, `acomp_ficha`, `acomp_config`, `acomp_ficha_arquivo`;
+  - agenda no Google: `acomp_google_conexao` (conta e calendário, token cifrado) e `acomp_agenda_sync` (o que já foi enviado);
+  - `acomp_auditoria` (quem gravou o quê, só ids e nomes de campos) e `acomp_idempotencia` (pedidos repetidos do Gabriel não duplicam);
   - os compromissos avulsos do processo ficam em `acomp_processo.extras.eventos`.
   
   Nenhuma política de acesso é aberta: só o servidor lê e grava.
@@ -116,7 +122,7 @@ O cliente vê as datas e as notas não internas. **Nunca** vê fichas de crédit
 - **Fotos das casas:** bucket privado do Supabase, com links temporários.
 
 ## 6. O que o sistema NÃO faz (hoje)
-- Não sincroniza a agenda com o Google Agenda nem com o iPhone (só o .ics, um por vez).
+- A sincronização com o Google Agenda vai num sentido só (painel → Google) e leva só as datas dos processos. A agenda própria da equipe ainda não vai. Veja `docs/SETUP_AGENDA_GOOGLE.md`.
 - Não manda WhatsApp nem e-mail automático.
 - Não tem integração com ChatGPT ou com qualquer outro assistente.
 - Os compromissos não têm hora de término, recorrência nem categoria "pessoal".
