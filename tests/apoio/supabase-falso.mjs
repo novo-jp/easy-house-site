@@ -87,6 +87,7 @@ function casa(linha, coluna, condicao) {
     case 'lte': return txt !== null && txt <= valor;
     case 'lt': return txt !== null && txt < valor;
     case 'is': return valor === 'null' ? v === null || v === undefined : String(v) === valor;
+    case 'like': return txt !== null && new RegExp(`^${valor.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*')}$`).test(txt);
     default: throw new Error(`operador não imitado: ${op}`);
   }
 }
