@@ -16,6 +16,8 @@ Criar processo, mexer em etapa e em compromisso passam pela **camada de serviço
 - cada gravação fica registrada na auditoria;
 - quem grava com uma versão velha do processo recebe a recusa, em vez de passar por cima do que outra pessoa salvou.
 
+**Gabriel (ChatGPT):** conecta pelo endereço `https://easyhouse.homes/mcp` (função `api/mcp`). O login é o do painel, e só administrador autoriza. Conectado pelo administrador, ele consulta e grava processos, etapas e agenda de toda a equipe. Não apaga processo, não troca corretor nem banco, não vê documentos, crédito, renda nem notas. Para cortar o acesso: Equipe → Gabriel (ChatGPT) → Revogar. Passo a passo em `docs/SETUP_GABRIEL_MCP.md`.
+
 ## 2. Acesso
 
 - **Login com usuário e senha** (não é e-mail). O usuário tem de 3 a 40 caracteres: letras minúsculas, números, ponto, hífen e _.
@@ -115,6 +117,7 @@ O cliente vê as datas e as notas não internas. **Nunca** vê fichas de crédit
   - tabelas `acomp_usuario`, `acomp_processo`, `acomp_etapa`, `acomp_documento`, `acomp_nota`, `acomp_evento_equipe`, `acomp_ficha`, `acomp_config`, `acomp_ficha_arquivo`;
   - agenda no Google: `acomp_google_conexao` (conta e calendário, token cifrado) e `acomp_agenda_sync` (o que já foi enviado);
   - `acomp_auditoria` (quem gravou o quê, só ids e nomes de campos) e `acomp_idempotencia` (pedidos repetidos do Gabriel não duplicam);
+  - conexões do Gabriel: `acomp_oauth_cliente`, `acomp_oauth_codigo` e `acomp_oauth_conexao` (tokens só como hash);
   - os compromissos avulsos do processo ficam em `acomp_processo.extras.eventos`.
   
   Nenhuma política de acesso é aberta: só o servidor lê e grava.

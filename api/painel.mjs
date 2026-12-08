@@ -47,6 +47,7 @@ import {
 } from '../lib/servico-base.mjs';
 import { MODELOS, criarProcesso, editarProcesso, mexerEtapa } from '../lib/servico-processos.mjs';
 import { mexerCompromisso, mexerCompromissoEquipe } from '../lib/servico-agenda.mjs';
+import { listarConexoes, revogarConexao, origemDe as origemGabriel } from '../lib/gabriel-oauth.mjs';
 
 const BUCKET = 'acompanhamento';
 const WHATSAPP_PADRAO = '818028867708';
@@ -1318,6 +1319,9 @@ const ACOES = {
   agenda_google_ativar:       ['POST', 'admin', agendaAtivar],
   agenda_google_sincronizar:  ['POST', 'admin', agendaSincronizar],
   agenda_google_desconectar:  ['POST', 'admin', agendaDesconectar],
+  // Gabriel (ChatGPT): quem está conectado e o botão de cortar o acesso
+  gabriel_conexoes:           ['GET',  'admin', (p, b, req) => listarConexoes().then((r) => ({ ...r, mcp: `${origemGabriel(req) || 'https://easyhouse.homes'}/mcp` }))],
+  gabriel_revogar:            ['POST', 'admin', (p, b) => revogarConexao(p, { id: b.id, todas: b.todas === true })],
 
   // ficha de crédito: nível 'equipe', e o dono é conferido em exigirFicha()
   fichas:           ['GET',  'equipe', listarFichas],

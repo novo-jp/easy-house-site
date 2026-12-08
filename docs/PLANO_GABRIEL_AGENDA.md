@@ -5,12 +5,13 @@
 > **Andamento (08/12/2026):**
 > - **Fase 2:** no ar em produção. Calendário "Easy House · Trabalho" na conta yamanaka@, conferido no iPhone. Passo a passo em `docs/SETUP_AGENDA_GOOGLE.md`.
 > - **Fase 1:** pronta. Camada de serviço com versão, idempotência, auditoria e o limite do Gabriel, tudo com testes.
-> - **Próxima:** fase 3.
+> - **Fases 3 e 4 juntas (08/12/2026):** MCP com OAuth em `https://easyhouse.homes/mcp`, leitura e escrita, testado no preview com um processo fictício (criado, lido, alterado e apagado). Conectar no ChatGPT: `docs/SETUP_GABRIEL_MCP.md`.
+> - **Próxima:** confirmar se o app aparece e funciona no Dot pessoal do Alan. Se não funcionar, plano B: um Workspace Agent separado da Easy House.
 >
 > **Decisões tomadas:**
 > 1. Continua no Hobby.
 > 2. Opção B, OAuth da conta yamanaka@.
-> 3. O Gabriel **lê todos os processos e grava só nos de quem o autorizou**.
+> 3. ~~Lê todos, grava só nos de quem autorizou.~~ **Substituída em 08/12/2026:** conectado pelo administrador `easyhouse` (OAuth), o Gabriel lê e grava em **qualquer** processo (inclusive os do `alan.yamanaka`), sem trava por corretor. Isso vale **só nessa integração**: o painel não mudou, e um Gabriel conectado por corretor continua preso aos processos dele. Sem confirmação extra por edição normal. Ficam fora: apagar processo, trocar corretor ou banco, documentos, crédito, renda e notas.
 > 4. A Luciana tem login `luciana.yamanaka` e é corretora.
 > 5. Durações: as propostas na seção 2.
 > Este plano substitui as partes das specs (`prompt-gabriel-agenda.md`) que pressupunham uma arquitetura diferente da real.
