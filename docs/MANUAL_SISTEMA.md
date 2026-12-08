@@ -125,7 +125,7 @@ O cliente vê as datas e as notas não internas. **Nunca** vê fichas de crédit
 - **Fotos das casas:** bucket privado do Supabase, com links temporários.
 
 ## 6. O que o sistema NÃO faz (hoje)
-- A sincronização com o Google Agenda vai num sentido só (painel → Google) e leva só as datas dos processos. A agenda própria da equipe ainda não vai. Veja `docs/SETUP_AGENDA_GOOGLE.md`.
+- A sincronização com o Google Agenda vai num sentido só (painel → Google). Leva as datas dos processos e a agenda própria da equipe, esta com o apelido de quem é, por exemplo "Consulado (Kou)". Veja `docs/SETUP_AGENDA_GOOGLE.md`.
 - Não manda WhatsApp nem e-mail automático.
 - Não tem integração com ChatGPT ou com qualquer outro assistente.
 - Os compromissos não têm hora de término, recorrência nem categoria "pessoal".
