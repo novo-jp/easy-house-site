@@ -15,7 +15,7 @@
 
 import { test, describe, before, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { createHash, randomBytes } from 'node:crypto';
+import { createHash, randomBytes, generateKeyPairSync, sign as assinar } from 'node:crypto';
 import { criarSupabaseFalso } from './apoio/supabase-falso.mjs';
 
 const BASE = 'http://supabase.falso';
@@ -445,5 +445,70 @@ describe('MCP: leitura e escrita de ponta a ponta (processo fictício)', () => {
     assert.match(e.structuredContent.erro, /etapa não encontrada/);
     const p = await ferramenta(t.access_token, 'consultar_processo', { processo_id: 'nao-e-uuid' });
     assert.equal(p.isError, true);
+  });
+});
+
+describe('CIMD do ChatGPT com private_key_jwt (como o documento dele declara)', () => {
+  const CID = 'https://chatgpt.com/oauth/client.json';
+  const JWKS = 'https://chatgpt.com/oauth/jwks.json';
+  const { privateKey, publicKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });
+  const outra = generateKeyPairSync('rsa', { modulusLength: 2048 }).privateKey;
+  const jwk = { ...publicKey.export({ format: 'jwk' }), kid: 'k1', alg: 'RS256', use: 'sig' };
+  const doc = { client_id: CID, client_name: 'ChatGPT', redirect_uris: [RETORNO], jwks_uri: JWKS, token_endpoint_auth_method: 'private_key_jwt' };
+  const fetchFn = async (url) => {
+    const corpo = url === CID ? doc : url === JWKS ? { keys: [jwk] } : null;
+    return corpo ? { ok: true, text: async () => JSON.stringify(corpo) } : { ok: false, text: async () => '' };
+  };
+  const jwt = ({ chave = privateKey, aud = `${ORIGEM}/oauth/token`, sub = CID, exp = Math.floor(Date.now() / 1000) + 300 } = {}) => {
+    const b = (o) => Buffer.from(JSON.stringify(o)).toString('base64url');
+    const dados = `${b({ alg: 'RS256', kid: 'k1', typ: 'JWT' })}.${b({ iss: sub, sub, aud, exp, iat: Math.floor(Date.now() / 1000), jti: randomBytes(8).toString('hex') })}`;
+    return `${dados}.${assinar('RSA-SHA256', Buffer.from(dados), chave).toString('base64url')}`;
+  };
+  const req = (extra = {}) => ({ method: 'POST', headers: { host: HOST, ...extra } });
+
+  async function codigoCimd(desafio) {
+    const cookie = emitirCookie({ headers: { host: HOST } }, U.admin).split(';')[0];
+    const query = pedido(CID, desafio);
+    const tela = await OAuth.autorizar({ method: 'GET', headers: { host: HOST, cookie } }, { query, fetchFn });
+    assert.equal(tela.status, 200, tela.body);
+    const r = await OAuth.autorizar({ method: 'POST', headers: { host: HOST, cookie } }, { query, corpo: { acao: 'autorizar', marca: marcaDe(tela.body) }, fetchFn });
+    assert.equal(r.status, 302);
+    return new URL(r.headers.Location).searchParams.get('code');
+  }
+
+  test('assinatura válida troca o código (sem client_id no corpo) e gira o refresh', async () => {
+    const { verificador, desafio } = pkce();
+    const code = await codigoCimd(desafio);
+    const t = await OAuth.trocarToken(req(), {
+      grant_type: 'authorization_code', code, redirect_uri: RETORNO, code_verifier: verificador,
+      client_assertion_type: 'urn:ietf:params:oauth:client-assertion-type:jwt-bearer', client_assertion: jwt(),
+    }, { fetchFn });
+    assert.equal(t.status, 200, JSON.stringify(t.json));
+    const r = await OAuth.trocarToken(req(), {
+      grant_type: 'refresh_token', refresh_token: t.json.refresh_token,
+      client_assertion_type: 'urn:ietf:params:oauth:client-assertion-type:jwt-bearer', client_assertion: jwt({ aud: ORIGEM }),
+    }, { fetchFn });
+    assert.equal(r.status, 200, JSON.stringify(r.json));
+  });
+
+  test('assinatura de outra chave, público errado, vencida ou client_id trocado: invalid_client', async () => {
+    const base = { grant_type: 'authorization_code', code: 'qualquer', redirect_uri: RETORNO, code_verifier: pkce().verificador, client_assertion_type: 'urn:ietf:params:oauth:client-assertion-type:jwt-bearer' };
+    for (const client_assertion of [
+      jwt({ chave: outra }), jwt({ aud: 'https://outro.example/oauth/token' }), jwt({ exp: Math.floor(Date.now() / 1000) - 600 }), 'nao.e.jwt',
+    ]) {
+      const r = await OAuth.trocarToken(req(), { ...base, client_assertion }, { fetchFn });
+      assert.equal(r.json.error, 'invalid_client');
+    }
+    const trocado = await OAuth.trocarToken(req(), { ...base, client_id: 'eh_outro', client_assertion: jwt() }, { fetchFn });
+    assert.equal(trocado.json.error, 'invalid_client');
+    const tipoErrado = await OAuth.trocarToken(req(), { ...base, client_assertion_type: 'outro', client_assertion: jwt() }, { fetchFn });
+    assert.equal(tipoErrado.json.error, 'invalid_client');
+  });
+
+  test('sem assinatura (método none, o que anunciamos) também funciona com PKCE', async () => {
+    const { verificador, desafio } = pkce();
+    const code = await codigoCimd(desafio);
+    const t = await OAuth.trocarToken(req(), { grant_type: 'authorization_code', code, redirect_uri: RETORNO, code_verifier: verificador, client_id: CID }, { fetchFn });
+    assert.equal(t.status, 200, JSON.stringify(t.json));
   });
 });
