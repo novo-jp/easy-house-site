@@ -168,12 +168,23 @@ describe('google-agenda', () => {
 
 // ── sincronização com Supabase e Google falsos ─────────────────────────────
 
-function mundo({ conexao = {}, regs = [], google = {} } = {}) {
+const D_ALAN = '00000000-0000-4000-8000-0000000000a1';
+const D_LU = '00000000-0000-4000-8000-0000000000a2';
+const D_NOVA = '00000000-0000-4000-8000-0000000000a3';
+
+function mundo({ conexao = {}, regs = [], google = {}, equipe = [], apelidos = null } = {}) {
   const tabelas = {
     acomp_google_conexao: [{ destino: 'trabalho', ativo: true, refresh_cifrado: cifrar('rt', ENV), calendario_id: 'cal1', status: 'conectado', ...conexao }],
     acomp_agenda_sync: regs.map((r) => ({ destino: 'trabalho', tentativas: 0, ...r })),
     acomp_processo: processos(),
     acomp_etapa: etapas(),
+    acomp_evento_equipe: equipe,
+    acomp_usuario: [
+      { user_id: D_ALAN, usuario: 'teste-alan', nome: 'Alan Teste', papel: 'corretor' },
+      { user_id: D_LU, usuario: 'teste-lu', nome: 'Lu Teste', papel: 'corretor' },
+      { user_id: D_NOVA, usuario: 'teste-nova', nome: 'Nova Pessoa', papel: 'corretor' },
+    ],
+    acomp_config: apelidos ? [{ chave: 'agenda_apelidos', valor: apelidos }] : [],
   };
   const sb = async (caminho, { method = 'GET', body } = {}) => {
     const [tab, qs] = caminho.split('?');
@@ -190,7 +201,8 @@ function mundo({ conexao = {}, regs = [], google = {} } = {}) {
     }
     let linhas = [...tabelas[tab]];
     for (const [k, v] of q.entries()) {
-      if (k === 'select' || k === 'order' || k === 'limit') continue;
+      if (k === 'select' || k === 'order' || k === 'limit' || k === 'offset') continue;
+      if (v.startsWith('like.')) { const pre = v.slice(5).replace(/\*$/, ''); linhas = linhas.filter((r) => String(r[k]).startsWith(pre)); }
       if (v.startsWith('eq.')) linhas = linhas.filter((r) => String(r[k]) === v.slice(3));
       if (v.startsWith('neq.')) linhas = linhas.filter((r) => String(r[k]) !== v.slice(4));
       if (v.startsWith('in.(')) { const ids = v.slice(4, -1).split(','); linhas = linhas.filter((r) => ids.includes(r[k])); }
@@ -356,6 +368,76 @@ describe('sincronizar', () => {
     assert.deepEqual(new Set(m.visiveis().map((c) => c.extendedProperties.private.easyhouse_origem)), new Set(p.map((e) => e.origem)));
     // Primeira carga: tudo novo, um POST por evento e nenhum PUT perdido.
     assert.ok(m.log.every((l) => l.startsWith('POST')), m.log.join(','));
+  });
+});
+
+describe('agenda própria da equipe no Google (decisão de 08/12/2026)', () => {
+  beforeEach(() => esquecerAcesso());
+  const opc = (m, extra = {}) => ({ sb: m.sb, fetchFn: m.fetchFn, env: ENV, agoraMs: AGORA, pausaMs: 1, ...extra });
+  const APELIDOS = { 'teste-alan': 'Kou', 'teste-lu': 'Luh' };
+  const eq = () => [
+    { id: 'q1', dono_id: D_ALAN, titulo: 'Consulado brasileiro', data: '2026-12-08T00:45:00.000Z' },
+    { id: 'q2', dono_id: D_LU, titulo: 'Apresentação Natal', data: '2026-12-11T01:00:00.000Z' },
+    { id: 'q3', dono_id: D_NOVA, titulo: 'Curso', data: '2026-12-12T15:00:00.000Z' },   // 13/12 00:00 JST: dia inteiro
+  ];
+  const doGoogle = (m, origem) => m.noGoogle.get(idGoogle(origem));
+
+  test('vai com o apelido de quem é; sem apelido, o primeiro nome; sem hora vira dia inteiro', async () => {
+    const m = mundo({ equipe: eq(), apelidos: APELIDOS });
+    const r = await sincronizar(opc(m));
+    assert.equal(r.enviados, 6);   // 3 de processos + 3 da equipe
+    assert.equal(doGoogle(m, 'equipe:q1').summary, 'Consulado brasileiro (Kou)');
+    assert.equal(doGoogle(m, 'equipe:q1').start.dateTime, '2026-12-08T09:45:00+09:00');
+    assert.equal(doGoogle(m, 'equipe:q2').summary, 'Apresentação Natal (Luh)');
+    assert.equal(doGoogle(m, 'equipe:q3').summary, 'Curso (Nova)');
+    assert.deepEqual(doGoogle(m, 'equipe:q3').start, { date: '2026-12-13' });
+    assert.equal(doGoogle(m, 'equipe:q1').description, 'Easy House');
+    const reg = m.tabelas.acomp_agenda_sync.find((x) => x.origem === 'equipe:q1');
+    assert.equal(reg.processo_id, null);
+  });
+
+  test('só a equipe: remarcar e apagar mexem no MESMO evento, sem tocar nos processos', async () => {
+    const m = mundo({ equipe: eq(), apelidos: APELIDOS });
+    await sincronizar(opc(m));
+    m.log.length = 0;
+    m.tabelas.acomp_evento_equipe.find((e) => e.id === 'q1').data = '2026-12-09T05:00:00.000Z';
+    m.tabelas.acomp_evento_equipe = m.tabelas.acomp_evento_equipe.filter((e) => e.id !== 'q2');
+    const r = await sincronizar(opc(m, { soEquipe: true }));
+    assert.equal(r.enviados, 1);
+    assert.equal(r.removidos, 1);
+    assert.equal(doGoogle(m, 'equipe:q1').start.dateTime, '2026-12-09T14:00:00+09:00');
+    assert.equal(doGoogle(m, 'equipe:q2').status, 'cancelled');
+    assert.equal(m.visiveis().length, 5, '3 de processos continuam lá');
+    assert.ok(m.log.every((l) => !l.includes(idGoogle(`etapa:${P1}:e1`))));
+  });
+
+  test('sincronizar um processo não apaga a agenda da equipe; trocar o apelido renomeia', async () => {
+    const m = mundo({ equipe: eq(), apelidos: APELIDOS });
+    await sincronizar(opc(m));
+    const r = await sincronizar(opc(m, { processoId: P1 }));
+    assert.equal(r.removidos, 0);
+    assert.equal(m.visiveis().length, 6);
+    m.tabelas.acomp_config[0].valor = { ...APELIDOS, 'teste-alan': 'Alan' };
+    await sincronizar(opc(m));
+    assert.equal(doGoogle(m, 'equipe:q1').summary, 'Consulado brasileiro (Alan)');
+  });
+
+  test('a prévia mostra a agenda da equipe com o apelido', async () => {
+    const m = mundo({ equipe: eq(), apelidos: APELIDOS });
+    const p = await previa({ sb: m.sb, agoraMs: AGORA });
+    assert.ok(p.some((e) => e.origem === 'equipe:q2' && e.titulo === 'Apresentação Natal (Luh)'));
+  });
+
+  test('sem a tabela da agenda da equipe: segue só com os processos', async () => {
+    const m = mundo();
+    delete m.tabelas.acomp_evento_equipe;
+    const sbOriginal = m.sb;
+    const sb = async (caminho, op) => {
+      if (caminho.startsWith('acomp_evento_equipe')) throw new Error('banco 404: {"code":"PGRST205"}');
+      return sbOriginal(caminho, op);
+    };
+    const r = await sincronizar({ ...opc(m), sb });
+    assert.equal(r.enviados, 3);
   });
 });
 

@@ -70,7 +70,11 @@ A Vercel cria o preview sozinha. Pegue a URL do preview, volte ao passo 2.3 e ca
   - pelo cron diário.
   
   No plano Hobby da Vercel o cron só roda uma vez por dia. Por isso o que falhar na hora fica "pendente" até o botão ou a madrugada.
-- **O que vai para o Google:** só datas de **processos**, com o título "Etapa – SOBRENOME" e a descrição "Easy House". A **agenda própria da equipe** (compromissos do Alan e da Luciana sem cliente) **ainda não vai**, porque pode ter compromisso pessoal. Isso é a fase 5, com categoria e privacidade.
+- **O que vai para o Google:**
+  - datas de **processos**, com o título "Etapa – SOBRENOME";
+  - desde 08/12/2026, também a **agenda própria da equipe** inteira (pedido do Alan), com o apelido de quem é: "Consulado brasileiro (Kou)", "Apresentação (Luh)".
+  
+  A descrição é sempre "Easy House". Os apelidos ficam no banco, em `acomp_config`, chave `agenda_apelidos`. Hoje: `alan.yamanaka` → Kou, `luciana.yamanaka` → Luh, `easyhouse` → Equipe. Pessoa nova sem apelido aparece com o primeiro nome. Para mudar, edite a linha no Supabase e clique em **Sincronizar agora**: os títulos são renomeados.
 - **Quais datas:** de hoje em diante e as dos **últimos 30 dias** (histórico recente). A prévia mostra o total e quantas já passaram. Na primeira carga, o botão segue mandando em levas até acabar. Cada chamada tem uns 7 segundos, cerca de 1 evento por segundo.
 - **Durações:** vistoria 1 h · assinaturas 1 h 30 · chaves 2 h · outros 1 h · data sem hora = dia inteiro.
 - **Sem convites e sem lembretes automáticos.** Ninguém recebe e-mail.
