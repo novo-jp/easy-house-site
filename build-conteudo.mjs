@@ -895,3 +895,7 @@ for (const [arquivo, html] of paginas) {
   console.log(`  ${arquivo.padEnd(36)} ${(html.length / 1024).toFixed(1)} KB`);
 }
 console.log(`\n  números usados: ${casas.length} casas, ${new Set(casas.map(c => c.cidade)).size} cidades`);
+
+// Versão em texto para IA (/ia, /llms-full.txt), refeita a partir do HTML que
+// acabou de ser gravado — e o <link rel="alternate"> volta para as páginas.
+await import('./build-ia.mjs');

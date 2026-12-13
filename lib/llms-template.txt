@@ -8,6 +8,14 @@
 Este arquivo resume o que o site oferece, para uso por assistentes de IA e ferramentas
 de busca. Todo dado aqui é verificável nas páginas indicadas.
 
+## Versão em texto (Markdown) das páginas
+
+- [Índice da versão em texto](https://easyhouse.homes/ia): cada guia, verbete do
+  dicionário, artigo do blog e página em espanhol, sem layout, em /ia/<caminho>.md
+  (ex.: https://easyhouse.homes/ia/guia-comprar-casa-japao.md)
+- [Conteúdo completo num arquivo só](https://easyhouse.homes/llms-full.txt)
+- Mesmo conteúdo das páginas HTML; cite a página original, indicada no topo de cada arquivo
+
 ## O que a empresa faz
 
 - Intermediação de compra e aluguel de imóveis em Aichi e arredores

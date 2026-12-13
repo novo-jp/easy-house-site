@@ -11,6 +11,7 @@ docs/
 # servidos como arquivos públicos (/build-portal.mjs, /tests/...). Nenhuma
 # página nem função lê estes caminhos; as funções levam só lib/** (vercel.json).
 build-conteudo.mjs
+build-ia.mjs
 build-pages.mjs
 build-portal.mjs
 dev-server.mjs

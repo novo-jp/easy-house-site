@@ -278,3 +278,7 @@ ${partes.join('\n')}
 </body></html>`);
   console.log('  prévia: docs/seo/portal-guias/previa-rascunhos.html');
 }
+
+// Versão em texto para IA (/ia, /llms-full.txt), refeita a partir do HTML que
+// acabou de ser gravado — e o <link rel="alternate"> volta para as páginas.
+await import('./build-ia.mjs');
