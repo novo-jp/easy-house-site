@@ -153,5 +153,31 @@ for (const p of paginas) {
   if (novo !== p.html) { writeFileSync(p.arquivo, novo); ligadas++; }
 }
 
+// ── porteiro: assistente de IA recebe o texto no mesmo endereço ──────────────
+// Quem se identifica como robô de assistente de IA (ou pede text/markdown no
+// Accept) recebe o .md no próprio endereço da página; pessoas, Googlebot e
+// Bingbot recebem o HTML. Os buscadores não entram na lista: para eles nada
+// muda, então não há cloaking. A lista de caminhos sai daqui para o vercel.json
+// para nunca mandar um robô para um .md que não existe (imóvel, simulador).
+export const ROBOS_IA = 'GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-User|Claude-SearchBot|PerplexityBot|Perplexity-User|MistralAI-User|DuckAssistBot';
+const alternativas = paginas.map((p) => p.caminho.slice(1).replace(/[.*+?^${}()[\]\\]/g, '\\$&')).join('|');
+const fonte = `/:caminho(${alternativas})`;
+const pedidos = [
+  { type: 'header', key: 'user-agent', value: `.*(${ROBOS_IA}).*` },
+  { type: 'header', key: 'accept', value: '.*text/markdown.*' },
+];
+const vercel = JSON.parse(readFileSync('vercel.json', 'utf8'));
+const doPorteiro = (r) => r.source?.startsWith('/:caminho(');
+vercel.rewrites = [...pedidos.map((has) => ({ source: fonte, has: [has], destination: `/${PASTA}/:caminho.md` })), ...vercel.rewrites.filter((r) => !doPorteiro(r))];
+vercel.headers = [...vercel.headers.filter((r) => !doPorteiro(r)),
+  // A resposta muda conforme quem pede: cache nenhum pode misturar as duas.
+  { source: fonte, headers: [{ key: 'Vary', value: 'User-Agent, Accept' }] },
+  ...pedidos.map((has) => ({ source: fonte, has: [has], headers: [
+    { key: 'Content-Type', value: 'text/markdown; charset=utf-8' },
+    { key: 'Link', value: '<https://easyhouse.homes/ia>; rel="index"' },
+  ] })),
+];
+writeFileSync('vercel.json', JSON.stringify(vercel, null, 2) + '\n');
+
 const kb = (n) => `${(n / 1024).toFixed(0)} KB`;
 console.log(`  versão para IA: ${paginas.length} páginas em /${PASTA}, llms-full.txt ${kb(Buffer.byteLength(completo))}, ${ligadas} HTML atualizados`);

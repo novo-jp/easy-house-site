@@ -277,6 +277,55 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/:caminho(sobre|entregas|quanto-custa-casa-japao|custo-inicial-aluguel-japao|financiamento-imovel-japao|guia-comprar-casa-japao|financiamento-trabalho-haken|financiamento-autonomo|renda-minima-financiamento|documentos-financiamento|es/gastos-comprar-vivienda|es/financiamiento-hipotecario-tokai|es/guia-comprar-casa-japon|es/hipoteca-trabajo-haken|es/hipoteca-trabajador-independiente|es/ingresos-para-hipoteca|es/documentos-hipoteca|guias|dicionario-imobiliario|duvidas|blog|dicionario-imobiliario/baibai-keiyaku|dicionario-imobiliario/chukai-tesuryo|dicionario-imobiliario/hikiwatashi|dicionario-imobiliario/hon-shinsa|dicionario-imobiliario/jitsuin|dicionario-imobiliario/jizen-shinsa|dicionario-imobiliario/juuyo-jiko-setsumei|dicionario-imobiliario/kaitsuke-shomeisho|dicionario-imobiliario/keiyaku-futekigo-sekinin|dicionario-imobiliario/kenpeiritsu|dicionario-imobiliario/kensazumisho|dicionario-imobiliario/kessai|dicionario-imobiliario/loan-tokuyaku|dicionario-imobiliario/naiken|dicionario-imobiliario/setback|dicionario-imobiliario/setsudo-gimu|dicionario-imobiliario/shakuchiken|dicionario-imobiliario/shigaika-chosei-kuiki|dicionario-imobiliario/shihoshoshi|dicionario-imobiliario/shin-taishin|dicionario-imobiliario/shoyuken|dicionario-imobiliario/teitoken|dicionario-imobiliario/tetsukekin|dicionario-imobiliario/toki|dicionario-imobiliario/tsubo|dicionario-imobiliario/yosekiritsu|dicionario-imobiliario/yoto-chiiki|blog/casa-usada-antiga-e-terremoto|blog/checklist-primeira-visita-casa|blog/como-ler-anuncio-imobiliario-japones|blog/hazard-map-antes-de-comprar|blog/o-que-significa-3ldk|blog/perguntas-para-imobiliaria-antes-contrato|casa-nova-usada-ou-sob-encomenda|contrato-compra-imovel-japao|terreno-e-direitos-imovel-japao)",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "User-Agent, Accept"
+        }
+      ]
+    },
+    {
+      "source": "/:caminho(sobre|entregas|quanto-custa-casa-japao|custo-inicial-aluguel-japao|financiamento-imovel-japao|guia-comprar-casa-japao|financiamento-trabalho-haken|financiamento-autonomo|renda-minima-financiamento|documentos-financiamento|es/gastos-comprar-vivienda|es/financiamiento-hipotecario-tokai|es/guia-comprar-casa-japon|es/hipoteca-trabajo-haken|es/hipoteca-trabajador-independiente|es/ingresos-para-hipoteca|es/documentos-hipoteca|guias|dicionario-imobiliario|duvidas|blog|dicionario-imobiliario/baibai-keiyaku|dicionario-imobiliario/chukai-tesuryo|dicionario-imobiliario/hikiwatashi|dicionario-imobiliario/hon-shinsa|dicionario-imobiliario/jitsuin|dicionario-imobiliario/jizen-shinsa|dicionario-imobiliario/juuyo-jiko-setsumei|dicionario-imobiliario/kaitsuke-shomeisho|dicionario-imobiliario/keiyaku-futekigo-sekinin|dicionario-imobiliario/kenpeiritsu|dicionario-imobiliario/kensazumisho|dicionario-imobiliario/kessai|dicionario-imobiliario/loan-tokuyaku|dicionario-imobiliario/naiken|dicionario-imobiliario/setback|dicionario-imobiliario/setsudo-gimu|dicionario-imobiliario/shakuchiken|dicionario-imobiliario/shigaika-chosei-kuiki|dicionario-imobiliario/shihoshoshi|dicionario-imobiliario/shin-taishin|dicionario-imobiliario/shoyuken|dicionario-imobiliario/teitoken|dicionario-imobiliario/tetsukekin|dicionario-imobiliario/toki|dicionario-imobiliario/tsubo|dicionario-imobiliario/yosekiritsu|dicionario-imobiliario/yoto-chiiki|blog/casa-usada-antiga-e-terremoto|blog/checklist-primeira-visita-casa|blog/como-ler-anuncio-imobiliario-japones|blog/hazard-map-antes-de-comprar|blog/o-que-significa-3ldk|blog/perguntas-para-imobiliaria-antes-contrato|casa-nova-usada-ou-sob-encomenda|contrato-compra-imovel-japao|terreno-e-direitos-imovel-japao)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-User|Claude-SearchBot|PerplexityBot|Perplexity-User|MistralAI-User|DuckAssistBot).*"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://easyhouse.homes/ia>; rel=\"index\""
+        }
+      ]
+    },
+    {
+      "source": "/:caminho(sobre|entregas|quanto-custa-casa-japao|custo-inicial-aluguel-japao|financiamento-imovel-japao|guia-comprar-casa-japao|financiamento-trabalho-haken|financiamento-autonomo|renda-minima-financiamento|documentos-financiamento|es/gastos-comprar-vivienda|es/financiamiento-hipotecario-tokai|es/guia-comprar-casa-japon|es/hipoteca-trabajo-haken|es/hipoteca-trabajador-independiente|es/ingresos-para-hipoteca|es/documentos-hipoteca|guias|dicionario-imobiliario|duvidas|blog|dicionario-imobiliario/baibai-keiyaku|dicionario-imobiliario/chukai-tesuryo|dicionario-imobiliario/hikiwatashi|dicionario-imobiliario/hon-shinsa|dicionario-imobiliario/jitsuin|dicionario-imobiliario/jizen-shinsa|dicionario-imobiliario/juuyo-jiko-setsumei|dicionario-imobiliario/kaitsuke-shomeisho|dicionario-imobiliario/keiyaku-futekigo-sekinin|dicionario-imobiliario/kenpeiritsu|dicionario-imobiliario/kensazumisho|dicionario-imobiliario/kessai|dicionario-imobiliario/loan-tokuyaku|dicionario-imobiliario/naiken|dicionario-imobiliario/setback|dicionario-imobiliario/setsudo-gimu|dicionario-imobiliario/shakuchiken|dicionario-imobiliario/shigaika-chosei-kuiki|dicionario-imobiliario/shihoshoshi|dicionario-imobiliario/shin-taishin|dicionario-imobiliario/shoyuken|dicionario-imobiliario/teitoken|dicionario-imobiliario/tetsukekin|dicionario-imobiliario/toki|dicionario-imobiliario/tsubo|dicionario-imobiliario/yosekiritsu|dicionario-imobiliario/yoto-chiiki|blog/casa-usada-antiga-e-terremoto|blog/checklist-primeira-visita-casa|blog/como-ler-anuncio-imobiliario-japones|blog/hazard-map-antes-de-comprar|blog/o-que-significa-3ldk|blog/perguntas-para-imobiliaria-antes-contrato|casa-nova-usada-ou-sob-encomenda|contrato-compra-imovel-japao|terreno-e-direitos-imovel-japao)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://easyhouse.homes/ia>; rel=\"index\""
+        }
+      ]
     }
   ],
   "functions": {
@@ -322,6 +371,28 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/:caminho(sobre|entregas|quanto-custa-casa-japao|custo-inicial-aluguel-japao|financiamento-imovel-japao|guia-comprar-casa-japao|financiamento-trabalho-haken|financiamento-autonomo|renda-minima-financiamento|documentos-financiamento|es/gastos-comprar-vivienda|es/financiamiento-hipotecario-tokai|es/guia-comprar-casa-japon|es/hipoteca-trabajo-haken|es/hipoteca-trabajador-independiente|es/ingresos-para-hipoteca|es/documentos-hipoteca|guias|dicionario-imobiliario|duvidas|blog|dicionario-imobiliario/baibai-keiyaku|dicionario-imobiliario/chukai-tesuryo|dicionario-imobiliario/hikiwatashi|dicionario-imobiliario/hon-shinsa|dicionario-imobiliario/jitsuin|dicionario-imobiliario/jizen-shinsa|dicionario-imobiliario/juuyo-jiko-setsumei|dicionario-imobiliario/kaitsuke-shomeisho|dicionario-imobiliario/keiyaku-futekigo-sekinin|dicionario-imobiliario/kenpeiritsu|dicionario-imobiliario/kensazumisho|dicionario-imobiliario/kessai|dicionario-imobiliario/loan-tokuyaku|dicionario-imobiliario/naiken|dicionario-imobiliario/setback|dicionario-imobiliario/setsudo-gimu|dicionario-imobiliario/shakuchiken|dicionario-imobiliario/shigaika-chosei-kuiki|dicionario-imobiliario/shihoshoshi|dicionario-imobiliario/shin-taishin|dicionario-imobiliario/shoyuken|dicionario-imobiliario/teitoken|dicionario-imobiliario/tetsukekin|dicionario-imobiliario/toki|dicionario-imobiliario/tsubo|dicionario-imobiliario/yosekiritsu|dicionario-imobiliario/yoto-chiiki|blog/casa-usada-antiga-e-terremoto|blog/checklist-primeira-visita-casa|blog/como-ler-anuncio-imobiliario-japones|blog/hazard-map-antes-de-comprar|blog/o-que-significa-3ldk|blog/perguntas-para-imobiliaria-antes-contrato|casa-nova-usada-ou-sob-encomenda|contrato-compra-imovel-japao|terreno-e-direitos-imovel-japao)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-User|Claude-SearchBot|PerplexityBot|Perplexity-User|MistralAI-User|DuckAssistBot).*"
+        }
+      ],
+      "destination": "/ia/:caminho.md"
+    },
+    {
+      "source": "/:caminho(sobre|entregas|quanto-custa-casa-japao|custo-inicial-aluguel-japao|financiamento-imovel-japao|guia-comprar-casa-japao|financiamento-trabalho-haken|financiamento-autonomo|renda-minima-financiamento|documentos-financiamento|es/gastos-comprar-vivienda|es/financiamiento-hipotecario-tokai|es/guia-comprar-casa-japon|es/hipoteca-trabajo-haken|es/hipoteca-trabajador-independiente|es/ingresos-para-hipoteca|es/documentos-hipoteca|guias|dicionario-imobiliario|duvidas|blog|dicionario-imobiliario/baibai-keiyaku|dicionario-imobiliario/chukai-tesuryo|dicionario-imobiliario/hikiwatashi|dicionario-imobiliario/hon-shinsa|dicionario-imobiliario/jitsuin|dicionario-imobiliario/jizen-shinsa|dicionario-imobiliario/juuyo-jiko-setsumei|dicionario-imobiliario/kaitsuke-shomeisho|dicionario-imobiliario/keiyaku-futekigo-sekinin|dicionario-imobiliario/kenpeiritsu|dicionario-imobiliario/kensazumisho|dicionario-imobiliario/kessai|dicionario-imobiliario/loan-tokuyaku|dicionario-imobiliario/naiken|dicionario-imobiliario/setback|dicionario-imobiliario/setsudo-gimu|dicionario-imobiliario/shakuchiken|dicionario-imobiliario/shigaika-chosei-kuiki|dicionario-imobiliario/shihoshoshi|dicionario-imobiliario/shin-taishin|dicionario-imobiliario/shoyuken|dicionario-imobiliario/teitoken|dicionario-imobiliario/tetsukekin|dicionario-imobiliario/toki|dicionario-imobiliario/tsubo|dicionario-imobiliario/yosekiritsu|dicionario-imobiliario/yoto-chiiki|blog/casa-usada-antiga-e-terremoto|blog/checklist-primeira-visita-casa|blog/como-ler-anuncio-imobiliario-japones|blog/hazard-map-antes-de-comprar|blog/o-que-significa-3ldk|blog/perguntas-para-imobiliaria-antes-contrato|casa-nova-usada-ou-sob-encomenda|contrato-compra-imovel-japao|terreno-e-direitos-imovel-japao)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/ia/:caminho.md"
+    },
     {
       "source": "/mcp",
       "destination": "/api/mcp?rota=mcp"
