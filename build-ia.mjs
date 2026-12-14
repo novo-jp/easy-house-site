@@ -71,10 +71,11 @@ function grupoDe(caminho) {
   if (caminho.startsWith('/es/')) return 'En español';
   if (caminho.startsWith('/dicionario-imobiliario/')) return 'Dicionário imobiliário: termos';
   if (caminho.startsWith('/blog/')) return 'Blog';
+  if (caminho.startsWith('/respostas')) return 'Perguntas reais de clientes (compra e financiamento)';
   if (['/sobre', '/entregas'].includes(caminho)) return 'A empresa';
   return 'Guias e páginas de referência';
 }
-const ORDEM_GRUPOS = ['A empresa', 'Guias e páginas de referência', 'Blog', 'Dicionário imobiliário: termos', 'En español'];
+const ORDEM_GRUPOS = ['A empresa', 'Guias e páginas de referência', 'Perguntas reais de clientes (compra e financiamento)', 'Blog', 'Dicionário imobiliário: termos', 'En español'];
 
 // ── páginas ─────────────────────────────────────────────────────────────────
 const caminhos = [...readFileSync('sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/easyhouse\.homes(\/[^<]*)<\/loc>/g)]

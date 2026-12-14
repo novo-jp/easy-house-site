@@ -15,19 +15,20 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import path from 'node:path';
 import {
   lerItem, problemasDoItem, paginaItem, paginaHubGuias, paginaHubDicionario, paginaHubDuvidas,
-  paginaHubBlog, rss, caminhoDe, arquivoDe, linksInternos, ROTAS_DINAMICAS, HUBS, SITE, md, ancora, esc,
+  paginaHubBlog, paginaHubRespostas, rss, caminhoDe, arquivoDe, linksInternos, ROTAS_DINAMICAS, HUBS, SITE, md, ancora, esc,
 } from './lib/portal.mjs';
 import { trechosVetados } from './lib/tema-excluido.mjs';
 import { documento } from './lib/casas-html.mjs';
 
 const RAIZ_CONTEUDO = 'docs/seo/portal-guias/conteudo';
-const PASTAS = { verbete: 'verbetes', blog: 'blog', guia: 'guias' };
+const PASTAS = { verbete: 'verbetes', blog: 'blog', guia: 'guias', resposta: 'respostas' };
 const PREVIA = process.argv.includes('--previa');
 
 /* ── Leitura ─────────────────────────────────────────────── */
 
 const itens = Object.entries(PASTAS).flatMap(([tipo, pasta]) => {
   const dir = path.join(RAIZ_CONTEUDO, pasta);
+  if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((f) => f.endsWith('.md')).sort().map((f) => {
     const item = lerItem(readFileSync(path.join(dir, f), 'utf8'), `${pasta}/${f}`);
     if (item.contentType !== tipo) throw new Error(`${pasta}/${f}: contentType ${item.contentType} na pasta de ${tipo}`);
@@ -124,7 +125,7 @@ const etapas = ETAPAS.map((e) => ({
   ...e,
   itens: e.refs.map(destino).filter(Boolean).map(([href, titulo, texto]) => {
     const i = publicados.find((x) => caminhoDe(x) === href);
-    return { href, titulo, texto, rotulo: i ? { verbete: 'Dicionário', blog: 'Blog', guia: 'Guia' }[i.contentType] : ({ '/simular': 'Ferramenta', '/duvidas': 'Dúvidas' }[href] || 'Guia') };
+    return { href, titulo, texto, rotulo: i ? { verbete: 'Dicionário', blog: 'Blog', guia: 'Guia', resposta: 'Resposta' }[i.contentType] : ({ '/simular': 'Ferramenta', '/duvidas': 'Dúvidas' }[href] || 'Guia') };
   }),
 })).filter((e) => e.itens.length);
 
@@ -160,6 +161,10 @@ const posts = publicados.filter((i) => i.contentType === 'blog')
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug))
   .map((p) => ({ href: caminhoDe(p), titulo: p.h1.replace(/\*/g, ''), resumo: p.summary, data: p.publishedAt }));
 
+const respostas = publicados.filter((i) => i.contentType === 'resposta')
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug))
+  .map((r) => ({ href: caminhoDe(r), titulo: r.h1.replace(/\*/g, ''), resumo: r.summary, data: r.publishedAt }));
+
 const maisRecente = (lista) => lista.reduce((m, i) => (i.updatedAt > m ? i.updatedAt : m), '2026-11-02');
 
 /* ── Páginas ─────────────────────────────────────────────── */
@@ -167,17 +172,18 @@ const maisRecente = (lista) => lista.reduce((m, i) => (i.updatedAt > m ? i.updat
 const paginas = [];
 for (const i of publicados) {
   const rel = i.relatedIds.map(destino).filter(Boolean).map(([href, titulo]) => [href, titulo]);
-  rel.push([TIPOS_HUB(i), { verbete: 'Todos os termos do dicionário imobiliário', blog: 'Todos os artigos do blog', guia: 'Todos os guias' }[i.contentType]]);
+  rel.push([TIPOS_HUB(i), { verbete: 'Todos os termos do dicionário imobiliário', blog: 'Todos os artigos do blog', guia: 'Todos os guias', resposta: 'Todas as perguntas respondidas' }[i.contentType]]);
   paginas.push([arquivoDe(caminhoDe(i)), paginaItem(i, rel)]);
 }
-function TIPOS_HUB(i) { return { verbete: HUBS.dicionario, blog: HUBS.blog, guia: HUBS.guias }[i.contentType]; }
+function TIPOS_HUB(i) { return { verbete: HUBS.dicionario, blog: HUBS.blog, guia: HUBS.guias, resposta: HUBS.respostas }[i.contentType]; }
 
-paginas.push([arquivoDe(HUBS.guias), paginaHubGuias({ etapas, atualizado: maisRecente(publicados) })]);
+paginas.push([arquivoDe(HUBS.guias), paginaHubGuias({ etapas, atualizado: maisRecente(publicados), temRespostas: respostas.length > 0 })]);
 paginas.push([arquivoDe(HUBS.dicionario), paginaHubDicionario({
   categorias, atualizado: maisRecente([...publicados.filter((i) => i.contentType === 'verbete'), { updatedAt: indice.atualizado }]),
   total: categorias.reduce((n, c) => n + c.termos.length, 0), comPagina: comPagina.size,
 })]);
-paginas.push([arquivoDe(HUBS.duvidas), paginaHubDuvidas({ grupos, atualizado: duvidas.updatedAt })]);
+paginas.push([arquivoDe(HUBS.duvidas), paginaHubDuvidas({ grupos, atualizado: duvidas.updatedAt, temRespostas: respostas.length > 0 })]);
+if (respostas.length) paginas.push([arquivoDe(HUBS.respostas), paginaHubRespostas({ respostas, atualizado: maisRecente(publicados.filter((i) => i.contentType === 'resposta')) })]);
 if (posts.length) paginas.push([arquivoDe(HUBS.blog), paginaHubBlog({ posts, atualizado: maisRecente(publicados.filter((i) => i.contentType === 'blog')) })]);
 
 /* ── Conferências antes de gravar ────────────────────────── */
@@ -241,6 +247,7 @@ const urls = [
   [HUBS.dicionario, maisRecente([...publicados.filter((i) => i.contentType === 'verbete'), { updatedAt: indice.atualizado }])],
   [HUBS.duvidas, duvidas.updatedAt],
   ...(posts.length ? [[HUBS.blog, maisRecente(publicados.filter((i) => i.contentType === 'blog'))]] : []),
+  ...(respostas.length ? [[HUBS.respostas, maisRecente(publicados.filter((i) => i.contentType === 'resposta'))]] : []),
   ...publicados.map((i) => [caminhoDe(i), i.updatedAt]),
 ];
 const bloco = [INICIO, ...urls.map(([p, d]) => `  <url><loc>${SITE}${p}</loc><lastmod>${d}</lastmod></url>`), FIM].join('\n');
@@ -252,7 +259,7 @@ writeFileSync('sitemap.xml', sitemap);
 
 const conta = (t) => publicados.filter((i) => i.contentType === t).length;
 const rascunhos = itens.filter((i) => i.status === 'rascunho');
-console.log(`  publicados: ${conta('verbete')} verbetes, ${conta('blog')} artigos, ${conta('guia')} guias + ${paginas.length - publicados.length} hubs`);
+console.log(`  publicados: ${conta('verbete')} verbetes, ${conta('blog')} artigos, ${conta('guia')} guias, ${conta('resposta')} respostas + ${paginas.length - publicados.length} hubs`);
 console.log(`  dicionário: ${categorias.reduce((n, c) => n + c.termos.length, 0)} termos no índice`);
 console.log(`  dúvidas: ${grupos.reduce((n, g) => n + g.perguntas.length, 0)} perguntas`);
 console.log(`  rascunhos (fora do site): ${rascunhos.length} — ${rascunhos.map((r) => r.slug).join(', ') || 'nenhum'}`);

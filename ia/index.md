@@ -32,6 +32,13 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Contrato de compra de imóvel no Japão: etapas e cuidados](https://easyhouse.homes/ia/contrato-compra-imovel-japao.md) — página: https://easyhouse.homes/contrato-compra-imovel-japao
 - [Terreno e direitos no Japão: o que conferir antes de comprar](https://easyhouse.homes/ia/terreno-e-direitos-imovel-japao.md) — página: https://easyhouse.homes/terreno-e-direitos-imovel-japao
 
+## Perguntas reais de clientes (compra e financiamento)
+
+- [Perguntas reais sobre comprar e financiar casa no Japão](https://easyhouse.homes/ia/respostas.md) — página: https://easyhouse.homes/respostas
+- [Tenho dívidas no cartão: consigo financiar uma casa?](https://easyhouse.homes/ia/respostas/dividas-no-cartao-financiamento-casa.md) — página: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa
+- [Até que idade dá para financiar uma casa no Japão?](https://easyhouse.homes/ia/respostas/idade-limite-financiamento-casa.md) — página: https://easyhouse.homes/respostas/idade-limite-financiamento-casa
+- [Quanto tempo de trabalho preciso para financiar casa?](https://easyhouse.homes/ia/respostas/tempo-de-trabalho-para-financiar-casa.md) — página: https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa
+
 ## Blog
 
 - [Casa usada no Japão: o que verificar sobre terremotos](https://easyhouse.homes/ia/blog/casa-usada-antiga-e-terremoto.md) — página: https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto

@@ -25,12 +25,14 @@ const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ler = (rel) => readFileSync(path.join(RAIZ, rel), 'utf8');
 const CONTEUDO = 'docs/seo/portal-guias/conteudo';
 
-const itens = ['verbetes', 'blog', 'guias'].flatMap((pasta) =>
+const itens = ['verbetes', 'blog', 'guias', 'respostas'].filter((pasta) => existsSync(path.join(RAIZ, CONTEUDO, pasta))).flatMap((pasta) =>
   readdirSync(path.join(RAIZ, CONTEUDO, pasta)).filter((f) => f.endsWith('.md'))
     .map((f) => ({ ...lerItem(ler(`${CONTEUDO}/${pasta}/${f}`), `${pasta}/${f}`), arquivoFonte: f })));
 const publicados = itens.filter((i) => i.status === 'publicado');
 const rascunhos = itens.filter((i) => i.status === 'rascunho');
-const hubs = Object.values(HUBS);
+// /respostas só existe depois da primeira resposta publicada (robô de respostas).
+const temRespostas = publicados.some((i) => i.contentType === 'resposta');
+const hubs = Object.values(HUBS).filter((h) => h !== HUBS.respostas || temRespostas);
 const paginasPortal = [...hubs, ...publicados.map(caminhoDe)];
 const html = (caminho) => ler(arquivoDe(caminho));
 const sitemap = ler('sitemap.xml');
@@ -116,7 +118,7 @@ describe('páginas publicadas', () => {
     for (const i of publicados) {
       const h = html(caminhoDe(i));
       for (const ref of i.references) assert.ok(h.includes(ref.split(/\s*\|\s*/).pop()), `${i.origem}: fonte ${ref} não aparece`);
-      assert.match(h, /href="https:\/\/wa\.me\/[^"]+" [^>]*data-cta="(portal_dicionario|blog_contact_click|guide_cta_click)"|data-cta="(portal_dicionario|blog_contact_click|guide_cta_click)"[^>]*href="https:\/\/wa\.me/, `${i.origem}: CTA sem data-cta`);
+      assert.match(h, /href="https:\/\/wa\.me\/[^"]+" [^>]*data-cta="(portal_dicionario|blog_contact_click|guide_cta_click|resposta_contact_click)"|data-cta="(portal_dicionario|blog_contact_click|guide_cta_click|resposta_contact_click)"[^>]*href="https:\/\/wa\.me/, `${i.origem}: CTA sem data-cta`);
     }
   });
 });

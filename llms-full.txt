@@ -1,13 +1,13 @@
-# EASY HOUSE — conteúdo completo do site em texto (57 páginas)
+# EASY HOUSE — conteúdo completo do site em texto (61 páginas)
 
-> Gerado de https://easyhouse.homes em 2026-12-13. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
+> Gerado de https://easyhouse.homes em 2026-12-14. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
 
 
 
 <!-- https://easyhouse.homes/sobre -->
 
 > Versão em texto da página https://easyhouse.homes/sobre, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-08.
+> Atualizado em 2026-12-13.
 
 # Uma imobiliária que fala a sua língua
 
@@ -1440,7 +1440,7 @@ Lista de referencia. El banco puede pedir documentos adicionales según el caso.
 <!-- https://easyhouse.homes/guias -->
 
 > Versão em texto da página https://easyhouse.homes/guias, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-14.
 
 # Guias para comprar casa no Japão
 
@@ -1516,8 +1516,9 @@ Comissão, impostos e o que muda quando a casa é sua.
 - [Dicionário imobiliário japonês–português](https://easyhouse.homes/dicionario-imobiliario) — Os termos dos anúncios, contratos e documentos, com leitura e explicação.
 - [Dúvidas frequentes](https://easyhouse.homes/duvidas) — Respostas curtas, com o link para a explicação completa.
 - [Blog](https://easyhouse.homes/blog) — Artigos práticos: anúncios, visitas, riscos e perguntas antes de assinar.
+- [Perguntas reais de clientes](https://easyhouse.homes/respostas) — O que já nos perguntaram sobre comprar e financiar casa, com resposta direta.
 
-Atualizado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 
 ---
 
@@ -1792,6 +1793,8 @@ Registre o novo endereço na prefeitura em até 14 dias depois da mudança, guar
 
 Pode ter: a dedução (住宅ローン控除) vale para quem financia a casa onde mora, cumprindo condições definidas em lei, que mudam com a reforma tributária de cada ano. No primeiro ano, ela exige a declaração (確定申告). Confira a regra vigente na Receita (国税庁) antes de contar com o valor. [住宅ローン控除 no dicionário](https://easyhouse.homes/dicionario-imobiliario#impostos)
 
+Não achou a sua? Veja as [perguntas reais que clientes já fizeram sobre compra e financiamento](https://easyhouse.homes/respostas).
+
 Atualizado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
 
 ---
@@ -1833,6 +1836,33 @@ Atualizado em 02/11/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas -->
+
+> Versão em texto da página https://easyhouse.homes/respostas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2026-12-14.
+
+# Perguntas reais sobre comprar e financiar casa no Japão
+
+Dúvidas que brasileiros e latinos trouxeram ao atendimento da Easy House sobre compra e financiamento de casa no Japão, cada uma com resposta direta. Os nomes e os detalhes de cada caso ficam de fora.
+
+- [Tenho dívidas no cartão: consigo financiar uma casa no Japão?](https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa) (14/12/2026) — Dívida não impede sozinha: ela entra na conta da renda e reduz o valor da casa. Atraso registrado pesa mais.
+- [Até que idade dá para fazer financiamento de casa no Japão?](https://easyhouse.homes/respostas/idade-limite-financiamento-casa) (14/12/2026) — O limite mais comum é quitar até os 80 anos: quanto mais tarde o pedido, menor o prazo e maior a parcela.
+- [Quanto tempo de trabalho preciso ter para financiar uma casa no Japão?](https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa) (14/12/2026) — Não há prazo único: cada banco decide. Um ano no emprego atual é o primeiro marco, e três anos abrem mais portas.
+
+Atualizado em 14/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas · Índice da versão em texto: https://easyhouse.homes/ia
 
 
 
@@ -4392,4 +4422,192 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/terreno-e-direitos-imovel-japao · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa -->
+
+> Versão em texto da página https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2026-12-14.
+
+# Tenho dívidas no cartão: consigo financiar uma casa no Japão?
+
+Publicado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+
+**Ter dívida no cartão não impede o financiamento sozinho, mas reduz quanto o banco aceita emprestar.** O banco soma todas as suas parcelas, não só a da casa. O que mais pesa não é ter dívida, e sim quanto ela consome da renda e se houve atraso.
+
+## Como a dívida entra na conta
+
+Os bancos limitam quanto da renda anual pode ir para parcelas. Na régua usada pela Easy House, é 30% da renda para quem ganha até ¥4.000.000 por ano e 35% acima disso. Esse limite inclui tudo: cartão parcelado, リボ払い (pagamento rotativo), キャッシング (saque no crédito), financiamento de carro.
+
+Exemplo com renda de ¥3.600.000 por ano: o limite fica em ¥90.000 por mês em parcelas. Se ¥30.000 já vão para o cartão e o carro, sobram ¥60.000 para a casa. O mesmo salário compra uma casa bem menor. Veja a conta completa em [quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento).
+
+## Dívida em dia × dívida atrasada
+
+São situações diferentes. A dívida paga em dia só ocupa espaço na renda. O atraso fica registrado nas agências de informação de crédito (信用情報機関), como CIC e JICC, que os bancos consultam na análise. Um registro de atraso costuma pesar mais do que o valor da dívida em si.
+
+Se você não sabe o que consta no seu nome, é possível pedir a consulta do próprio registro diretamente a essas agências.
+
+## O que fazer antes de pedir
+
+- **Quitar ou reduzir o que der** , principalmente rotativo e キャッシング, que custam caro e ocupam a renda.
+- **Não abrir crédito novo** nos meses antes do pedido: cartão novo, parcelamento ou financiamento de carro.
+- **Pagar tudo em dia** , inclusive contas de celular parceladas, que também viram registro de crédito.
+- **Organizar várias dívidas numa só** , quando faz sentido, para baixar a parcela total. A Easy House analisa esse cenário com você antes do pedido de financiamento.
+
+## O próximo passo
+
+Faça a [simulação](https://easyhouse.homes/simular) informando as parcelas que você já paga: o resultado mostra a faixa de casa que cabe com as dívidas de hoje. Se o número ficar baixo, vale organizar as dívidas primeiro e pedir depois. A Easy House não é banco e não aprova crédito; ela organiza o seu caso para o banco.
+
+## Fontes
+
+- [CIC — 信用情報](https://www.cic.co.jp/)
+- [株式会社日本信用情報機構 (JICC) — informações de crédito](https://www.jicc.co.jp/)
+
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+
+## Continue lendo
+
+- [Quanto preciso ganhar para financiar uma casa no Japão?](https://easyhouse.homes/renda-minima-financiamento)
+- [Financiamento imobiliário no Japão para estrangeiros](https://easyhouse.homes/financiamento-imovel-japao)
+- [Documentos para financiar casa no Japão](https://easyhouse.homes/documentos-financiamento)
+- [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas/idade-limite-financiamento-casa -->
+
+> Versão em texto da página https://easyhouse.homes/respostas/idade-limite-financiamento-casa, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2026-12-14.
+
+# Até que idade dá para fazer financiamento de casa no Japão?
+
+Publicado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+
+**Dá para pedir financiamento depois dos 50 ou dos 60 anos, mas o prazo encolhe.** A regra mais comum, nos bancos e no Flat 35, é terminar de pagar até os 80 anos. Então a idade não fecha a porta sozinha: ela define quantos anos você tem para pagar, e isso muda o tamanho da parcela.
+
+## A conta que o banco faz
+
+O prazo máximo é o menor entre o limite do produto e os anos que faltam até os 80. Nas simulações da Easy House, o limite é de 35 anos no Flat 35 e de até 50 anos no cenário bancário. Na prática:
+
+- Com 40 anos, a idade quase não pesa: sobram 40 anos até os 80.
+- Com 55 anos, o prazo fica em até 25 anos.
+- Com 63 anos, em até 17 anos.
+
+Cada banco tem os seus limites e pode ser mais rígido, inclusive na idade de quem faz o pedido. Veja o quadro completo em [financiamento imobiliário no Japão](https://easyhouse.homes/financiamento-imovel-japao).
+
+## O que muda com um prazo menor
+
+O mesmo valor dividido em menos anos dá parcela maior. E a parcela precisa caber na regra de comprometimento da renda, que conta todas as dívidas: 30% da renda anual para quem ganha até ¥4.000.000 e 35% acima disso (veja [quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento)). Por isso, com mais idade, o mesmo salário compra uma casa mais barata.
+
+O banco também pode perguntar como a parcela será paga depois que você parar de trabalhar, quando o prazo passa da idade de aposentadoria.
+
+## O seguro também conta
+
+Os bancos costumam exigir o seguro que quita a dívida em caso de morte do titular (団信, danshin). Ele depende de uma declaração de saúde, e com a idade fica mais comum aparecer alguma condição que precise ser informada. Vale saber disso antes de escolher a casa.
+
+## Saídas para quem tem mais idade
+
+- **Entrada maior** , para financiar um valor menor.
+- **Casa mais barata** , que caiba numa parcela de prazo curto. Os preços reais do acervo estão em [quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) .
+- **Somar renda com um familiar.** Alguns bancos aceitam compor a renda com cônjuge ou filho, e há modalidades em que um filho continua o pagamento depois (親子リレー返済). Cada banco tem regras próprias para isso.
+
+## O próximo passo
+
+Faça a [simulação](https://easyhouse.homes/simular) com a sua idade e a parcela que você quer pagar. Se o resultado ficar apertado, a Easy House olha com você qual das saídas faz sentido antes de procurar o banco. A Easy House não é banco e não aprova crédito.
+
+## Fontes
+
+- [住宅金融支援機構 (JHF) — Flat 35](https://www.flat35.com/)
+- [民法 — contrato de empréstimo (e-Gov)](https://laws.e-gov.go.jp/law/129AC0000000089)
+
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+
+## Continue lendo
+
+- [Financiamento imobiliário no Japão para estrangeiros](https://easyhouse.homes/financiamento-imovel-japao)
+- [Quanto preciso ganhar para financiar uma casa no Japão?](https://easyhouse.homes/renda-minima-financiamento)
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao)
+- [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas/idade-limite-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa -->
+
+> Versão em texto da página https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2026-12-14.
+
+# Quanto tempo de trabalho preciso ter para financiar uma casa no Japão?
+
+Publicado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+
+**Não existe um tempo mínimo de trabalho definido em lei: cada banco decide o seu.** Na prática, completar 1 ano no emprego atual é o primeiro marco, porque é a partir dele que existe um comprovante de renda do ano inteiro. Com mais tempo de casa, mais bancos aceitam olhar o pedido.
+
+## Por que o tempo de trabalho pesa tanto
+
+Um financiamento de casa dura décadas. Para emprestar por 30 ou 35 anos, o banco quer ver que a sua renda se repete e que o vínculo é estável. O tempo no emprego é a forma mais simples que ele tem de medir isso. Por isso duas pessoas com o mesmo salário podem receber respostas diferentes: a que está há mais tempo no mesmo trabalho costuma ter mais opções.
+
+## Com menos de 1 ano no emprego
+
+Não é recusa automática, mas o caminho fica mais estreito. Sem o 源泉徴収票 (gensen choshuhyo) do ano completo, a análise usa os holerites que você já tem, e muitos bancos preferem esperar o primeiro ano fechar. Quem acabou de trocar de emprego costuma ganhar mais escolhas esperando alguns meses do que pedindo com pressa.
+
+## A partir de 3 anos
+
+Com 3 anos ou mais na mesma forma de trabalho, o leque de bancos aumenta. É a referência que o [simulador da Easy House](https://easyhouse.homes/simular) usa para calcular no cenário de banco privado. Abaixo disso, a ferramenta faz a conta com condições mais conservadoras. Isso é a regra da ferramenta, não de um banco: cada instituição tem a sua.
+
+## O que ajuda enquanto o tempo não chega
+
+- **Não acumular dívidas novas.** Parcelas de carro, cartão e キャッシング entram na conta e reduzem o quanto sobra para a casa. Veja a regra em [quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento) .
+- **Pagar tudo em dia.** Os atrasos ficam registrados nas agências de informação de crédito (信用情報) que os bancos consultam.
+- **Juntar para a entrada e para os custos.** Quanto menos o banco precisar emprestar, mais fácil a conversa.
+- **Separar os documentos.** A lista por etapa está em [documentos para financiar](https://easyhouse.homes/documentos-financiamento) .
+
+Se você trabalha por empreiteira, o tempo de vínculo tem particularidades: veja [trabalho em empreiteira (haken) pode financiar](https://easyhouse.homes/financiamento-trabalho-haken).
+
+## O próximo passo
+
+Faça a [simulação](https://easyhouse.homes/simular) com o seu tempo de trabalho atual: em um minuto você vê a faixa de imóvel compatível com a parcela que cabe no seu mês. A Easy House não é banco e não aprova crédito, mas organiza o seu caso antes de ele chegar ao banco.
+
+## Fontes
+
+- [CIC — 信用情報](https://www.cic.co.jp/)
+
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+
+## Continue lendo
+
+- [Trabalho em empreiteira (haken) pode financiar casa no Japão?](https://easyhouse.homes/financiamento-trabalho-haken)
+- [Documentos para financiar casa no Japão](https://easyhouse.homes/documentos-financiamento)
+- [Quanto preciso ganhar para financiar uma casa no Japão?](https://easyhouse.homes/renda-minima-financiamento)
+- [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa · Índice da versão em texto: https://easyhouse.homes/ia
 

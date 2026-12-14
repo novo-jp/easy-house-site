@@ -107,6 +107,8 @@ Registre o novo endereço na prefeitura em até 14 dias depois da mudança, guar
 
 Pode ter: a dedução (住宅ローン控除) vale para quem financia a casa onde mora, cumprindo condições definidas em lei, que mudam com a reforma tributária de cada ano. No primeiro ano, ela exige a declaração (確定申告). Confira a regra vigente na Receita (国税庁) antes de contar com o valor. [住宅ローン控除 no dicionário](https://easyhouse.homes/dicionario-imobiliario#impostos)
 
+Não achou a sua? Veja as [perguntas reais que clientes já fizeram sobre compra e financiamento](https://easyhouse.homes/respostas).
+
 Atualizado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
 
 ---
