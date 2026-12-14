@@ -166,18 +166,51 @@ const pedidos = [
   { type: 'header', key: 'user-agent', value: `.*(${ROBOS_IA}).*` },
   { type: 'header', key: 'accept', value: '.*text/markdown.*' },
 ];
+// No Vercel, o arquivo estático da página ganha da regra de rewrite do
+// vercel.json (testado em 14/12/2026: o robô recebia o HTML). Por isso o
+// porteiro é um middleware, que roda antes de tudo. Gerado aqui, com a lista
+// de páginas que têm .md, para nunca mandar um robô a um arquivo inexistente.
 const vercel = JSON.parse(readFileSync('vercel.json', 'utf8'));
 const doPorteiro = (r) => r.source?.startsWith('/:caminho(');
-vercel.rewrites = [...pedidos.map((has) => ({ source: fonte, has: [has], destination: `/${PASTA}/:caminho.md` })), ...vercel.rewrites.filter((r) => !doPorteiro(r))];
+vercel.rewrites = vercel.rewrites.filter((r) => !doPorteiro(r));
 vercel.headers = [...vercel.headers.filter((r) => !doPorteiro(r)),
   // A resposta muda conforme quem pede: cache nenhum pode misturar as duas.
   { source: fonte, headers: [{ key: 'Vary', value: 'User-Agent, Accept' }] },
-  ...pedidos.map((has) => ({ source: fonte, has: [has], headers: [
-    { key: 'Content-Type', value: 'text/markdown; charset=utf-8' },
-    { key: 'Link', value: '<https://easyhouse.homes/ia>; rel="index"' },
-  ] })),
 ];
 writeFileSync('vercel.json', JSON.stringify(vercel, null, 2) + '\n');
+
+const caminhosMd = paginas.map((p) => p.caminho);
+writeFileSync('middleware.js', `// GERADO por build-ia.mjs — não editar à mão.
+//
+// Porteiro: assistente de IA (pelo user-agent) ou quem pede text/markdown
+// recebe a versão em texto (/ia/<caminho>.md) no próprio endereço da página.
+// Pessoas, Googlebot e Bingbot seguem com o HTML: para buscador nada muda.
+
+const PAGINAS = new Set(${JSON.stringify(caminhosMd)});
+const ROBOS = /${ROBOS_IA}/i;
+
+export const config = { matcher: ${JSON.stringify(caminhosMd)} };
+
+export default async function middleware(request) {
+  const url = new URL(request.url);
+  const ua = request.headers.get('user-agent') || '';
+  const accept = request.headers.get('accept') || '';
+  const querTexto = ROBOS.test(ua) || accept.includes('text/markdown');
+  if (!querTexto || !PAGINAS.has(url.pathname)) return new Response(null, { headers: { 'x-middleware-next': '1' } });
+  const md = await fetch(new URL('/ia' + url.pathname + '.md', url.origin));
+  if (!md.ok) return new Response(null, { headers: { 'x-middleware-next': '1' } });
+  return new Response(md.body, {
+    status: 200,
+    headers: {
+      'Content-Type': 'text/markdown; charset=utf-8',
+      'Vary': 'User-Agent, Accept',
+      'Link': '<' + url.origin + url.pathname + '>; rel="canonical", <https://easyhouse.homes/ia>; rel="index"',
+      'Cache-Control': 'public, max-age=0, must-revalidate',
+      'X-Content-Type-Options': 'nosniff',
+    },
+  });
+}
+`);
 
 const kb = (n) => `${(n / 1024).toFixed(0)} KB`;
 console.log(`  versão para IA: ${paginas.length} páginas em /${PASTA}, llms-full.txt ${kb(Buffer.byteLength(completo))}, ${ligadas} HTML atualizados`);
