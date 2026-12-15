@@ -31,7 +31,7 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 - [O que é 注文住宅 (chūmon jūtaku)? Casa sob encomenda](https://easyhouse.homes/blog/o-que-e-chumon-jutaku) — Casa construída num terreno do comprador, com projeto definido junto com a construtora.
 - [O que é LDK? Sala, jantar e cozinha integrados](https://easyhouse.homes/blog/o-que-e-ldk) — LDK reúne living, dining e kitchen: sala de estar, espaço de jantar e cozinha em uma área integrada.
 - [O que é 間取り (madori)? Planta do imóvel](https://easyhouse.homes/blog/o-que-e-madori) — É a divisão interna do imóvel: quantos cômodos há, de que tipo e como eles se ligam.
-- [O que é 万円 (man-en)? Dez mil ienes](https://easyhouse.homes/blog/o-que-e-man-en) — A unidade dos preços nos anúncios: 2.980万円 são ¥29.800.000.
+- [O que é 万円 (man-en)? Dez mil ienes](https://easyhouse.homes/blog/o-que-e-man-en) — Como ler preço em 万円: a conversão, a vírgula japonesa que engana o brasileiro e se o imposto de consumo já está no preço.
 - [O que é ロフト (rofuto)? Mezanino que não conta como cômodo](https://easyhouse.homes/blog/o-que-e-loft) — Andar extra dentro do cômodo, sob o telhado ou com pé-direito alto.
 - [O que é サービスルーム (sābisu rūmu)? O “S” de 3SLDK](https://easyhouse.homes/blog/o-que-e-service-room) — Cômodo sem janela suficiente para a lei considerar um quarto.
 - [O que é 新築 (shinchiku)? Nova (no anúncio)](https://easyhouse.homes/blog/o-que-e-shinchiku) — No anúncio, “nova” quer dizer construída há menos de um ano e nunca habitada.
@@ -97,12 +97,12 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 
 ### Financiamento
 
-- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/blog/o-que-e-atamakin) — A parte do preço paga com dinheiro próprio, sem financiamento.
+- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/blog/o-que-e-atamakin) — Precisa de entrada para comprar casa no Japão? A diferença entre entrada, sinal e custos, e quanto a entrada muda na parcela.
 - [O que é 団体信用生命保険 (danshin)? Seguro que quita o financiamento](https://easyhouse.homes/blog/o-que-e-danshin) — Seguro ligado ao financiamento: se o titular morre, a seguradora paga ao banco o saldo devedor.
 - [O que é フラット35 (furatto sanjūgo)? Financiamento de taxa fixa por até 35 anos](https://easyhouse.homes/blog/o-que-e-flat-35) — Financiamento da agência pública 住宅金融支援機構 com bancos parceiros.
 - [O que é 元利均等返済 (ganri kintō hensai)? Parcela fixa no financiamento](https://easyhouse.homes/blog/o-que-e-ganri-kinto) — A parcela é a mesma do começo ao fim.
 - [O que é 変動金利 (hendō kinri)? Juros variáveis](https://easyhouse.homes/blog/o-que-e-hendo-kinri) — Taxa que acompanha a taxa de referência do banco e é revista de tempos em tempos.
-- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu) — A parte da renda anual bruta que vai para as parcelas de todos os financiamentos — casa, carro, cartão parcelado.
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu) — A régua que define quanto você pode financiar: como o banco calcula, o limite do Flat 35 e quanto uma parcela de carro tira do valor da casa.
 - [O que é 本審査 (hon shinsa)? Análise final do financiamento](https://easyhouse.homes/blog/o-que-e-hon-shinsa) — A análise completa do banco, feita depois do contrato de compra, com todos os documentos, o imóvel escolhido e a declaração de saúde do seguro.
 - [O que é 事前審査 (jizen shinsa)? Pré-análise do financiamento](https://easyhouse.homes/blog/o-que-e-jizen-shinsa) — A primeira análise do banco, com os seus dados e os do imóvel pretendido.
 - [O que é 住宅ローン (jūtaku rōn)? Financiamento imobiliário](https://easyhouse.homes/blog/o-que-e-jutaku-loan) — Empréstimo para comprar ou construir a casa onde a pessoa vai morar, com o imóvel como garantia do banco.
@@ -110,14 +110,14 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 - [O que é 金銭消費貸借契約 (kinsen shōhi taishaku keiyaku)? Contrato do financiamento](https://easyhouse.homes/blog/o-que-e-kinsho-keiyaku) — O contrato com o banco: valor, prazo, taxa e forma de pagamento.
 - [O que é 固定金利 (kotei kinri)? Juros fixos](https://easyhouse.homes/blog/o-que-e-kotei-kinri) — Taxa que não muda: pelo prazo inteiro (全期間固定) ou por um período escolhido no contrato (固定期間選択型).
 - [O que é 繰り上げ返済 (kuriage hensai)? Amortização antecipada](https://easyhouse.homes/blog/o-que-e-kuriage-hensai) — Pagar parte da dívida antes do previsto.
-- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan) — Dois financiamentos, um para cada pessoa do casal, para a mesma casa.
-- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan) — Somar a renda de outra pessoa da família, em geral o cônjuge, à do titular para aumentar o valor do financiamento.
+- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan) — Dois financiamentos para a mesma casa, um em nome de cada pessoa do casal: dedução em dobro, custos em dobro e o que acontece se uma renda parar.
+- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan) — Somar a renda do cônjuge ou de um parente para financiar mais: os três formatos, quem pode somar e o que muda no prazo.
 
 ### Documentos
 
 - [O que é 源泉徴収票 (gensen chōshūhyō)? Comprovante anual de salário](https://easyhouse.homes/blog/o-que-e-gensen-choshuhyo) — O comprovante do salário do ano e do imposto retido, que a empresa entrega no fim do ano ou quando a pessoa sai do emprego.
 - [O que é 住民票 (jūminhyō)? Certificado de residência](https://easyhouse.homes/blog/o-que-e-juminhyo) — Certidão da prefeitura com o endereço registrado.
-- [O que é 確定申告 (kakutei shinkoku)? Declaração do imposto de renda](https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku) — A declaração anual do imposto de renda, entregue entre fevereiro e março do ano seguinte.
+- [O que é 確定申告 (kakutei shinkoku)? Declaração do imposto de renda](https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku) — A declaração anual do imposto: quem precisa entregar, o que o banco olha na renda do autônomo e como comprovar a entrega desde 2025.
 - [O que é 所得・課税証明書 (shotoku kazei shōmeisho)? Certidão de renda e imposto](https://easyhouse.homes/blog/o-que-e-shotoku-kazei-shomeisho) — Certidão da prefeitura com a renda e o imposto municipal (住民税) de um ano.
 - [O que é 在留カード (zairyū kādo)? Cartão de residência](https://easyhouse.homes/blog/o-que-e-zairyu-card) — O cartão de residência do estrangeiro, com o status e o prazo de permanência.
 

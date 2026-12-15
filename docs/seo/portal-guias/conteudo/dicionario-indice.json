@@ -927,7 +927,7 @@
    "termJa": "万円",
    "romaji": "man-en",
    "titulo": "Dez mil ienes",
-   "definicao": "A unidade dos preços nos anúncios: 2.980万円 são ¥29.800.000.",
+   "definicao": "A unidade dos preços nos anúncios: 2,980万円 são ¥29.800.000. No Japão, a vírgula separa os milhares e o ponto é decimal.",
    "categoria": "anuncio",
    "leiaMais": [
     "/blog/como-ler-anuncio-imobiliario-japones",

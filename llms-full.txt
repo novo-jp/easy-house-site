@@ -1556,7 +1556,7 @@ Cada termo leva ao seu post no blog, com uma dica prática e onde ele aparece na
 - **[注文住宅](https://easyhouse.homes/blog/o-que-e-chumon-jutaku) chūmon jūtaku · Casa sob encomenda:** Casa construída num terreno do comprador, com projeto definido junto com a construtora. Leva mais tempo e o pagamento costuma ser feito em parcelas durante a obra. [Ler o post](https://easyhouse.homes/blog/o-que-e-chumon-jutaku)
 - **[LDK](https://easyhouse.homes/blog/o-que-e-ldk) LDK · Sala, jantar e cozinha integrados:** LDK reúne living, dining e kitchen: sala de estar, espaço de jantar e cozinha em uma área integrada. [Ler o post](https://easyhouse.homes/blog/o-que-e-ldk)
 - **[間取り](https://easyhouse.homes/blog/o-que-e-madori) madori · Planta do imóvel:** A divisão interna do imóvel: quantos cômodos há e como eles se ligam. Nos anúncios, aparece em siglas como 3LDK — três quartos mais sala, jantar e cozinha. [Ler o post](https://easyhouse.homes/blog/o-que-e-madori)
-- **[万円](https://easyhouse.homes/blog/o-que-e-man-en) man-en · Dez mil ienes:** A unidade dos preços nos anúncios: 2.980万円 são ¥29.800.000. [Ler o post](https://easyhouse.homes/blog/o-que-e-man-en)
+- **[万円](https://easyhouse.homes/blog/o-que-e-man-en) man-en · Dez mil ienes:** A unidade dos preços nos anúncios: 2,980万円 são ¥29.800.000. No Japão, a vírgula separa os milhares e o ponto é decimal. [Ler o post](https://easyhouse.homes/blog/o-que-e-man-en)
 - **[ロフト](https://easyhouse.homes/blog/o-que-e-loft) rofuto · Mezanino que não conta como cômodo:** Andar extra dentro do cômodo, sob o telhado ou com pé-direito alto. Por não atender às regras de luz e ventilação, não é considerado cômodo. [Ler o post](https://easyhouse.homes/blog/o-que-e-loft)
 - **[サービスルーム](https://easyhouse.homes/blog/o-que-e-service-room) sābisu rūmu · O “S” de 3SLDK:** Cômodo sem janela suficiente para a lei considerar um quarto. Nos anúncios aparece como S, 納戸 ou “free room”. [Ler o post](https://easyhouse.homes/blog/o-que-e-service-room)
 - **[新築](https://easyhouse.homes/blog/o-que-e-shinchiku) shinchiku · Nova (no anúncio):** No anúncio, “nova” quer dizer construída há menos de um ano e nunca habitada. É regra do código de publicidade do setor imobiliário. [Ler o post](https://easyhouse.homes/blog/o-que-e-shinchiku)
@@ -1844,7 +1844,7 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 - [O que é 注文住宅 (chūmon jūtaku)? Casa sob encomenda](https://easyhouse.homes/blog/o-que-e-chumon-jutaku) — Casa construída num terreno do comprador, com projeto definido junto com a construtora.
 - [O que é LDK? Sala, jantar e cozinha integrados](https://easyhouse.homes/blog/o-que-e-ldk) — LDK reúne living, dining e kitchen: sala de estar, espaço de jantar e cozinha em uma área integrada.
 - [O que é 間取り (madori)? Planta do imóvel](https://easyhouse.homes/blog/o-que-e-madori) — É a divisão interna do imóvel: quantos cômodos há, de que tipo e como eles se ligam.
-- [O que é 万円 (man-en)? Dez mil ienes](https://easyhouse.homes/blog/o-que-e-man-en) — A unidade dos preços nos anúncios: 2.980万円 são ¥29.800.000.
+- [O que é 万円 (man-en)? Dez mil ienes](https://easyhouse.homes/blog/o-que-e-man-en) — Como ler preço em 万円: a conversão, a vírgula japonesa que engana o brasileiro e se o imposto de consumo já está no preço.
 - [O que é ロフト (rofuto)? Mezanino que não conta como cômodo](https://easyhouse.homes/blog/o-que-e-loft) — Andar extra dentro do cômodo, sob o telhado ou com pé-direito alto.
 - [O que é サービスルーム (sābisu rūmu)? O “S” de 3SLDK](https://easyhouse.homes/blog/o-que-e-service-room) — Cômodo sem janela suficiente para a lei considerar um quarto.
 - [O que é 新築 (shinchiku)? Nova (no anúncio)](https://easyhouse.homes/blog/o-que-e-shinchiku) — No anúncio, “nova” quer dizer construída há menos de um ano e nunca habitada.
@@ -1910,12 +1910,12 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 
 ### Financiamento
 
-- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/blog/o-que-e-atamakin) — A parte do preço paga com dinheiro próprio, sem financiamento.
+- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/blog/o-que-e-atamakin) — Precisa de entrada para comprar casa no Japão? A diferença entre entrada, sinal e custos, e quanto a entrada muda na parcela.
 - [O que é 団体信用生命保険 (danshin)? Seguro que quita o financiamento](https://easyhouse.homes/blog/o-que-e-danshin) — Seguro ligado ao financiamento: se o titular morre, a seguradora paga ao banco o saldo devedor.
 - [O que é フラット35 (furatto sanjūgo)? Financiamento de taxa fixa por até 35 anos](https://easyhouse.homes/blog/o-que-e-flat-35) — Financiamento da agência pública 住宅金融支援機構 com bancos parceiros.
 - [O que é 元利均等返済 (ganri kintō hensai)? Parcela fixa no financiamento](https://easyhouse.homes/blog/o-que-e-ganri-kinto) — A parcela é a mesma do começo ao fim.
 - [O que é 変動金利 (hendō kinri)? Juros variáveis](https://easyhouse.homes/blog/o-que-e-hendo-kinri) — Taxa que acompanha a taxa de referência do banco e é revista de tempos em tempos.
-- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu) — A parte da renda anual bruta que vai para as parcelas de todos os financiamentos — casa, carro, cartão parcelado.
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu) — A régua que define quanto você pode financiar: como o banco calcula, o limite do Flat 35 e quanto uma parcela de carro tira do valor da casa.
 - [O que é 本審査 (hon shinsa)? Análise final do financiamento](https://easyhouse.homes/blog/o-que-e-hon-shinsa) — A análise completa do banco, feita depois do contrato de compra, com todos os documentos, o imóvel escolhido e a declaração de saúde do seguro.
 - [O que é 事前審査 (jizen shinsa)? Pré-análise do financiamento](https://easyhouse.homes/blog/o-que-e-jizen-shinsa) — A primeira análise do banco, com os seus dados e os do imóvel pretendido.
 - [O que é 住宅ローン (jūtaku rōn)? Financiamento imobiliário](https://easyhouse.homes/blog/o-que-e-jutaku-loan) — Empréstimo para comprar ou construir a casa onde a pessoa vai morar, com o imóvel como garantia do banco.
@@ -1923,14 +1923,14 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 - [O que é 金銭消費貸借契約 (kinsen shōhi taishaku keiyaku)? Contrato do financiamento](https://easyhouse.homes/blog/o-que-e-kinsho-keiyaku) — O contrato com o banco: valor, prazo, taxa e forma de pagamento.
 - [O que é 固定金利 (kotei kinri)? Juros fixos](https://easyhouse.homes/blog/o-que-e-kotei-kinri) — Taxa que não muda: pelo prazo inteiro (全期間固定) ou por um período escolhido no contrato (固定期間選択型).
 - [O que é 繰り上げ返済 (kuriage hensai)? Amortização antecipada](https://easyhouse.homes/blog/o-que-e-kuriage-hensai) — Pagar parte da dívida antes do previsto.
-- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan) — Dois financiamentos, um para cada pessoa do casal, para a mesma casa.
-- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan) — Somar a renda de outra pessoa da família, em geral o cônjuge, à do titular para aumentar o valor do financiamento.
+- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan) — Dois financiamentos para a mesma casa, um em nome de cada pessoa do casal: dedução em dobro, custos em dobro e o que acontece se uma renda parar.
+- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan) — Somar a renda do cônjuge ou de um parente para financiar mais: os três formatos, quem pode somar e o que muda no prazo.
 
 ### Documentos
 
 - [O que é 源泉徴収票 (gensen chōshūhyō)? Comprovante anual de salário](https://easyhouse.homes/blog/o-que-e-gensen-choshuhyo) — O comprovante do salário do ano e do imposto retido, que a empresa entrega no fim do ano ou quando a pessoa sai do emprego.
 - [O que é 住民票 (jūminhyō)? Certificado de residência](https://easyhouse.homes/blog/o-que-e-juminhyo) — Certidão da prefeitura com o endereço registrado.
-- [O que é 確定申告 (kakutei shinkoku)? Declaração do imposto de renda](https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku) — A declaração anual do imposto de renda, entregue entre fevereiro e março do ano seguinte.
+- [O que é 確定申告 (kakutei shinkoku)? Declaração do imposto de renda](https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku) — A declaração anual do imposto: quem precisa entregar, o que o banco olha na renda do autônomo e como comprovar a entrega desde 2025.
 - [O que é 所得・課税証明書 (shotoku kazei shōmeisho)? Certidão de renda e imposto](https://easyhouse.homes/blog/o-que-e-shotoku-kazei-shomeisho) — Certidão da prefeitura com a renda e o imposto municipal (住民税) de um ano.
 - [O que é 在留カード (zairyū kādo)? Cartão de residência](https://easyhouse.homes/blog/o-que-e-zairyu-card) — O cartão de residência do estrangeiro, com o status e o prazo de permanência.
 
@@ -4255,11 +4255,44 @@ Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 - **Leitura:** あたまきん · atamakin
 - **Em português:** Entrada
 
-**A parte do preço paga com dinheiro próprio, sem financiamento.** Quanto o banco exige varia por produto e por perfil.
+**A parte do preço paga com dinheiro próprio, sem financiamento.** No Japão, muitos bancos financiam o preço inteiro, então a entrada nem sempre é obrigatória. Mas algum dinheiro próprio quase sempre é: o sinal do contrato sai do bolso antes de o banco liberar o financiamento, e boa parte dos custos da compra também.
+
+## Entrada, sinal e custos: três dinheiros diferentes
+
+|  | O que é | Quando sai | Entra no preço? |
+| --- | --- | --- | --- |
+| 手付金 (sinal) | Valor pago na assinatura do contrato | No dia do contrato | Sim: é descontado do preço na liquidação |
+| 頭金 (entrada) | A parte do preço que você não financia | Até o dia da liquidação (決済) | Sim |
+| 諸費用 (custos) | Impostos, registro, comissão, seguro, taxas do banco | Do contrato até meses depois da mudança | Não: é gasto além do preço |
+
+O [sinal](https://easyhouse.homes/blog/o-que-e-tetsukekin) costuma ficar entre 5% e 10% do preço e é combinado no contrato. Mesmo com financiamento de 100%, esse dinheiro precisa estar disponível no dia da assinatura.
+
+## Precisa de entrada?
+
+Depende do banco e do seu perfil. Vários bancos financiam 100% do preço (フルローン), e alguns financiam também os custos. No Flat 35, financiar mais de 90% do preço significa uma taxa de juros maior. Entrada não é obrigatória, mas reduz a parcela, reduz os juros pagos no total e pode ajudar na análise.
+
+## Exemplo
+
+Casa de ¥25 milhões, na taxa de referência do Flat 35 usada no site (3,92% ao ano, 35 anos):
+
+| Entrada | Valor financiado | Parcela aproximada |
+| --- | --- | --- |
+| Sem entrada | ¥25 milhões | ¥109.500 por mês |
+| ¥2,5 milhões (10%) | ¥22,5 milhões | ¥98.500 por mês |
+
+A conta usa a mesma taxa nos dois casos. No Flat 35, quem financia 90% ou menos paga uma taxa menor, então a diferença real tende a ser um pouco maior. Some ainda os custos da compra: o site usa cerca de 10% do preço como referência — algo perto de ¥2,5 milhões nessa casa. Veja o detalhe em [quanto custa comprar uma casa](https://easyhouse.homes/quanto-custa-casa-japao).
+
+## De onde vem o dinheiro
+
+Poupança própria é o caminho mais simples: o banco pode pedir o extrato para ver de onde veio o valor. Dinheiro dado pelos pais pode ter imposto sobre doação (贈与税). Para compra de moradia existem isenções, com limites e prazo definidos em lei, que mudam com a reforma tributária de cada ano — confira a regra vigente na Receita (国税庁) antes de receber o dinheiro.
 
 ## Na prática
 
 Separe a entrada dos custos da compra (諸費用): são dois dinheiros diferentes, e nem todo banco financia os custos.
+
+## Erro comum
+
+Colocar toda a poupança na entrada e ficar sem reserva. Depois da mudança chegam o imposto de aquisição (不動産取得税), o 固定資産税 do ano, móveis e pequenos consertos — e a parcela não espera.
 
 ## Onde aparece
 
@@ -4267,16 +4300,19 @@ Na simulação e no plano de pagamento (資金計画書), como 頭金 ou 自己�
 
 ## Fontes
 
-- [住宅金融支援機構 — フラット35](https://www.flat35.com/)
+- [住宅金融支援機構 — 【フラット35】ご利用条件](https://www.flat35.com/loan/lineup/flat35/conditions/index.html)
+- [宅地建物取引業法 (e-Gov)](https://laws.e-gov.go.jp/law/327AC1000000176)
+- [国税庁 — 直系尊属から住宅取得等資金の贈与を受けた場合の非課税](https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm)
 
 Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
-- [Financiamento imobiliário no Japão para estrangeiros](https://easyhouse.homes/financiamento-imovel-japao)
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao)
+- [O que é 諸費用 (shohiyō)? Custos da compra além do preço](https://easyhouse.homes/blog/o-que-e-shohiyo)
+- [O que é 手付金 (tetsukekin)? Sinal na assinatura](https://easyhouse.homes/blog/o-que-e-tetsukekin)
 - [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu)
-- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan)
-- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan)
+- [Simulador de financiamento](https://easyhouse.homes/simular)
 - [Todos os artigos do blog](https://easyhouse.homes/blog)
 
 ---
@@ -5243,11 +5279,43 @@ Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 - **Leitura:** へんさいふたんりつ · hensai futanritsu
 - **Em português:** Comprometimento da renda
 
-**A parte da renda anual bruta que vai para as parcelas de todos os financiamentos — casa, carro, cartão parcelado.** Cada banco define o limite. Também chamado de 返済比率.
+**A parte da renda anual bruta que vai para as parcelas de todos os financiamentos — casa, carro, cartão parcelado.** É a principal régua do banco para dizer quanto você pode financiar. Também aparece como 返済比率 ou 総返済負担率.
+
+## Como se calcula
+
+返済負担率 = soma das parcelas de um ano ÷ renda bruta do ano × 100.
+
+- **Renda:** para o assalariado, o total bruto do 源泉徴収票; para o autônomo, a renda declarada (所得) do 確定申告, depois das despesas.
+- **Parcelas:** todas entram. A da casa nova, o carro, o cartão parcelado, リボ払い, キャッシング, empréstimo pessoal e até o celular comprado a prazo no plano da operadora.
+
+## Os limites
+
+Cada banco define o seu. No Flat 35, a regra publicada é: renda anual abaixo de ¥4 milhões, até 30%; a partir de ¥4 milhões, até 35%. É a régua que o [simulador da Easy House](https://easyhouse.homes/simular) usa.
+
+Os bancos privados costumam fazer a conta com uma taxa de análise (審査金利) maior que a taxa que você vai pagar. É uma margem para o caso de os juros subirem, e por isso o valor aprovado pode sair menor do que a sua conta em casa.
+
+## Exemplo
+
+Renda bruta de ¥4,5 milhões por ano. Pela régua de 35%, as parcelas podem somar até ¥1.575.000 por ano, ou ¥131.250 por mês.
+
+| Situação | Sobra para a casa | Valor aproximado da casa |
+| --- | --- | --- |
+| Sem outras dívidas | ¥131.250 por mês | cerca de ¥30 milhões |
+| Com carro de ¥25.000 por mês | ¥106.250 por mês | cerca de ¥24 milhões |
+
+Conta ilustrativa com a taxa de referência do Flat 35 usada no site (3,92% ao ano, 35 anos), sem entrada. A parcela de ¥25.000 do carro tira cerca de ¥5,7 milhões do valor possível. Não é oferta nem aprovação: quem aprova é o banco.
+
+## Limite não é meta
+
+O teto do banco é o máximo permitido, não o valor confortável. Uma referência comum de planejamento é manter as parcelas perto de 20% a 25% da renda bruta. Assim sobra espaço para o imposto anual do imóvel (固定資産税), a manutenção da casa e os meses de renda menor.
 
 ## Na prática
 
 Parcelas de carro, cartão e outros empréstimos entram na conta. Quitar uma dívida pequena antes do pedido pode aumentar o valor liberado.
+
+## Erro comum
+
+Esquecer as parcelas pequenas. O celular parcelado também é dívida: aparece no registro de crédito (CIC) e entra na conta. Atrasar essa parcela pesa na análise tanto quanto atrasar um cartão.
 
 ## Onde aparece
 
@@ -5255,16 +5323,18 @@ Na análise do banco e nas condições do Flat 35, como 総返済負担率 ou �
 
 ## Fontes
 
-- [住宅金融支援機構 — フラット35](https://www.flat35.com/)
+- [住宅金融支援機構 — 【フラット35】ご利用条件](https://www.flat35.com/loan/lineup/flat35/conditions/index.html)
+- [株式会社シー・アイ・シー (CIC) — informações de crédito](https://www.cic.co.jp/)
 
 Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
 - [Quanto preciso ganhar para financiar uma casa no Japão?](https://easyhouse.homes/renda-minima-financiamento)
+- [Simulador de financiamento](https://easyhouse.homes/simular)
 - [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan)
-- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan)
-- [O que é 変動金利 (hendō kinri)? Juros variáveis](https://easyhouse.homes/blog/o-que-e-hendo-kinri)
+- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/blog/o-que-e-atamakin)
+- [Tenho dívidas no cartão: consigo financiar uma casa no Japão?](https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa)
 - [Todos os artigos do blog](https://easyhouse.homes/blog)
 
 ---
@@ -6042,11 +6112,37 @@ Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 - **Leitura:** かくていしんこく · kakutei shinkoku
 - **Em português:** Declaração do imposto de renda
 
-**A declaração anual do imposto de renda, entregue entre fevereiro e março do ano seguinte.** Autônomos declaram todo ano; assalariados, em casos como o primeiro ano da dedução do financiamento.
+**A declaração anual do imposto de renda, entregue em regra de 16 de fevereiro a 15 de março do ano seguinte.** Autônomos declaram todo ano; assalariados, só em alguns casos, como no primeiro ano da dedução do financiamento. Para quem trabalha por conta própria, ela é o comprovante de renda que o banco aceita.
+
+## Quem precisa declarar
+
+- **Autônomos** e quem tem empresa individual (個人事業主), todo ano.
+- **Assalariados com outra renda** (fora o salário) acima de ¥200 mil no ano.
+- **Quem quer a dedução do financiamento** (住宅ローン控除) no primeiro ano, mesmo sendo assalariado. Do segundo ano em diante, a empresa faz o ajuste de fim de ano (年末調整).
+
+A declaração pode ser feita pelo site da Receita (国税庁), com o e-Tax, ou entregue em papel na agência (税務署).
+
+## O que o banco olha
+
+No financiamento, o banco não olha o faturamento: olha a renda declarada (所得), que é o faturamento menos as despesas. Abater muita despesa diminui o imposto — e diminui também a renda que o banco enxerga. Quem planeja comprar casa costuma precisar de 2 ou 3 anos de declaração com renda estável.
+
+Junto com a cópia da declaração, o banco costuma pedir o 納税証明書 (certidão de imposto pago) e, às vezes, o 所得・課税証明書 da prefeitura. Veja a lista completa em [documentos para o financiamento](https://easyhouse.homes/documentos-financiamento).
+
+## Como comprovar a entrega
+
+Desde janeiro de 2025, a Receita não carimba mais a cópia da declaração entregue em papel e pediu aos bancos que não exijam esse carimbo. Quem declara pelo e-Tax tem o comprovante de recebimento (受信通知). Quem entrega em papel pode pedir no 税務署 uma folha com a data do recebimento. O 納税証明書 confirma o que foi declarado e pago.
+
+## Exemplo
+
+Uma pessoa autônoma faturou ¥6 milhões no ano e abateu ¥3,5 milhões de despesas. A renda que o banco enxerga é ¥2,5 milhões. Pela régua do Flat 35 (até 30% para renda abaixo de ¥4 milhões), as parcelas podem somar até ¥750 mil por ano: ¥62.500 por mês, contando todas as dívidas.
 
 ## Na prática
 
 Para o banco, o autônomo apresenta as declarações de alguns anos, com o comprovante de entrega. Declarar renda baixa para pagar menos imposto também reduz o financiamento.
+
+## Erro comum
+
+Aumentar a renda declarada de repente, só no ano do pedido. O banco olha a média de mais de um ano e desconfia de salto isolado. Se a compra está nos planos, ajuste a declaração com antecedência e converse com o contador.
 
 ## Onde aparece
 
@@ -6055,13 +6151,18 @@ No site da Receita (国税庁) ou na agência dela (税務署). A cópia da decl
 ## Fontes
 
 - [国税庁 — 所得税の確定申告](https://www.nta.go.jp/taxes/shiraberu/shinkoku/kakutei.htm)
+- [国税庁 — 令和7年1月からの申告書等の控えへの収受日付印の押なつについて](https://www.nta.go.jp/taxes/tetsuzuki/onatsu/index.htm)
+- [所得税法 (e-Gov)](https://laws.e-gov.go.jp/law/340AC0000000033)
+- [国税庁 — 住宅借入金等特別控除](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm)
 
 Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
-- [O que é 在留カード (zairyū kādo)? Cartão de residência](https://easyhouse.homes/blog/o-que-e-zairyu-card)
-- [O que é 住民票 (jūminhyō)? Certificado de residência](https://easyhouse.homes/blog/o-que-e-juminhyo)
+- [Autônomo (個人事業主) pode financiar casa no Japão?](https://easyhouse.homes/financiamento-autonomo)
+- [Documentos para financiar casa no Japão](https://easyhouse.homes/documentos-financiamento)
+- [O que é 住宅ローン控除 (jūtaku rōn kōjo)? Dedução do financiamento no imposto](https://easyhouse.homes/blog/o-que-e-jutaku-loan-kojo)
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu)
 - [O que é 源泉徴収票 (gensen chōshūhyō)? Comprovante anual de salário](https://easyhouse.homes/blog/o-que-e-gensen-choshuhyo)
 - [Todos os artigos do blog](https://easyhouse.homes/blog)
 
@@ -6938,11 +7039,42 @@ Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 - **Leitura:** まんえん · man-en
 - **Em português:** Dez mil ienes
 
-**A unidade dos preços nos anúncios: 2.980万円 são ¥29.800.000.**
+**A unidade dos preços nos anúncios: 2,980万円 são ¥29.800.000.** 万 (man) quer dizer dez mil. Os japoneses agrupam números grandes de quatro em quatro casas — não de três em três, como no Brasil —, por isso o preço de casa quase sempre aparece em 万円.
+
+## Como converter
+
+| No anúncio | Em ienes | Como ler |
+| --- | --- | --- |
+| 980万円 | ¥9.800.000 | 980 × 10.000 |
+| 2,980万円 | ¥29.800.000 | 2.980 × 10.000 |
+| 1億2,000万円 | ¥120.000.000 | 億 (oku) = cem milhões |
+| 6.5万円 | ¥65.000 | aluguel: 6,5 × 10.000 |
+| 8,000円 | ¥8.000 | valores pequenos vêm em 円 |
+
+Atenção à pontuação: no Japão, a vírgula separa os milhares e o ponto marca os decimais — o contrário do Brasil. 2,980万 é "dois mil novecentos e oitenta 万"; 6.5万 é "seis vírgula cinco 万".
+
+## O imposto já está no preço?
+
+Desde abril de 2021, quem vende como empresa precisa anunciar o preço com o imposto de consumo (消費税) incluído — é o 総額表示. O terreno não tem esse imposto. A casa vendida por empresa tem; a casa usada vendida por pessoa física, não. Por isso, numa casa nova, parte do preço é imposto; numa usada de particular, não.
+
+## Outros números do anúncio
+
+- **坪単価:** preço por [tsubo](https://easyhouse.homes/blog/o-que-e-tsubo) , comum em terreno. Ajuda a comparar lotes de tamanhos diferentes.
+- **管理費・修繕積立金:** taxa de condomínio e fundo de reformas do apartamento, por mês, em 円.
+- **賃料 e 管理費/共益費:** no aluguel, o valor e a taxa do prédio vêm separados; some os dois.
+- **No contrato,** o valor aparece por inteiro em ienes (por exemplo, 金29,800,000円), não em 万.
+
+## Exemplo
+
+Casa anunciada por 2,480万円, com parcela simulada de 7.8万円: o preço é ¥24.800.000, e a parcela, ¥78.000 por mês.
 
 ## Na prática
 
-Para converter de cabeça, acrescente quatro zeros: 1.980万円 = ¥19.800.000. No aluguel, 6.5万円 = ¥65.000.
+Para converter de cabeça, acrescente quatro zeros ao número que vem antes do 万: 1,980万円 → ¥19.800.000. No aluguel, o ponto é decimal: 6.5万円 → ¥65.000.
+
+## Erro comum
+
+Ler 2,980万 como "2,98 milhões" por causa da vírgula brasileira. O preço é quase ¥30 milhões: dez vezes mais do que parece.
 
 ## Onde aparece
 
@@ -6951,15 +7083,17 @@ Em todo preço de anúncio: 価格2,980万円 na venda, 賃料6.5万円 no alugu
 ## Fontes
 
 - [不動産公正取引協議会連合会 — regras de publicidade imobiliária](https://www.rftc.jp/)
+- [国税庁 — 「総額表示」の義務付け](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm)
 
 Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
 - [Como ler um anúncio de casa em japonês, campo por campo](https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones)
+- [O que é 坪 (tsubo)? A medida tsubo](https://easyhouse.homes/blog/o-que-e-tsubo)
+- [O que é 新築 (shinchiku)? Nova (no anúncio)](https://easyhouse.homes/blog/o-que-e-shinchiku)
 - [O que é 築年数 (chikunensū)? Idade da construção](https://easyhouse.homes/blog/o-que-e-chikunensu)
-- [O que é 徒歩◯分 (toho ◯-fun)? Minutos a pé](https://easyhouse.homes/blog/o-que-e-toho-fun)
-- [O que é 間取り (madori)? Planta do imóvel](https://easyhouse.homes/blog/o-que-e-madori)
+- [Casas à venda](https://easyhouse.homes/comprar/imoveis)
 - [Todos os artigos do blog](https://easyhouse.homes/blog)
 
 ---
@@ -7087,11 +7221,35 @@ Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 - **Leitura:** pea rōn
 - **Em português:** Financiamento em dupla
 
-**Dois financiamentos, um para cada pessoa do casal, para a mesma casa.** Cada um paga o seu contrato e, em geral, garante o do outro.
+**Dois financiamentos, um para cada pessoa do casal, para a mesma casa.** Cada um tem o seu contrato, a sua parcela e o seu seguro, e em geral um é fiador do contrato do outro. É uma das três formas de juntar duas rendas; as outras duas estão no post sobre [収入合算](https://easyhouse.homes/blog/o-que-e-shunyu-gassan).
+
+## Como funciona
+
+O banco analisa as duas pessoas separadamente: cada uma precisa passar na análise com a própria renda e as próprias dívidas. A casa é registrada em nome dos dois, com a parte de cada um (持分) proporcional ao que cada um financiou e pagou do próprio bolso. O banco registra uma hipoteca (抵当権) para cada contrato.
+
+## Vantagens
+
+- **Dedução para os dois.** Cada um pode usar a dedução do financiamento no imposto (住宅ローン控除) sobre o próprio saldo, desde que more na casa. Com duas rendas tributadas, a dedução somada pode ser maior que a de um contrato só.
+- **Taxa por pessoa.** Em muitos bancos, cada contrato pode ter um tipo de taxa: um fixo e outro variável, por exemplo.
+- **Cada um com o seu contrato.** Dá para quitar antes um dos dois financiamentos sem mexer no outro.
+
+## Desvantagens
+
+- **Custos em dobro.** São duas taxas do banco, dois selos de imposto (印紙税) nos contratos em papel e dois registros de hipoteca.
+- **Seguro separado.** O seguro de vida de cada um (団信) quita só o contrato dele. Se um dos dois morre, o outro continua pagando a própria parte.
+- **Separação complicada.** A casa continua com dois contratos e dois nomes no registro. Vender ou passar para uma pessoa só exige acordo e, muitas vezes, um financiamento novo.
+
+## Exemplo
+
+Um casal compra uma casa de ¥30 milhões. Ele financia ¥18 milhões e ela, ¥12 milhões: no registro, 60% e 40%. Cada um paga a sua parcela. Se ela entra em licença e a renda cai, a parcela dela continua a mesma — e, como ele é fiador, o banco pode cobrar dele se ela atrasar.
 
 ## Na prática
 
 Cada um pode usar a dedução no imposto pelo próprio contrato, mas são dois contratos e dois custos — e o seguro (団信) de cada um quita só o contrato dele.
+
+## Erro comum
+
+Escolher a ペアローン só pela dedução maior, sem somar os custos dobrados e sem planejar o que acontece se uma das rendas parar. Faça a conta dos dois cenários antes de decidir.
 
 ## Onde aparece
 
@@ -7101,14 +7259,17 @@ No pedido de financiamento e no registro, onde o casal aparece como coproprietá
 
 - [国税庁 — 住宅借入金等特別控除](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm)
 - [民法 (e-Gov)](https://laws.e-gov.go.jp/law/129AC0000000089)
+- [印紙税法 (e-Gov)](https://laws.e-gov.go.jp/law/342AC0000000023)
 
 Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
-- [O que é 変動金利 (hendō kinri)? Juros variáveis](https://easyhouse.homes/blog/o-que-e-hendo-kinri)
-- [O que é 固定金利 (kotei kinri)? Juros fixos](https://easyhouse.homes/blog/o-que-e-kotei-kinri)
-- [O que é 火災保険 (kasai hoken)? Seguro contra incêndio](https://easyhouse.homes/blog/o-que-e-kasai-hoken)
+- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/blog/o-que-e-shunyu-gassan)
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu)
+- [O que é 団体信用生命保険 (danshin)? Seguro que quita o financiamento](https://easyhouse.homes/blog/o-que-e-danshin)
+- [Quanto preciso ganhar para financiar uma casa no Japão?](https://easyhouse.homes/renda-minima-financiamento)
+- [O que é 抵当権 (teitōken)? Garantia do banco sobre o imóvel](https://easyhouse.homes/blog/o-que-e-teitoken)
 - [Todos os artigos do blog](https://easyhouse.homes/blog)
 
 ---
@@ -7990,11 +8151,43 @@ Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 - **Leitura:** しゅうにゅうがっさん · shūnyū gassan
 - **Em português:** Soma de renda
 
-**Somar a renda de outra pessoa da família, em geral o cônjuge, à do titular para aumentar o valor do financiamento.** Há formatos com responsabilidades diferentes para quem soma a renda.
+**Somar a renda de outra pessoa da família à do titular para aumentar o valor do financiamento.** Em geral é o cônjuge, mas há bancos que aceitam pai, mãe ou filho que vão morar na mesma casa. Quem soma a renda passa a responder pela dívida, e o tamanho dessa responsabilidade muda conforme o formato escolhido.
+
+## Por que somar a renda
+
+O banco limita a parte da renda que pode ir para parcelas, o [返済負担率](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu). Com duas rendas, a régua passa a valer sobre o total. Na régua do Flat 35 — até 30% da renda anual abaixo de ¥4 milhões e até 35% a partir disso —, quem ganha ¥3,6 milhões por ano pode ter até ¥90.000 por mês em parcelas. Somando ¥1,8 milhão do cônjuge, a renda vai a ¥5,4 milhões e o teto sobe para ¥157.500 por mês.
+
+## Os três formatos
+
+| Formato | Quem deve | Seguro de vida (団信) | Dedução no imposto (住宅ローン控除) |
+| --- | --- | --- | --- |
+| 連帯債務 (devedor solidário) | Os dois respondem pela dívida inteira | Depende do banco; no Flat 35 há o seguro do casal (デュエット) | Os dois, cada um pela sua parte |
+| 連帯保証 (fiador solidário) | Só o titular; quem soma a renda garante | Só o titular | Só o titular |
+| [ペアローン](https://easyhouse.homes/blog/o-que-e-pair-loan) (dois financiamentos) | Cada um o seu, e um garante o do outro | Cada um no próprio contrato | Os dois, cada um pelo seu |
+
+Nem todo banco oferece os três. Pergunte quais ele aceita antes de montar o plano.
+
+## Quem pode somar
+
+Cada banco tem a sua regra. No Flat 35, dá para somar a renda de uma pessoa que cumpra tudo isto: ser cônjuge, pai, mãe, filho ou outro parente em linha direta; ter menos de 70 anos no pedido; morar na casa; e entrar como devedor solidário (連帯債務者). Quem não tem cônjuge pode somar a renda de um irmão ou irmã que more junto.
+
+Renda de meio período (パート) ou de quem acabou de entrar no emprego nem sempre conta, ou conta só em parte. Confirme com o banco antes de contar com ela.
+
+## O prazo pode encurtar
+
+Somar a renda de alguém mais velho pode encurtar o financiamento. No Flat 35, a renda da outra pessoa pode entrar inteira; mas, se o valor somado passar da metade da renda dela, o prazo passa a ser contado pela idade do mais velho dos dois, até os 80 anos. No exemplo do próprio Flat 35, o titular tem 30 anos e soma a renda inteira de um parente de 55: a conta usa a idade dele (arredondada para 56), e o prazo máximo cai para 24 anos.
+
+Com filho, existe o financiamento em revezamento (親子リレー返済): o filho assume as parcelas depois. Ele tem regras próprias no Flat 35 e nos bancos que oferecem.
 
 ## Na prática
 
 Quem soma a renda pode virar devedor solidário (連帯債務者) ou fiador (連帯保証人), conforme o formato. Entenda a responsabilidade antes de assinar.
+
+## Erro comum
+
+Fazer a conta com as duas rendas cheias e esquecer o mês em que uma delas cai. Licença-maternidade, troca de emprego ou separação não mudam a parcela: o contrato continua igual. Deixe folga para o período em que só uma renda entrar.
+
+Outro cuidado: registre a casa na proporção do que cada um pagou (持分). Parte registrada em nome de quem não pagou pode ser tratada como doação, com imposto (贈与税).
 
 ## Onde aparece
 
@@ -8002,15 +8195,19 @@ No pedido de financiamento, na parte do 収入合算者 (quem soma a renda), com
 
 ## Fontes
 
-- [住宅金融支援機構 — フラット35](https://www.flat35.com/)
+- [住宅金融支援機構 — 【フラット35】収入合算](https://www.flat35.com/loan/lineup/gassan/index.html)
+- [住宅金融支援機構 — 【フラット35】ご利用条件](https://www.flat35.com/loan/lineup/flat35/conditions/index.html)
+- [国税庁 — 住宅借入金等特別控除](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm)
 
 Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
 - [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/blog/o-que-e-pair-loan)
-- [O que é 変動金利 (hendō kinri)? Juros variáveis](https://easyhouse.homes/blog/o-que-e-hendo-kinri)
-- [O que é 固定金利 (kotei kinri)? Juros fixos](https://easyhouse.homes/blog/o-que-e-kotei-kinri)
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu)
+- [Quanto preciso ganhar para financiar uma casa no Japão?](https://easyhouse.homes/renda-minima-financiamento)
+- [Simulador de financiamento](https://easyhouse.homes/simular)
+- [O que é 団体信用生命保険 (danshin)? Seguro que quita o financiamento](https://easyhouse.homes/blog/o-que-e-danshin)
 - [Todos os artigos do blog](https://easyhouse.homes/blog)
 
 ---
