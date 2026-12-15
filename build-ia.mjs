@@ -162,8 +162,8 @@ for (const p of paginas) {
 // para nunca mandar um robô para um .md que não existe (imóvel, simulador).
 export const ROBOS_IA = 'GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-User|Claude-SearchBot|PerplexityBot|Perplexity-User|MistralAI-User|DuckAssistBot';
 // O vercel.json recusa "source" com mais de 4096 caracteres: a lista vai em
-// blocos de até 3000, uma regra por bloco (o blog passou de 100 posts em 15/12/2026).
-const LIMITE_FONTE = 3000;
+// blocos de até 2500, uma regra por bloco (o blog passou de 100 posts em 15/12/2026).
+const LIMITE_FONTE = 2500;
 const fontes = [];
 for (const alt of paginas.map((p) => p.caminho.slice(1).replace(/[.*+?^${}()[\]\\]/g, '\\$&'))) {
   const atual = fontes.at(-1);
@@ -188,6 +188,13 @@ vercel.headers = [...vercel.headers.filter((r) => !doPorteiro(r)),
 writeFileSync('vercel.json', JSON.stringify(vercel, null, 2) + '\n');
 
 const caminhosMd = paginas.map((p) => p.caminho);
+// O matcher vira uma rota só, e a Vercel recusa rota com mais de 4096
+// caracteres (o deploy de 15/12/2026 falhou com 160 páginas listadas uma a
+// uma). Seção com subpáginas entra como prefixo (/blog/:path* cobre /blog);
+// quem decide se a página tem .md é o Set PAGINAS, dentro do middleware.
+const secoes = [...new Set(caminhosMd.filter((c) => c.split('/').length > 2).map((c) => c.split('/')[1]))].sort();
+const matcher = [...caminhosMd.filter((c) => c.split('/').length === 2 && !secoes.includes(c.slice(1))), ...secoes.map((s) => `/${s}/:path*`)];
+if (JSON.stringify(matcher).length > 3000) throw new Error(`matcher do middleware com ${JSON.stringify(matcher).length} caracteres: a Vercel recusa rota acima de 4096`);
 writeFileSync('middleware.js', `// GERADO por build-ia.mjs — não editar à mão.
 //
 // Porteiro: assistente de IA (pelo user-agent) ou quem pede text/markdown
@@ -197,7 +204,7 @@ writeFileSync('middleware.js', `// GERADO por build-ia.mjs — não editar à m�
 const PAGINAS = new Set(${JSON.stringify(caminhosMd)});
 const ROBOS = /${ROBOS_IA}/i;
 
-export const config = { matcher: ${JSON.stringify(caminhosMd)} };
+export const config = { matcher: ${JSON.stringify(matcher)} };
 
 export default async function middleware(request) {
   const url = new URL(request.url);
