@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-02",
+ "atualizado": "2026-12-15",
  "nota": "Índice do /dicionario-imobiliario. 'definicao' dos termos com 'fonte' easyhouse-token-* é o texto do Dicionário da Casa (Instagram), já publicado. 'pagina' = slug do verbete em conteudo/verbetes/ (só vira link quando publicado).",
  "categorias": [
   {
@@ -94,7 +94,7 @@
    "termJa": "間取り",
    "romaji": "madori",
    "titulo": "Planta do imóvel",
-   "definicao": "Indica três cômodos separados, além de um espaço integrado de sala, jantar e cozinha.",
+   "definicao": "A divisão interna do imóvel: quantos cômodos há e como eles se ligam. Nos anúncios, aparece em siglas como 3LDK — três quartos mais sala, jantar e cozinha.",
    "categoria": "anuncio",
    "fonte": "easyhouse-token-007-3ldk",
    "leiaMais": [

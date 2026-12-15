@@ -129,7 +129,11 @@ const etapas = ETAPAS.map((e) => ({
   }),
 })).filter((e) => e.itens.length);
 
-/** Dicionário: o índice inteiro, com link para os verbetes que têm página publicada. */
+/** Dicionário: o índice inteiro, com link para os verbetes que têm página publicada e para o post do termo no blog. */
+function postDoTermoCaminho(termJa) {
+  const p = publicados.find((i) => i.contentType === 'blog' && i.serie === 'dicionario' && i.termJa === termJa);
+  return p ? caminhoDe(p) : null;
+}
 const comPagina = new Map(publicados.filter((i) => i.contentType === 'verbete').map((i) => [i.slug, caminhoDe(i)]));
 for (const t of indice.termos) {
   if (t.pagina && !itens.some((i) => i.contentType === 'verbete' && i.slug === t.pagina)) erros.push(`dicionario-indice: página "${t.pagina}" não existe`);
@@ -140,7 +144,7 @@ for (const v of publicados.filter((i) => i.contentType === 'verbete')) {
 const categorias = indice.categorias.map((c) => ({
   ...c,
   termos: indice.termos.filter((t) => t.categoria === c.id)
-    .map((t) => ({ ...t, ancora: ancora(t.romaji), href: comPagina.get(t.pagina) || null }))
+    .map((t) => ({ ...t, ancora: ancora(t.romaji), href: comPagina.get(t.pagina) || null, post: postDoTermoCaminho(t.termJa) }))
     .sort((a, b) => a.romaji.localeCompare(b.romaji)),
 })).filter((c) => c.termos.length);
 for (const t of indice.termos) if (!indice.categorias.some((c) => c.id === t.categoria)) erros.push(`dicionario-indice: categoria desconhecida em ${t.termJa}`);
@@ -157,9 +161,17 @@ const grupos = duvidas.corpo.split(/^(?=## )/m).filter((s) => s.startsWith('## '
   return { id: ancora(titulo), titulo, perguntas };
 });
 
-const posts = publicados.filter((i) => i.contentType === 'blog')
-  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug))
-  .map((p) => ({ href: caminhoDe(p), titulo: p.h1.replace(/\*/g, ''), resumo: p.summary, data: p.publishedAt }));
+// Blog: artigos de fundo e a série "termo a termo" (serie: dicionario), um post por termo do índice.
+const resumoPost = (p) => ({ href: caminhoDe(p), titulo: p.h1.replace(/\*/g, ''), resumo: p.summary, data: p.publishedAt });
+const blogs = publicados.filter((i) => i.contentType === 'blog')
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug));
+const posts = blogs.filter((i) => i.serie !== 'dicionario').map(resumoPost);
+const postDoTermo = new Map(blogs.filter((i) => i.serie === 'dicionario').map((i) => [i.termJa, i]));
+for (const [termJa, i] of postDoTermo) if (!indice.termos.some((t) => t.termJa === termJa)) erros.push(`${i.origem}: termo "${termJa}" fora do dicionario-indice.json`);
+const termosNoBlog = categorias.map((c) => ({
+  id: c.id, titulo: c.titulo,
+  itens: c.termos.filter((t) => t.post).map((t) => resumoPost(postDoTermo.get(t.termJa))),
+})).filter((c) => c.itens.length);
 
 const respostas = publicados.filter((i) => i.contentType === 'resposta')
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug))
@@ -184,11 +196,11 @@ paginas.push([arquivoDe(HUBS.dicionario), paginaHubDicionario({
 })]);
 paginas.push([arquivoDe(HUBS.duvidas), paginaHubDuvidas({ grupos, atualizado: duvidas.updatedAt, temRespostas: respostas.length > 0 })]);
 if (respostas.length) paginas.push([arquivoDe(HUBS.respostas), paginaHubRespostas({ respostas, atualizado: maisRecente(publicados.filter((i) => i.contentType === 'resposta')) })]);
-if (posts.length) paginas.push([arquivoDe(HUBS.blog), paginaHubBlog({ posts, atualizado: maisRecente(publicados.filter((i) => i.contentType === 'blog')) })]);
+if (blogs.length) paginas.push([arquivoDe(HUBS.blog), paginaHubBlog({ posts, termos: termosNoBlog, atualizado: maisRecente(blogs) })]);
 
 /* ── Conferências antes de gravar ────────────────────────── */
 
-const vaiExistir = new Set([...paginas.map(([a]) => `/${a.replace(/\.html$/, '')}`), ...(posts.length ? ['/rss.xml'] : [])]);
+const vaiExistir = new Set([...paginas.map(([a]) => `/${a.replace(/\.html$/, '')}`), ...(blogs.length ? ['/rss.xml'] : [])]);
 const existe = (href) => vaiExistir.has(href) || existsSync(arquivoDe(href)) || existsSync(href.slice(1))
   || ROTAS_DINAMICAS.some((re) => re.test(href));
 for (const [arquivo, html] of paginas) {
@@ -217,7 +229,7 @@ for (const [arquivo, html] of paginas) {
   mkdirSync(path.dirname(arquivo), { recursive: true });
   writeFileSync(arquivo, html);
 }
-if (posts.length) writeFileSync('rss.xml', rss(posts));
+if (blogs.length) writeFileSync('rss.xml', rss(blogs.map(resumoPost)));
 
 // 404 estático: a Vercel serve /404.html (com status 404) para qualquer caminho
 // sem arquivo nem rota. Sem ele, quem caía num link velho via só texto puro.
@@ -246,7 +258,7 @@ const urls = [
   [HUBS.guias, maisRecente(publicados)],
   [HUBS.dicionario, maisRecente([...publicados.filter((i) => i.contentType === 'verbete'), { updatedAt: indice.atualizado }])],
   [HUBS.duvidas, duvidas.updatedAt],
-  ...(posts.length ? [[HUBS.blog, maisRecente(publicados.filter((i) => i.contentType === 'blog'))]] : []),
+  ...(blogs.length ? [[HUBS.blog, maisRecente(blogs)]] : []),
   ...(respostas.length ? [[HUBS.respostas, maisRecente(publicados.filter((i) => i.contentType === 'resposta'))]] : []),
   ...publicados.map((i) => [caminhoDe(i), i.updatedAt]),
 ];

@@ -161,8 +161,15 @@ for (const p of paginas) {
 // muda, então não há cloaking. A lista de caminhos sai daqui para o vercel.json
 // para nunca mandar um robô para um .md que não existe (imóvel, simulador).
 export const ROBOS_IA = 'GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-User|Claude-SearchBot|PerplexityBot|Perplexity-User|MistralAI-User|DuckAssistBot';
-const alternativas = paginas.map((p) => p.caminho.slice(1).replace(/[.*+?^${}()[\]\\]/g, '\\$&')).join('|');
-const fonte = `/:caminho(${alternativas})`;
+// O vercel.json recusa "source" com mais de 4096 caracteres: a lista vai em
+// blocos de até 3000, uma regra por bloco (o blog passou de 100 posts em 15/12/2026).
+const LIMITE_FONTE = 3000;
+const fontes = [];
+for (const alt of paginas.map((p) => p.caminho.slice(1).replace(/[.*+?^${}()[\]\\]/g, '\\$&'))) {
+  const atual = fontes.at(-1);
+  if (atual && `/:caminho(${[...atual, alt].join('|')})`.length <= LIMITE_FONTE) atual.push(alt);
+  else fontes.push([alt]);
+}
 const pedidos = [
   { type: 'header', key: 'user-agent', value: `.*(${ROBOS_IA}).*` },
   { type: 'header', key: 'accept', value: '.*text/markdown.*' },
@@ -176,7 +183,7 @@ const doPorteiro = (r) => r.source?.startsWith('/:caminho(');
 vercel.rewrites = vercel.rewrites.filter((r) => !doPorteiro(r));
 vercel.headers = [...vercel.headers.filter((r) => !doPorteiro(r)),
   // A resposta muda conforme quem pede: cache nenhum pode misturar as duas.
-  { source: fonte, headers: [{ key: 'Vary', value: 'User-Agent, Accept' }] },
+  ...fontes.map((f) => ({ source: `/:caminho(${f.join('|')})`, headers: [{ key: 'Vary', value: 'User-Agent, Accept' }] })),
 ];
 writeFileSync('vercel.json', JSON.stringify(vercel, null, 2) + '\n');
 

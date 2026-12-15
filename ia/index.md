@@ -46,6 +46,104 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Checklist da primeira visita a uma casa no Japão (内見)](https://easyhouse.homes/ia/blog/checklist-primeira-visita-casa.md) — página: https://easyhouse.homes/blog/checklist-primeira-visita-casa
 - [Como ler um anúncio de casa em japonês: preço, área e terreno](https://easyhouse.homes/ia/blog/como-ler-anuncio-imobiliario-japones.md) — página: https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones
 - [Hazard map: como saber se a casa fica em área de risco no Japão](https://easyhouse.homes/ia/blog/hazard-map-antes-de-comprar.md) — página: https://easyhouse.homes/blog/hazard-map-antes-de-comprar
+- [O que é 足場 (ashiba)? Andaime de obra](https://easyhouse.homes/ia/blog/o-que-e-ashiba.md) — página: https://easyhouse.homes/blog/o-que-e-ashiba
+- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/ia/blog/o-que-e-atamakin.md) — página: https://easyhouse.homes/blog/o-que-e-atamakin
+- [O que é 売買契約 (baibai keiyaku)? Contrato de compra e venda](https://easyhouse.homes/ia/blog/o-que-e-baibai-keiyaku.md) — página: https://easyhouse.homes/blog/o-que-e-baibai-keiyaku
+- [O que é 築年数 (chikunensū)? Idade da construção](https://easyhouse.homes/ia/blog/o-que-e-chikunensu.md) — página: https://easyhouse.homes/blog/o-que-e-chikunensu
+- [O que é 地目 (chimoku)? Classificação do terreno no registro](https://easyhouse.homes/ia/blog/o-que-e-chimoku.md) — página: https://easyhouse.homes/blog/o-que-e-chimoku
+- [O que é 仲介手数料 (chūkai tesūryō)? Comissão da imobiliária na compra](https://easyhouse.homes/ia/blog/o-que-e-chukai-tesuryo.md) — página: https://easyhouse.homes/blog/o-que-e-chukai-tesuryo
+- [O que é 中古住宅 (chūko jūtaku)? Casa usada](https://easyhouse.homes/ia/blog/o-que-e-chuko-jutaku.md) — página: https://easyhouse.homes/blog/o-que-e-chuko-jutaku
+- [O que é 注文住宅 (chūmon jūtaku)? Casa sob encomenda](https://easyhouse.homes/ia/blog/o-que-e-chumon-jutaku.md) — página: https://easyhouse.homes/blog/o-que-e-chumon-jutaku
+- [O que é 団体信用生命保険 (danshin)? Seguro que quita o financiamento](https://easyhouse.homes/ia/blog/o-que-e-danshin.md) — página: https://easyhouse.homes/blog/o-que-e-danshin
+- [O que é 道路斜線制限 (dōro shasen seigen)? Limite de altura pela via](https://easyhouse.homes/ia/blog/o-que-e-doro-shasen.md) — página: https://easyhouse.homes/blog/o-que-e-doro-shasen
+- [O que é 液状化 (ekijōka)? Quando o solo vira líquido](https://easyhouse.homes/ia/blog/o-que-e-ekijoka.md) — página: https://easyhouse.homes/blog/o-que-e-ekijoka
+- [O que é フラット35? Financiamento de taxa fixa por até 35 anos](https://easyhouse.homes/ia/blog/o-que-e-flat-35.md) — página: https://easyhouse.homes/blog/o-que-e-flat-35
+- [O que é フリーレント (furī rento)? Meses iniciais sem aluguel](https://easyhouse.homes/ia/blog/o-que-e-free-rent.md) — página: https://easyhouse.homes/blog/o-que-e-free-rent
+- [O que é 不動産取得税 (fudōsan shutokuzei)? Imposto de aquisição](https://easyhouse.homes/ia/blog/o-que-e-fudosan-shutokuzei.md) — página: https://easyhouse.homes/blog/o-que-e-fudosan-shutokuzei
+- [O que é 不動産登記 (fudōsan tōki)? Registro do imóvel](https://easyhouse.homes/ia/blog/o-que-e-fudosan-toki.md) — página: https://easyhouse.homes/blog/o-que-e-fudosan-toki
+- [O que é 元利均等返済 (ganri kintō hensai)? Parcela fixa no financiamento](https://easyhouse.homes/ia/blog/o-que-e-ganri-kinto.md) — página: https://easyhouse.homes/blog/o-que-e-ganri-kinto
+- [O que é 原状回復 (genjō kaifuku)? Devolver o imóvel como recebeu](https://easyhouse.homes/ia/blog/o-que-e-genjo-kaifuku.md) — página: https://easyhouse.homes/blog/o-que-e-genjo-kaifuku
+- [O que é 源泉徴収票 (gensen chōshūhyō)? Comprovante anual de salário](https://easyhouse.homes/ia/blog/o-que-e-gensen-choshuhyo.md) — página: https://easyhouse.homes/blog/o-que-e-gensen-choshuhyo
+- [O que é 旗竿地 (hatazaochi)? Terreno em forma de bandeira](https://easyhouse.homes/ia/blog/o-que-e-hatazaochi.md) — página: https://easyhouse.homes/blog/o-que-e-hatazaochi
+- [O que é ハザードマップ (hazādo mappu)? Mapa de risco de desastres](https://easyhouse.homes/ia/blog/o-que-e-hazard-map.md) — página: https://easyhouse.homes/blog/o-que-e-hazard-map
+- [O que é 変動金利 (hendō kinri)? Juros variáveis](https://easyhouse.homes/ia/blog/o-que-e-hendo-kinri.md) — página: https://easyhouse.homes/blog/o-que-e-hendo-kinri
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/ia/blog/o-que-e-hensai-futanritsu.md) — página: https://easyhouse.homes/blog/o-que-e-hensai-futanritsu
+- [O que é 引渡し (hikiwatashi)? Entrega do imóvel](https://easyhouse.homes/ia/blog/o-que-e-hikiwatashi.md) — página: https://easyhouse.homes/blog/o-que-e-hikiwatashi
+- [O que é 本審査 (hon shinsa)? Análise final do financiamento](https://easyhouse.homes/ia/blog/o-que-e-hon-shinsa.md) — página: https://easyhouse.homes/blog/o-que-e-hon-shinsa
+- [O que é 固定資産税評価額 (kotei shisanzei hyōkagaku)? Valor venal do imóvel](https://easyhouse.homes/ia/blog/o-que-e-hyokagaku.md) — página: https://easyhouse.homes/blog/o-que-e-hyokagaku
+- [O que é 位置指定道路? Via particular aprovada pela prefeitura](https://easyhouse.homes/ia/blog/o-que-e-ichi-shitei-doro.md) — página: https://easyhouse.homes/blog/o-que-e-ichi-shitei-doro
+- [O que é 印鑑証明書 (inkan shōmeisho)? Certidão do carimbo](https://easyhouse.homes/ia/blog/o-que-e-inkan-shomeisho.md) — página: https://easyhouse.homes/blog/o-que-e-inkan-shomeisho
+- [O que é 印紙税 (inshizei)? Imposto do selo](https://easyhouse.homes/ia/blog/o-que-e-inshizei.md) — página: https://easyhouse.homes/blog/o-que-e-inshizei
+- [O que é 地盤改良 (jiban kairyō)? Reforço do solo antes da obra](https://easyhouse.homes/ia/blog/o-que-e-jiban-kairyo.md) — página: https://easyhouse.homes/blog/o-que-e-jiban-kairyo
+- [O que é 実印 (jitsuin)? Carimbo registrado na prefeitura](https://easyhouse.homes/ia/blog/o-que-e-jitsuin.md) — página: https://easyhouse.homes/blog/o-que-e-jitsuin
+- [O que é 事前審査 (jizen shinsa)? Pré-análise do financiamento](https://easyhouse.homes/ia/blog/o-que-e-jizen-shinsa.md) — página: https://easyhouse.homes/blog/o-que-e-jizen-shinsa
+- [O que é 住民票 (jūminhyō)? Certificado de residência](https://easyhouse.homes/ia/blog/o-que-e-juminhyo.md) — página: https://easyhouse.homes/blog/o-que-e-juminhyo
+- [O que é 住宅ローン控除 (jūtaku rōn kōjo)? Dedução do financiamento no imposto](https://easyhouse.homes/ia/blog/o-que-e-jutaku-loan-kojo.md) — página: https://easyhouse.homes/blog/o-que-e-jutaku-loan-kojo
+- [O que é 住宅ローン (jūtaku rōn)? Financiamento imobiliário](https://easyhouse.homes/ia/blog/o-que-e-jutaku-loan.md) — página: https://easyhouse.homes/blog/o-que-e-jutaku-loan
+- [O que é 重要事項説明? Explicação obrigatória antes do contrato](https://easyhouse.homes/ia/blog/o-que-e-juyo-jiko-setsumei.md) — página: https://easyhouse.homes/blog/o-que-e-juyo-jiko-setsumei
+- [O que é 角地 (kadochi)? Terreno de esquina](https://easyhouse.homes/ia/blog/o-que-e-kadochi.md) — página: https://easyhouse.homes/blog/o-que-e-kadochi
+- [O que é 買付証明書 (kaitsuke shōmeisho)? Proposta de compra por escrito](https://easyhouse.homes/ia/blog/o-que-e-kaitsuke-shomeisho.md) — página: https://easyhouse.homes/blog/o-que-e-kaitsuke-shomeisho
+- [O que é 確定申告 (kakutei shinkoku)? Declaração do imposto de renda](https://easyhouse.homes/ia/blog/o-que-e-kakutei-shinkoku.md) — página: https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku
+- [O que é 火災保険 (kasai hoken)? Seguro contra incêndio](https://easyhouse.homes/ia/blog/o-que-e-kasai-hoken.md) — página: https://easyhouse.homes/blog/o-que-e-kasai-hoken
+- [O que é 住宅瑕疵担保履行法? Garantia de 10 anos da casa nova](https://easyhouse.homes/ia/blog/o-que-e-kashi-tanpo.md) — página: https://easyhouse.homes/blog/o-que-e-kashi-tanpo
+- [O que é 契約不適合責任? Responsabilidade do vendedor por defeitos](https://easyhouse.homes/ia/blog/o-que-e-keiyaku-futekigo.md) — página: https://easyhouse.homes/blog/o-que-e-keiyaku-futekigo
+- [O que é 建ぺい率 (kenpeiritsu)? Taxa de ocupação do terreno](https://easyhouse.homes/ia/blog/o-que-e-kenpeiritsu.md) — página: https://easyhouse.homes/blog/o-que-e-kenpeiritsu
+- [O que é 検査済証 (kensazumi-shō)? Certificado de vistoria final da obra](https://easyhouse.homes/ia/blog/o-que-e-kensazumisho.md) — página: https://easyhouse.homes/blog/o-que-e-kensazumisho
+- [O que é 決済 (kessai)? Liquidação: o dia do pagamento](https://easyhouse.homes/ia/blog/o-que-e-kessai.md) — página: https://easyhouse.homes/blog/o-que-e-kessai
+- [O que é 金銭消費貸借契約? Contrato do financiamento](https://easyhouse.homes/ia/blog/o-que-e-kinsho-keiyaku.md) — página: https://easyhouse.homes/blog/o-que-e-kinsho-keiyaku
+- [O que é 基礎 (kiso)? A fundação da construção](https://easyhouse.homes/ia/blog/o-que-e-kiso.md) — página: https://easyhouse.homes/blog/o-que-e-kiso
+- [O que é 高気密・高断熱住宅? Casa com alta vedação e isolamento](https://easyhouse.homes/ia/blog/o-que-e-kokimitsu-kodannetsu.md) — página: https://easyhouse.homes/blog/o-que-e-kokimitsu-kodannetsu
+- [O que é 更新料 (kōshinryō)? Taxa de renovação do aluguel](https://easyhouse.homes/ia/blog/o-que-e-koshinryo.md) — página: https://easyhouse.homes/blog/o-que-e-koshinryo
+- [O que é 固定金利 (kotei kinri)? Juros fixos](https://easyhouse.homes/ia/blog/o-que-e-kotei-kinri.md) — página: https://easyhouse.homes/blog/o-que-e-kotei-kinri
+- [O que é 固定資産税 (kotei shisanzei)? Imposto anual sobre o imóvel](https://easyhouse.homes/ia/blog/o-que-e-kotei-shisanzei.md) — página: https://easyhouse.homes/blog/o-que-e-kotei-shisanzei
+- [O que é 繰り上げ返済 (kuriage hensai)? Amortização antecipada](https://easyhouse.homes/ia/blog/o-que-e-kuriage-hensai.md) — página: https://easyhouse.homes/blog/o-que-e-kuriage-hensai
+- [O que é LDK? Sala, jantar e cozinha integrados](https://easyhouse.homes/ia/blog/o-que-e-ldk.md) — página: https://easyhouse.homes/blog/o-que-e-ldk
+- [O que é ローン特約 (rōn tokuyaku)? Cláusula de financiamento](https://easyhouse.homes/ia/blog/o-que-e-loan-tokuyaku.md) — página: https://easyhouse.homes/blog/o-que-e-loan-tokuyaku
+- [O que é ロフト (rofuto)? Mezanino que não conta como cômodo](https://easyhouse.homes/ia/blog/o-que-e-loft.md) — página: https://easyhouse.homes/blog/o-que-e-loft
+- [O que é 間取り (madori)? Planta do imóvel](https://easyhouse.homes/ia/blog/o-que-e-madori.md) — página: https://easyhouse.homes/blog/o-que-e-madori
+- [O que é 万円 (man-en)? Dez mil ienes](https://easyhouse.homes/ia/blog/o-que-e-man-en.md) — página: https://easyhouse.homes/blog/o-que-e-man-en
+- [O que é 木造 (mokuzō)? Construção com estrutura de madeira](https://easyhouse.homes/ia/blog/o-que-e-mokuzo.md) — página: https://easyhouse.homes/blog/o-que-e-mokuzo
+- [O que é 内見 (naiken)? Visita ao imóvel](https://easyhouse.homes/ia/blog/o-que-e-naiken.md) — página: https://easyhouse.homes/blog/o-que-e-naiken
+- [O que é ペアローン (pea rōn)? Financiamento em dupla](https://easyhouse.homes/ia/blog/o-que-e-pair-loan.md) — página: https://easyhouse.homes/blog/o-que-e-pair-loan
+- [O que é RC造 (RC-zō)? Estrutura de concreto armado](https://easyhouse.homes/ia/blog/o-que-e-rc-zo.md) — página: https://easyhouse.homes/blog/o-que-e-rc-zo
+- [O que é 礼金 (reikin)? Luvas pagas ao dono](https://easyhouse.homes/ia/blog/o-que-e-reikin.md) — página: https://easyhouse.homes/blog/o-que-e-reikin
+- [O que é S造 (S-zō)? Estrutura de aço](https://easyhouse.homes/ia/blog/o-que-e-s-zo.md) — página: https://easyhouse.homes/blog/o-que-e-s-zo
+- [O que é 再建築不可 (saikenchiku fuka)? Terreno sem direito de reconstruir](https://easyhouse.homes/ia/blog/o-que-e-saikenchiku-fuka.md) — página: https://easyhouse.homes/blog/o-que-e-saikenchiku-fuka
+- [O que é 更地 (sarachi)? Terreno limpo, pronto para construir](https://easyhouse.homes/ia/blog/o-que-e-sarachi.md) — página: https://easyhouse.homes/blog/o-que-e-sarachi
+- [O que é サービスルーム (sābisu rūmu)? O “S” de 3SLDK](https://easyhouse.homes/ia/blog/o-que-e-service-room.md) — página: https://easyhouse.homes/blog/o-que-e-service-room
+- [O que é セットバック (setto bakku)? Recuo do terreno para alargar a via](https://easyhouse.homes/ia/blog/o-que-e-setback.md) — página: https://easyhouse.homes/blog/o-que-e-setback
+- [O que é 接道義務 (setsudō gimu)? Obrigação de frente para a via](https://easyhouse.homes/ia/blog/o-que-e-setsudo-gimu.md) — página: https://easyhouse.homes/blog/o-que-e-setsudo-gimu
+- [O que é 借地権 (shakuchiken)? Casa própria em terreno alheio](https://easyhouse.homes/ia/blog/o-que-e-shakuchiken.md) — página: https://easyhouse.homes/blog/o-que-e-shakuchiken
+- [O que é 市街化調整区域? Área onde a construção é controlada](https://easyhouse.homes/ia/blog/o-que-e-shigaika-chosei.md) — página: https://easyhouse.homes/blog/o-que-e-shigaika-chosei
+- [O que é 司法書士 (shihō shoshi)? Profissional que faz o registro](https://easyhouse.homes/ia/blog/o-que-e-shiho-shoshi.md) — página: https://easyhouse.homes/blog/o-que-e-shiho-shoshi
+- [O que é 敷金 (shikikin)? Caução do aluguel](https://easyhouse.homes/ia/blog/o-que-e-shikikin.md) — página: https://easyhouse.homes/blog/o-que-e-shikikin
+- [O que é 新耐震基準 (shin taishin kijun)? Nova norma sísmica](https://easyhouse.homes/ia/blog/o-que-e-shin-taishin.md) — página: https://easyhouse.homes/blog/o-que-e-shin-taishin
+- [O que é 新築 (shinchiku)? Nova (no anúncio)](https://easyhouse.homes/ia/blog/o-que-e-shinchiku.md) — página: https://easyhouse.homes/blog/o-que-e-shinchiku
+- [O que é 諸費用 (shohiyō)? Custos da compra além do preço](https://easyhouse.homes/ia/blog/o-que-e-shohiyo.md) — página: https://easyhouse.homes/blog/o-que-e-shohiyo
+- [O que é 所得・課税証明書? Certidão de renda e imposto](https://easyhouse.homes/ia/blog/o-que-e-shotoku-kazei-shomeisho.md) — página: https://easyhouse.homes/blog/o-que-e-shotoku-kazei-shomeisho
+- [O que é 所有権 (shoyūken)? Propriedade plena](https://easyhouse.homes/ia/blog/o-que-e-shoyuken.md) — página: https://easyhouse.homes/blog/o-que-e-shoyuken
+- [O que é 収入合算 (shūnyū gassan)? Soma de renda](https://easyhouse.homes/ia/blog/o-que-e-shunyu-gassan.md) — página: https://easyhouse.homes/blog/o-que-e-shunyu-gassan
+- [O que é 隅切り (sumikiri)? Canto cortado no terreno de esquina](https://easyhouse.homes/ia/blog/o-que-e-sumikiri.md) — página: https://easyhouse.homes/blog/o-que-e-sumikiri
+- [O que é 耐震基準適合証明書? Laudo de conformidade sísmica](https://easyhouse.homes/ia/blog/o-que-e-taishin-tekigo-shomeisho.md) — página: https://easyhouse.homes/blog/o-que-e-taishin-tekigo-shomeisho
+- [O que é 耐震等級 (taishin tōkyū)? Grau de resistência a terremoto](https://easyhouse.homes/ia/blog/o-que-e-taishin-tokyu.md) — página: https://easyhouse.homes/blog/o-que-e-taishin-tokyu
+- [O que é 耐用年数 (taiyō nensū)? Vida útil para o imposto](https://easyhouse.homes/ia/blog/o-que-e-taiyo-nensu.md) — página: https://easyhouse.homes/blog/o-que-e-taiyo-nensu
+- [O que é 宅地建物取引士 (takuchi tatemono torihikishi)? Corretor registrado](https://easyhouse.homes/ia/blog/o-que-e-takken-shi.md) — página: https://easyhouse.homes/blog/o-que-e-takken-shi
+- [O que é 畳 (tatami / jō)? Tatame, a medida dos cômodos](https://easyhouse.homes/ia/blog/o-que-e-tatami.md) — página: https://easyhouse.homes/blog/o-que-e-tatami
+- [O que é 建売住宅 (tateuri jūtaku)? Casa nova vendida pronta](https://easyhouse.homes/ia/blog/o-que-e-tateuri.md) — página: https://easyhouse.homes/blog/o-que-e-tateuri
+- [O que é 定期借家契約 (teiki shakka keiyaku)? Aluguel com data para acabar](https://easyhouse.homes/ia/blog/o-que-e-teiki-shakka.md) — página: https://easyhouse.homes/blog/o-que-e-teiki-shakka
+- [O que é 抵当権 (teitōken)? Garantia do banco sobre o imóvel](https://easyhouse.homes/ia/blog/o-que-e-teitoken.md) — página: https://easyhouse.homes/blog/o-que-e-teitoken
+- [O que é 手付金 (tetsukekin)? Sinal na assinatura](https://easyhouse.homes/ia/blog/o-que-e-tetsukekin.md) — página: https://easyhouse.homes/blog/o-que-e-tetsukekin
+- [O que é 徒歩◯分 (toho ◯-fun)? Minutos a pé](https://easyhouse.homes/ia/blog/o-que-e-toho-fun.md) — página: https://easyhouse.homes/blog/o-que-e-toho-fun
+- [O que é 登記事項証明書 (tōki jikō shōmeisho)? Certidão do registro](https://easyhouse.homes/ia/blog/o-que-e-toki-jiko-shomeisho.md) — página: https://easyhouse.homes/blog/o-que-e-toki-jiko-shomeisho
+- [O que é 登録免許税 (tōroku menkyozei)? Imposto de registro](https://easyhouse.homes/ia/blog/o-que-e-toroku-menkyozei.md) — página: https://easyhouse.homes/blog/o-que-e-toroku-menkyozei
+- [O que é 都市計画税 (toshi keikakuzei)? Imposto de planejamento urbano](https://easyhouse.homes/ia/blog/o-que-e-toshi-keikakuzei.md) — página: https://easyhouse.homes/blog/o-que-e-toshi-keikakuzei
+- [O que é 坪 (tsubo)? A medida tsubo](https://easyhouse.homes/ia/blog/o-que-e-tsubo.md) — página: https://easyhouse.homes/blog/o-que-e-tsubo
+- [O que é 内法 (uchinori)? Área medida por dentro das paredes](https://easyhouse.homes/ia/blog/o-que-e-uchinori.md) — página: https://easyhouse.homes/blog/o-que-e-uchinori
+- [O que é ベランダ (beranda)? Varanda: o que muda é o teto](https://easyhouse.homes/ia/blog/o-que-e-veranda.md) — página: https://easyhouse.homes/blog/o-que-e-veranda
+- [O que é 家賃保証会社 (yachin hoshō gaisha)? Empresa que garante o aluguel](https://easyhouse.homes/ia/blog/o-que-e-yachin-hosho.md) — página: https://easyhouse.homes/blog/o-que-e-yachin-hosho
+- [O que é 容積率 (yōsekiritsu)? Índice de área construída](https://easyhouse.homes/ia/blog/o-que-e-yosekiritsu.md) — página: https://easyhouse.homes/blog/o-que-e-yosekiritsu
+- [O que é 用途地域 (yōto chiiki)? Zoneamento da cidade](https://easyhouse.homes/ia/blog/o-que-e-yoto-chiiki.md) — página: https://easyhouse.homes/blog/o-que-e-yoto-chiiki
+- [O que é 在留カード (zairyū kādo)? Cartão de residência](https://easyhouse.homes/ia/blog/o-que-e-zairyu-card.md) — página: https://easyhouse.homes/blog/o-que-e-zairyu-card
 - [O que significa 3LDK, 4LDK e S nas plantas japonesas](https://easyhouse.homes/ia/blog/o-que-significa-3ldk.md) — página: https://easyhouse.homes/blog/o-que-significa-3ldk
 - [Perguntas para fazer à imobiliária antes de assinar no Japão](https://easyhouse.homes/ia/blog/perguntas-para-imobiliaria-antes-contrato.md) — página: https://easyhouse.homes/blog/perguntas-para-imobiliaria-antes-contrato
 

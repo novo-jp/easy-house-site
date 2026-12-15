@@ -94,9 +94,9 @@
   </url>
   <!-- portal: gerado por build-portal.mjs -->
   <url><loc>https://easyhouse.homes/guias</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://easyhouse.homes/dicionario-imobiliario</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://easyhouse.homes/dicionario-imobiliario</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://easyhouse.homes/duvidas</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://easyhouse.homes/blog</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://easyhouse.homes/respostas</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://easyhouse.homes/dicionario-imobiliario/baibai-keiyaku</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://easyhouse.homes/dicionario-imobiliario/chukai-tesuryo</loc><lastmod>2026-11-02</lastmod></url>
@@ -129,6 +129,104 @@
   <url><loc>https://easyhouse.homes/blog/checklist-primeira-visita-casa</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://easyhouse.homes/blog/hazard-map-antes-de-comprar</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-ashiba</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-atamakin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-baibai-keiyaku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-chikunensu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-chimoku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-chukai-tesuryo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-chuko-jutaku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-chumon-jutaku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-danshin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-doro-shasen</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-ekijoka</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-flat-35</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-free-rent</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-fudosan-shutokuzei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-fudosan-toki</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-ganri-kinto</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-genjo-kaifuku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-gensen-choshuhyo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hatazaochi</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hazard-map</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hendo-kinri</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hensai-futanritsu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hikiwatashi</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hon-shinsa</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-hyokagaku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-ichi-shitei-doro</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-inkan-shomeisho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-inshizei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-jiban-kairyo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-jitsuin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-jizen-shinsa</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-juminhyo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-jutaku-loan-kojo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-jutaku-loan</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-juyo-jiko-setsumei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kadochi</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kaitsuke-shomeisho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kasai-hoken</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kashi-tanpo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-keiyaku-futekigo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kenpeiritsu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kensazumisho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kessai</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kinsho-keiyaku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kiso</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kokimitsu-kodannetsu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-koshinryo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kotei-kinri</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kotei-shisanzei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-kuriage-hensai</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-ldk</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-loan-tokuyaku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-loft</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-madori</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-man-en</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-mokuzo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-naiken</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-pair-loan</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-rc-zo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-reikin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-s-zo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-saikenchiku-fuka</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-sarachi</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-service-room</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-setback</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-setsudo-gimu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shakuchiken</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shigaika-chosei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shiho-shoshi</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shikikin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shin-taishin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shinchiku</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shohiyo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shotoku-kazei-shomeisho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shoyuken</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-shunyu-gassan</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-sumikiri</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-taishin-tekigo-shomeisho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-taishin-tokyu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-taiyo-nensu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-takken-shi</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-tatami</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-tateuri</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-teiki-shakka</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-teitoken</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-tetsukekin</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-toho-fun</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-toki-jiko-shomeisho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-toroku-menkyozei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-toshi-keikakuzei</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-tsubo</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-uchinori</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-veranda</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-yachin-hosho</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-yosekiritsu</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-yoto-chiiki</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://easyhouse.homes/blog/o-que-e-zairyu-card</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://easyhouse.homes/blog/o-que-significa-3ldk</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://easyhouse.homes/blog/perguntas-para-imobiliaria-antes-contrato</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda</loc><lastmod>2026-11-02</lastmod></url>

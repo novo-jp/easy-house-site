@@ -1,5 +1,5 @@
 > Versão em texto da página https://easyhouse.homes/sobre, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-13.
+> Atualizado em 2026-12-15.
 
 # Uma imobiliária que fala a sua língua
 
