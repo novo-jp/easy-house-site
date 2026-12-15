@@ -41,6 +41,8 @@ const porId = new Map(itens.map((i) => [i.id, i]));
 
 const indice = JSON.parse(readFileSync(path.join(RAIZ_CONTEUDO, 'dicionario-indice.json'), 'utf8'));
 const duvidas = lerItem(readFileSync(path.join(RAIZ_CONTEUDO, 'duvidas.md'), 'utf8'), 'duvidas.md');
+// Perguntas curtas de clientes (FAQ do atendimento), mostradas em /respostas.
+const perguntasClientes = lerItem(readFileSync(path.join(RAIZ_CONTEUDO, 'perguntas-clientes.md'), 'utf8'), 'perguntas-clientes.md');
 
 /* ── Validação ───────────────────────────────────────────── */
 
@@ -150,7 +152,7 @@ const categorias = indice.categorias.map((c) => ({
 for (const t of indice.termos) if (!indice.categorias.some((c) => c.id === t.categoria)) erros.push(`dicionario-indice: categoria desconhecida em ${t.termJa}`);
 
 /** Dúvidas: "## Grupo" e "### Pergunta" seguida da resposta. */
-const grupos = duvidas.corpo.split(/^(?=## )/m).filter((s) => s.startsWith('## ')).map((s) => {
+const lerGrupos = (corpo) => corpo.split(/^(?=## )/m).filter((s) => s.startsWith('## ')).map((s) => {
   const [cab, ...resto] = s.split('\n');
   const titulo = cab.slice(3).trim();
   const perguntas = resto.join('\n').split(/^(?=### )/m).filter((q) => q.startsWith('### ')).map((q) => {
@@ -160,6 +162,12 @@ const grupos = duvidas.corpo.split(/^(?=## )/m).filter((s) => s.startsWith('## '
   });
   return { id: ancora(titulo), titulo, perguntas };
 });
+const grupos = lerGrupos(duvidas.corpo);
+const gruposClientes = lerGrupos(perguntasClientes.corpo);
+{
+  const ids = gruposClientes.flatMap((g) => [g.id, ...g.perguntas.map((q) => q.id)]);
+  for (const id of new Set(ids.filter((x, i) => ids.indexOf(x) !== i))) erros.push(`perguntas-clientes.md: pergunta repetida (#${id})`);
+}
 
 // Blog: artigos de fundo e a série "termo a termo" (serie: dicionario), um post por termo do índice.
 const resumoPost = (p) => ({ href: caminhoDe(p), titulo: p.h1.replace(/\*/g, ''), resumo: p.summary, data: p.publishedAt });
@@ -179,6 +187,8 @@ const respostas = publicados.filter((i) => i.contentType === 'resposta')
 
 const maisRecente = (lista) => lista.reduce((m, i) => (i.updatedAt > m ? i.updatedAt : m), '2026-11-02');
 
+const atualizadoRespostas = maisRecente([...publicados.filter((i) => i.contentType === 'resposta'), perguntasClientes]);
+
 /* ── Páginas ─────────────────────────────────────────────── */
 
 const paginas = [];
@@ -195,7 +205,7 @@ paginas.push([arquivoDe(HUBS.dicionario), paginaHubDicionario({
   total: categorias.reduce((n, c) => n + c.termos.length, 0), comPagina: comPagina.size,
 })]);
 paginas.push([arquivoDe(HUBS.duvidas), paginaHubDuvidas({ grupos, atualizado: duvidas.updatedAt, temRespostas: respostas.length > 0 })]);
-if (respostas.length) paginas.push([arquivoDe(HUBS.respostas), paginaHubRespostas({ respostas, atualizado: maisRecente(publicados.filter((i) => i.contentType === 'resposta')) })]);
+if (respostas.length) paginas.push([arquivoDe(HUBS.respostas), paginaHubRespostas({ respostas, atualizado: atualizadoRespostas, grupos: gruposClientes, fontes: perguntasClientes.references })]);
 if (blogs.length) paginas.push([arquivoDe(HUBS.blog), paginaHubBlog({ posts, termos: termosNoBlog, atualizado: maisRecente(blogs) })]);
 
 /* ── Conferências antes de gravar ────────────────────────── */
@@ -215,7 +225,7 @@ for (const i of publicados) {
 }
 // Rascunhos também passam pelo filtro do tema: o texto vai ser lido e aprovado.
 for (const i of itens) for (const t of trechosVetados(i.corpo + i.title + i.description)) erros.push(`${i.origem}: tema excluído (${t})`);
-for (const t of trechosVetados(JSON.stringify(indice) + duvidas.corpo)) erros.push(`índice/dúvidas: tema excluído (${t})`);
+for (const t of trechosVetados(JSON.stringify(indice) + duvidas.corpo + perguntasClientes.corpo)) erros.push(`índice/dúvidas/perguntas: tema excluído (${t})`);
 
 if (erros.length) {
   for (const e of erros) console.error(`  ✗ ${e}`);
@@ -259,7 +269,7 @@ const urls = [
   [HUBS.dicionario, maisRecente([...publicados.filter((i) => i.contentType === 'verbete'), { updatedAt: indice.atualizado }])],
   [HUBS.duvidas, duvidas.updatedAt],
   ...(blogs.length ? [[HUBS.blog, maisRecente(blogs)]] : []),
-  ...(respostas.length ? [[HUBS.respostas, maisRecente(publicados.filter((i) => i.contentType === 'resposta'))]] : []),
+  ...(respostas.length ? [[HUBS.respostas, atualizadoRespostas]] : []),
   ...publicados.map((i) => [caminhoDe(i), i.updatedAt]),
 ];
 const bloco = [INICIO, ...urls.map(([p, d]) => `  <url><loc>${SITE}${p}</loc><lastmod>${d}</lastmod></url>`), FIM].join('\n');
@@ -274,6 +284,7 @@ const rascunhos = itens.filter((i) => i.status === 'rascunho');
 console.log(`  publicados: ${conta('verbete')} verbetes, ${conta('blog')} artigos, ${conta('guia')} guias, ${conta('resposta')} respostas + ${paginas.length - publicados.length} hubs`);
 console.log(`  dicionário: ${categorias.reduce((n, c) => n + c.termos.length, 0)} termos no índice`);
 console.log(`  dúvidas: ${grupos.reduce((n, g) => n + g.perguntas.length, 0)} perguntas`);
+console.log(`  respostas curtas de clientes: ${gruposClientes.reduce((n, g) => n + g.perguntas.length, 0)} perguntas`);
 console.log(`  rascunhos (fora do site): ${rascunhos.length} — ${rascunhos.map((r) => r.slug).join(', ') || 'nenhum'}`);
 
 /* ── Prévia dos rascunhos (para revisão, não vai para o site) ── */

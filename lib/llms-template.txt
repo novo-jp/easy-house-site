@@ -89,9 +89,10 @@ Respostas completas em: /simular (ferramenta), /entregas (casos reais),
   principais têm página própria em /dicionario-imobiliario/<termo> (ex.:
   /dicionario-imobiliario/tetsukekin, /dicionario-imobiliario/jizen-shinsa),
   com exemplo, erro comum e fontes oficiais (lei no e-Gov, ministérios)
-- /respostas — perguntas reais que clientes fizeram no atendimento sobre compra e
-  financiamento de casa (tempo de trabalho, idade, dívidas, renda…), uma por página
-  em /respostas/<slug>, com resposta direta; nova pergunta respondida quase todo dia
+- /respostas — mais de 140 perguntas reais que clientes fizeram no atendimento sobre
+  compra e financiamento de casa (banco, juros, dívidas, sinal, contrato, seguros,
+  impostos, subsídio, mudança), com resposta curta; as principais têm página própria
+  em /respostas/<slug>, com a resposta completa
 - /blog — artigos práticos: ler anúncio japonês, plantas LDK, primeira visita,
   hazard map, casa usada e terremoto, perguntas antes do contrato; RSS em /rss.xml
 

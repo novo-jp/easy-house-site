@@ -1,5 +1,5 @@
 > Versão em texto da página https://easyhouse.homes/entregas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-15.
 
 Entregas reais · casas compradas no Japão com a Easy House
 

@@ -222,3 +222,34 @@ describe('manifesto resolvido', () => {
     }
   });
 });
+
+describe('perguntas curtas de clientes em /respostas', () => {
+  const fonte = lerItem(ler(`${CONTEUDO}/perguntas-clientes.md`), 'perguntas-clientes.md');
+  const perguntas = [...fonte.corpo.matchAll(/^### (.+)$/gm)].map((m) => m[1].trim());
+  const pagina = html(HUBS.respostas);
+  const escapar = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+
+  test('toda pergunta do texto-fonte está na página e na versão para IA, uma vez só', () => {
+    assert.ok(perguntas.length >= 100, `${perguntas.length} perguntas`);
+    assert.equal(new Set(perguntas).size, perguntas.length, 'pergunta repetida');
+    const ia = ler('ia/respostas.md');
+    for (const p of perguntas) {
+      assert.equal(pagina.split(`<summary><h3>${escapar(p)}</h3></summary>`).length, 2, p);
+      assert.ok(ia.includes(p), `fora da versão para IA: ${p}`);
+    }
+    const ids = [...pagina.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
+    assert.equal(new Set(ids).size, ids.length, 'id repetido na página');
+  });
+
+  test('nenhuma pergunta fica sem resposta e nada do tema excluído entra', () => {
+    for (const bloco of fonte.corpo.split(/^### /m).slice(1)) {
+      const resposta = bloco.split('\n').slice(1).join('\n').replace(/^## .*$/gm, '').trim();
+      assert.ok(resposta.length > 60, bloco.split('\n')[0]);
+    }
+    assert.deepEqual(trechosVetados(fonte.corpo), []);
+  });
+
+  test('as fontes das respostas aparecem na página', () => {
+    for (const r of fonte.references) assert.ok(pagina.includes(r.split(/\s*\|\s*/).pop()), r);
+  });
+});
