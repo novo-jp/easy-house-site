@@ -1,15 +1,16 @@
 > Versão em texto da página https://easyhouse.homes/respostas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-14.
+> Atualizado em 2026-12-15.
 
 # Perguntas reais sobre comprar e financiar casa no Japão
 
 Dúvidas que brasileiros e latinos trouxeram ao atendimento da Easy House sobre compra e financiamento de casa no Japão, cada uma com resposta direta. Os nomes e os detalhes de cada caso ficam de fora.
 
+- [Meu nome ficou sujo por atraso no cartão: quanto tempo até financiar?](https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento) (15/12/2026) — Não há prazo único: depende do que ficou registrado no seu histórico de crédito e do critério de cada banco.
 - [Tenho dívidas no cartão: consigo financiar uma casa no Japão?](https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa) (14/12/2026) — Dívida não impede sozinha: ela entra na conta da renda e reduz o valor da casa. Atraso registrado pesa mais.
 - [Até que idade dá para fazer financiamento de casa no Japão?](https://easyhouse.homes/respostas/idade-limite-financiamento-casa) (14/12/2026) — O limite mais comum é quitar até os 80 anos: quanto mais tarde o pedido, menor o prazo e maior a parcela.
 - [Quanto tempo de trabalho preciso ter para financiar uma casa no Japão?](https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa) (14/12/2026) — Não há prazo único: cada banco decide. Um ano no emprego atual é o primeiro marco, e três anos abrem mais portas.
 
-Atualizado em 14/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 15/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 

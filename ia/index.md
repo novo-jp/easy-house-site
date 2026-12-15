@@ -37,6 +37,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Perguntas reais sobre comprar e financiar casa no Japão](https://easyhouse.homes/ia/respostas.md) — página: https://easyhouse.homes/respostas
 - [Tenho dívidas no cartão: consigo financiar uma casa?](https://easyhouse.homes/ia/respostas/dividas-no-cartao-financiamento-casa.md) — página: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa
 - [Até que idade dá para financiar uma casa no Japão?](https://easyhouse.homes/ia/respostas/idade-limite-financiamento-casa.md) — página: https://easyhouse.homes/respostas/idade-limite-financiamento-casa
+- [Nome sujo no cartão: quanto tempo até financiar casa](https://easyhouse.homes/ia/respostas/nome-sujo-cartao-quanto-tempo-financiamento.md) — página: https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento
 - [Quanto tempo de trabalho preciso para financiar casa?](https://easyhouse.homes/ia/respostas/tempo-de-trabalho-para-financiar-casa.md) — página: https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa
 
 ## Blog
