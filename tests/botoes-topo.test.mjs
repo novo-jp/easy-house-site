@@ -47,4 +47,13 @@ describe('botões do topo', () => {
     assert.match(portas, /href="\/simular-es"/);
     assert.doesNotMatch(portas, /Imóveis|parcela|leva/);
   });
+
+  // O botão do resultado apontou para /imoveis (aluguel) até 15/12/2026.
+  test('o resultado do simulador leva às casas à venda, nunca ao aluguel', () => {
+    for (const p of ['simular.html', 'simular-es.html']) {
+      const html = readFileSync(new URL(p, RAIZ), 'utf8');
+      assert.doesNotMatch(html, /href="\/imoveis"/, p);
+      assert.equal(html.match(/js-verCasas"[^>]*href="\/comprar\/imoveis"/g)?.length, 2, p);
+    }
+  });
 });

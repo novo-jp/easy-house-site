@@ -7,10 +7,10 @@ import {
   initFunnel, goTo, goBack, setAnswer, getAnswers, getState,
   simulate, submitLead, whatsappLink, PROPERTY_MESSAGE,
   track, yen, parseYen, bindYenInput
-} from './funnel.js?v=11';
+} from './funnel.js?v=12';
 
 import config from './lib/financing-config.json?v=8' with { type: 'json' };
-import { t, tm } from './i18n.js?v=4';
+import { t, tm } from './i18n.js?v=5';
 import { compareWithRent } from './lib/financing.js?v=8';
 
 const $ = s => document.querySelector(s);
@@ -354,6 +354,8 @@ async function renderResult() {
     t('res.legalDespesas', { pct: Math.round(r.financing.acquisitionFeeRate * 100) }) +
     t('res.legalConfig', { versao: r.configVersion, data: r.configValidFrom });
 
+  ligarVerCasas(r.propertyRange);
+
   $('#btnWhatsApp').href = whatsappLink('result');
   $('#btnWhatsApp').addEventListener('click', () => track('whatsapp_clicked', { from: 'result' }), { once: true });
 
@@ -372,6 +374,49 @@ async function renderResult() {
      </div>`;
 
   track('simulation_result_viewed', { status: r.status, scenario: r.scenario });
+}
+
+/**
+ * Botões "ver casas" do resultado: levam ao portal já com o teto da faixa.
+ *
+ * Até 15/12/2026 o botão desta tela apontava para /imoveis, que são os
+ * apartamentos de aluguel — o lugar errado para quem acabou de simular uma
+ * compra. Vai só o teto, sem as cidades, pelo motivo explicado em
+ * renderPreliminary. Sem faixa (análise individual) ele abre o portal inteiro.
+ */
+function ligarVerCasas(faixa) {
+  const max = faixa?.max > 0 ? Math.round(faixa.max) : null;
+  const botoes = document.querySelectorAll('.js-verCasas');
+  for (const botao of botoes) {
+    if (max) {
+      botao.href = '/comprar/imoveis?' + new URLSearchParams({ precoMax: String(max) });
+      botao.querySelector('.js-verCasasRotulo').textContent = t('prelim.verCasas', { max: yen(max) });
+    }
+    botao.addEventListener('click', () => {
+      track('simulacao_ver_casas', { ...(max && { precoMax: max }), from: botao.dataset.de });
+    }, { once: true });
+  }
+  if (!max) return;
+
+  // Quantas casas existem nessa faixa. Se a consulta falhar, fica o texto do
+  // HTML e o botão funciona do mesmo jeito.
+  fetch('/api/casas?' + new URLSearchParams({ somenteTotal: '1', precoMax: String(max) }))
+    .then((resp) => (resp.ok ? resp.json() : null))
+    .then((d) => {
+      if (!d) return;
+      // Nenhuma casa na faixa: abrir o portal inteiro, não uma lista vazia.
+      if (!d.total) {
+        for (const botao of botoes) {
+          botao.href = '/comprar/imoveis';
+          botao.querySelector('.js-verCasasRotulo').textContent = t('res.verTodas');
+        }
+        return;
+      }
+      for (const el of document.querySelectorAll('.js-verCasasApoio')) {
+        el.textContent = t(d.total === 1 ? 'res.casaNaFaixa' : 'res.casasNaFaixa', { n: d.total.toLocaleString('pt-BR') });
+      }
+    })
+    .catch(() => { /* fica o texto do HTML */ });
 }
 
 /** Explicação em linguagem simples, usando apenas números já calculados. */

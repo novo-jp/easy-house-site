@@ -363,3 +363,23 @@ a { color: var(--navy); }
   .fx-actions { position: static; background: none; border: none; padding: 22px 0 0; backdrop-filter: none; }
   .fx-main { padding-bottom: 40px; }
 }
+
+/* ---------------- Ver casas na faixa (resultado) ---------------- */
+/* Mesmo desenho do botão de imóveis no topo do resto do site. */
+.fx-casas {
+  display: flex; align-items: center; gap: 10px;
+  margin-top: 18px; padding: 10px 14px 10px 10px; min-height: 62px;
+  border-radius: 32px; background: #1E3566; color: #fff; text-decoration: none;
+  box-shadow: 0 3px 14px rgba(30,53,102,.28);
+  transition: background .2s, transform .2s;
+}
+.fx-casas:hover { background: #12224A; transform: translateY(-1px); }
+.fx-casas:active { transform: translateY(1px); }
+.fx-casas:focus-visible { outline: 3px solid #12224A; outline-offset: 3px; }
+.fx-casas__icone { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.15); }
+.fx-casas__icone svg { width: 24px; height: 24px; }
+.fx-casas__texto { display: grid; line-height: 1.25; flex: 1; min-width: 0; }
+.fx-casas__texto strong { font-size: .97rem; letter-spacing: -.01em; }
+.fx-casas__texto span { font-size: .84rem; color: rgba(255,255,255,.88); }
+.fx-casas__seta { flex: none; width: 20px; height: 20px; }
+@media (max-width: 374px) { .fx-casas__icone { display: none; } .fx-casas { padding-left: 22px; } }

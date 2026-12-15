@@ -45,6 +45,9 @@ const DICT = {
     'prelim.proximaEtapa': 'Para ver se esse valor também combina com sua renda e com suas dívidas atuais, complete a próxima etapa.',
     'prelim.verCasas': 'Ver casas até {max}',
     'prelim.verCasasAjuda': 'Veja quais casas à venda cabem nessa faixa.',
+    'res.verTodas': 'Ver casas à venda',
+    'res.casasNaFaixa': '{n} casas à venda nessa faixa',
+    'res.casaNaFaixa': '1 casa à venda nessa faixa',
 
     'row.parcelaMes': 'Valor da parcela por mês',
     'row.tempoPagar': 'Tempo para pagar',
@@ -138,6 +141,9 @@ const DICT = {
     'prelim.proximaEtapa': 'Para ver si ese valor también encaja con tus ingresos y con tus deudas actuales, completa la siguiente etapa.',
     'prelim.verCasas': 'Ver casas hasta {max}',
     'prelim.verCasasAjuda': 'Mira qué casas en venta caben en ese rango.',
+    'res.verTodas': 'Ver casas en venta',
+    'res.casasNaFaixa': '{n} casas en ese rango',
+    'res.casaNaFaixa': '1 casa en ese rango',
 
     'row.parcelaMes': 'Cuota mensual',
     'row.tempoPagar': 'Plazo de pago',
