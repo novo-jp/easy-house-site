@@ -17,7 +17,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { lerItem, problemasDoItem, caminhoDe, arquivoDe, linksInternos, ROTAS_DINAMICAS, HUBS, SITE, md }
+import { lerItem, problemasDoItem, caminhoDe, arquivoDe, linksInternos, ROTAS_DINAMICAS, HUBS, SITE, md, perguntasDoTema }
   from '../lib/portal.mjs';
 import { trechosVetados } from '../lib/tema-excluido.mjs';
 
@@ -25,7 +25,7 @@ const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ler = (rel) => readFileSync(path.join(RAIZ, rel), 'utf8');
 const CONTEUDO = 'docs/seo/portal-guias/conteudo';
 
-const itens = ['verbetes', 'blog', 'guias', 'respostas'].filter((pasta) => existsSync(path.join(RAIZ, CONTEUDO, pasta))).flatMap((pasta) =>
+const itens = ['verbetes', 'blog', 'guias', 'respostas', 'respostas-temas'].filter((pasta) => existsSync(path.join(RAIZ, CONTEUDO, pasta))).flatMap((pasta) =>
   readdirSync(path.join(RAIZ, CONTEUDO, pasta)).filter((f) => f.endsWith('.md'))
     .map((f) => ({ ...lerItem(ler(`${CONTEUDO}/${pasta}/${f}`), `${pasta}/${f}`), arquivoFonte: f })));
 const publicados = itens.filter((i) => i.status === 'publicado');
@@ -223,33 +223,37 @@ describe('manifesto resolvido', () => {
   });
 });
 
-describe('perguntas curtas de clientes em /respostas', () => {
-  const fonte = lerItem(ler(`${CONTEUDO}/perguntas-clientes.md`), 'perguntas-clientes.md');
-  const perguntas = [...fonte.corpo.matchAll(/^### (.+)$/gm)].map((m) => m[1].trim());
-  const pagina = html(HUBS.respostas);
-  const escapar = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+describe('perguntas de clientes: uma página por assunto', () => {
+  const temas = publicados.filter((i) => i.contentType === 'tema');
+  const hub = html(HUBS.respostas);
+  const todas = temas.flatMap((i) => perguntasDoTema(i).map((q) => ({ ...q, item: i })));
 
-  test('toda pergunta do texto-fonte está na página e na versão para IA, uma vez só', () => {
-    assert.ok(perguntas.length >= 100, `${perguntas.length} perguntas`);
-    assert.equal(new Set(perguntas).size, perguntas.length, 'pergunta repetida');
-    const ia = ler('ia/respostas.md');
-    for (const p of perguntas) {
-      assert.equal(pagina.split(`<summary><h3>${escapar(p)}</h3></summary>`).length, 2, p);
-      assert.ok(ia.includes(p), `fora da versão para IA: ${p}`);
-    }
-    const ids = [...pagina.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
-    assert.equal(new Set(ids).size, ids.length, 'id repetido na página');
+  test('as perguntas não se repetem entre os assuntos', () => {
+    assert.ok(temas.length >= 8 && todas.length >= 140, `${temas.length} assuntos, ${todas.length} perguntas`);
+    assert.equal(new Set(todas.map((q) => q.pergunta)).size, todas.length);
   });
 
-  test('nenhuma pergunta fica sem resposta e nada do tema excluído entra', () => {
-    for (const bloco of fonte.corpo.split(/^### /m).slice(1)) {
-      const resposta = bloco.split('\n').slice(1).join('\n').replace(/^## .*$/gm, '').trim();
-      assert.ok(resposta.length > 60, bloco.split('\n')[0]);
+  test('cada pergunta do índice leva a uma âncora que existe na página do assunto', () => {
+    for (const q of todas) {
+      const pg = html(caminhoDe(q.item));
+      assert.ok(hub.includes(`href="${caminhoDe(q.item)}#${q.id}"`), `fora do índice: ${q.pergunta}`);
+      assert.equal(pg.split(`<h2 id="${q.id}">`).length, 2, `sem âncora única: ${q.pergunta}`);
+      assert.ok(q.html.replace(/<[^>]+>/g, '').length > 60, `resposta curta demais: ${q.pergunta}`);
     }
-    assert.deepEqual(trechosVetados(fonte.corpo), []);
+    const links = [...hub.matchAll(/<li class="pergunta"/g)].length;
+    assert.equal(links, todas.length);
   });
 
-  test('as fontes das respostas aparecem na página', () => {
-    for (const r of fonte.references) assert.ok(pagina.includes(r.split(/\s*\|\s*/).pop()), r);
+  test('a página de assunto tem FAQPage com as mesmas perguntas e ids únicos', () => {
+    for (const i of temas) {
+      const pg = html(caminhoDe(i));
+      const ld = JSON.parse(pg.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+      const faq = ld.find((x) => x['@type'] === 'FAQPage');
+      assert.deepEqual(faq.mainEntity.map((q) => q.name), perguntasDoTema(i).map((q) => q.pergunta), i.slug);
+      for (const q of faq.mainEntity) assert.ok(q.acceptedAnswer.text.length > 60, q.name);
+      const ids = [...pg.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
+      assert.equal(new Set(ids).size, ids.length, `id repetido em ${i.slug}`);
+      assert.ok(i.corpo.split(/\s+/).length >= 350, `${i.slug}: página curta demais`);
+    }
   });
 });

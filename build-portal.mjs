@@ -15,13 +15,13 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import path from 'node:path';
 import {
   lerItem, problemasDoItem, paginaItem, paginaHubGuias, paginaHubDicionario, paginaHubDuvidas,
-  paginaHubBlog, paginaHubRespostas, rss, caminhoDe, arquivoDe, linksInternos, ROTAS_DINAMICAS, HUBS, SITE, md, ancora, esc,
+  paginaHubBlog, paginaHubRespostas, perguntasDoTema, rss, caminhoDe, arquivoDe, linksInternos, ROTAS_DINAMICAS, HUBS, SITE, md, ancora, esc,
 } from './lib/portal.mjs';
 import { trechosVetados } from './lib/tema-excluido.mjs';
 import { documento } from './lib/casas-html.mjs';
 
 const RAIZ_CONTEUDO = 'docs/seo/portal-guias/conteudo';
-const PASTAS = { verbete: 'verbetes', blog: 'blog', guia: 'guias', resposta: 'respostas' };
+const PASTAS = { verbete: 'verbetes', blog: 'blog', guia: 'guias', resposta: 'respostas', tema: 'respostas-temas' };
 const PREVIA = process.argv.includes('--previa');
 
 /* ── Leitura ─────────────────────────────────────────────── */
@@ -41,8 +41,6 @@ const porId = new Map(itens.map((i) => [i.id, i]));
 
 const indice = JSON.parse(readFileSync(path.join(RAIZ_CONTEUDO, 'dicionario-indice.json'), 'utf8'));
 const duvidas = lerItem(readFileSync(path.join(RAIZ_CONTEUDO, 'duvidas.md'), 'utf8'), 'duvidas.md');
-// Perguntas curtas de clientes (FAQ do atendimento), mostradas em /respostas.
-const perguntasClientes = lerItem(readFileSync(path.join(RAIZ_CONTEUDO, 'perguntas-clientes.md'), 'utf8'), 'perguntas-clientes.md');
 
 /* ── Validação ───────────────────────────────────────────── */
 
@@ -127,7 +125,7 @@ const etapas = ETAPAS.map((e) => ({
   ...e,
   itens: e.refs.map(destino).filter(Boolean).map(([href, titulo, texto]) => {
     const i = publicados.find((x) => caminhoDe(x) === href);
-    return { href, titulo, texto, rotulo: i ? { verbete: 'Dicionário', blog: 'Blog', guia: 'Guia', resposta: 'Resposta' }[i.contentType] : ({ '/simular': 'Ferramenta', '/duvidas': 'Dúvidas' }[href] || 'Guia') };
+    return { href, titulo, texto, rotulo: i ? { verbete: 'Dicionário', blog: 'Blog', guia: 'Guia', resposta: 'Resposta', tema: 'Perguntas' }[i.contentType] : ({ '/simular': 'Ferramenta', '/duvidas': 'Dúvidas' }[href] || 'Guia') };
   }),
 })).filter((e) => e.itens.length);
 
@@ -152,7 +150,7 @@ const categorias = indice.categorias.map((c) => ({
 for (const t of indice.termos) if (!indice.categorias.some((c) => c.id === t.categoria)) erros.push(`dicionario-indice: categoria desconhecida em ${t.termJa}`);
 
 /** Dúvidas: "## Grupo" e "### Pergunta" seguida da resposta. */
-const lerGrupos = (corpo) => corpo.split(/^(?=## )/m).filter((s) => s.startsWith('## ')).map((s) => {
+const grupos = duvidas.corpo.split(/^(?=## )/m).filter((s) => s.startsWith('## ')).map((s) => {
   const [cab, ...resto] = s.split('\n');
   const titulo = cab.slice(3).trim();
   const perguntas = resto.join('\n').split(/^(?=### )/m).filter((q) => q.startsWith('### ')).map((q) => {
@@ -162,12 +160,6 @@ const lerGrupos = (corpo) => corpo.split(/^(?=## )/m).filter((s) => s.startsWith
   });
   return { id: ancora(titulo), titulo, perguntas };
 });
-const grupos = lerGrupos(duvidas.corpo);
-const gruposClientes = lerGrupos(perguntasClientes.corpo);
-{
-  const ids = gruposClientes.flatMap((g) => [g.id, ...g.perguntas.map((q) => q.id)]);
-  for (const id of new Set(ids.filter((x, i) => ids.indexOf(x) !== i))) erros.push(`perguntas-clientes.md: pergunta repetida (#${id})`);
-}
 
 // Blog: artigos de fundo e a série "termo a termo" (serie: dicionario), um post por termo do índice.
 const resumoPost = (p) => ({ href: caminhoDe(p), titulo: p.h1.replace(/\*/g, ''), resumo: p.summary, data: p.publishedAt });
@@ -187,17 +179,22 @@ const respostas = publicados.filter((i) => i.contentType === 'resposta')
 
 const maisRecente = (lista) => lista.reduce((m, i) => (i.updatedAt > m ? i.updatedAt : m), '2026-11-02');
 
-const atualizadoRespostas = maisRecente([...publicados.filter((i) => i.contentType === 'resposta'), perguntasClientes]);
+// Perguntas curtas do atendimento, uma página por assunto (respostas-temas/).
+const temas = publicados.filter((i) => i.contentType === 'tema').sort((a, b) => a.ordem - b.ordem)
+  .map((i) => ({ href: caminhoDe(i), id: ancora(i.assunto), assunto: i.assunto, titulo: i.h1, resumo: i.summary, data: i.publishedAt, perguntas: perguntasDoTema(i) }));
+const todasPerguntas = temas.flatMap((x) => x.perguntas.map((q) => q.pergunta));
+for (const q of new Set(todasPerguntas.filter((x, n) => todasPerguntas.indexOf(x) !== n))) erros.push(`respostas-temas: pergunta repetida: "${q}"`);
+const atualizadoRespostas = maisRecente(publicados.filter((i) => ['resposta', 'tema'].includes(i.contentType)));
 
 /* ── Páginas ─────────────────────────────────────────────── */
 
 const paginas = [];
 for (const i of publicados) {
   const rel = i.relatedIds.map(destino).filter(Boolean).map(([href, titulo]) => [href, titulo]);
-  rel.push([TIPOS_HUB(i), { verbete: 'Todos os termos do dicionário imobiliário', blog: 'Todos os artigos do blog', guia: 'Todos os guias', resposta: 'Todas as perguntas respondidas' }[i.contentType]]);
+  rel.push([TIPOS_HUB(i), { verbete: 'Todos os termos do dicionário imobiliário', blog: 'Todos os artigos do blog', guia: 'Todos os guias', resposta: 'Todas as perguntas respondidas', tema: 'Todas as perguntas respondidas' }[i.contentType]]);
   paginas.push([arquivoDe(caminhoDe(i)), paginaItem(i, rel)]);
 }
-function TIPOS_HUB(i) { return { verbete: HUBS.dicionario, blog: HUBS.blog, guia: HUBS.guias, resposta: HUBS.respostas }[i.contentType]; }
+function TIPOS_HUB(i) { return { verbete: HUBS.dicionario, blog: HUBS.blog, guia: HUBS.guias, resposta: HUBS.respostas, tema: HUBS.respostas }[i.contentType]; }
 
 paginas.push([arquivoDe(HUBS.guias), paginaHubGuias({ etapas, atualizado: maisRecente(publicados), temRespostas: respostas.length > 0 })]);
 paginas.push([arquivoDe(HUBS.dicionario), paginaHubDicionario({
@@ -205,7 +202,7 @@ paginas.push([arquivoDe(HUBS.dicionario), paginaHubDicionario({
   total: categorias.reduce((n, c) => n + c.termos.length, 0), comPagina: comPagina.size,
 })]);
 paginas.push([arquivoDe(HUBS.duvidas), paginaHubDuvidas({ grupos, atualizado: duvidas.updatedAt, temRespostas: respostas.length > 0 })]);
-if (respostas.length) paginas.push([arquivoDe(HUBS.respostas), paginaHubRespostas({ respostas, atualizado: atualizadoRespostas, grupos: gruposClientes, fontes: perguntasClientes.references })]);
+if (respostas.length) paginas.push([arquivoDe(HUBS.respostas), paginaHubRespostas({ respostas, atualizado: atualizadoRespostas, temas })]);
 if (blogs.length) paginas.push([arquivoDe(HUBS.blog), paginaHubBlog({ posts, termos: termosNoBlog, atualizado: maisRecente(blogs) })]);
 
 /* ── Conferências antes de gravar ────────────────────────── */
@@ -225,7 +222,7 @@ for (const i of publicados) {
 }
 // Rascunhos também passam pelo filtro do tema: o texto vai ser lido e aprovado.
 for (const i of itens) for (const t of trechosVetados(i.corpo + i.title + i.description)) erros.push(`${i.origem}: tema excluído (${t})`);
-for (const t of trechosVetados(JSON.stringify(indice) + duvidas.corpo + perguntasClientes.corpo)) erros.push(`índice/dúvidas/perguntas: tema excluído (${t})`);
+for (const t of trechosVetados(JSON.stringify(indice) + duvidas.corpo)) erros.push(`índice/dúvidas: tema excluído (${t})`);
 
 if (erros.length) {
   for (const e of erros) console.error(`  ✗ ${e}`);
@@ -284,7 +281,7 @@ const rascunhos = itens.filter((i) => i.status === 'rascunho');
 console.log(`  publicados: ${conta('verbete')} verbetes, ${conta('blog')} artigos, ${conta('guia')} guias, ${conta('resposta')} respostas + ${paginas.length - publicados.length} hubs`);
 console.log(`  dicionário: ${categorias.reduce((n, c) => n + c.termos.length, 0)} termos no índice`);
 console.log(`  dúvidas: ${grupos.reduce((n, g) => n + g.perguntas.length, 0)} perguntas`);
-console.log(`  respostas curtas de clientes: ${gruposClientes.reduce((n, g) => n + g.perguntas.length, 0)} perguntas`);
+console.log(`  respostas curtas de clientes: ${todasPerguntas.length} em ${temas.length} páginas de assunto`);
 console.log(`  rascunhos (fora do site): ${rascunhos.length} — ${rascunhos.map((r) => r.slug).join(', ') || 'nenhum'}`);
 
 /* ── Prévia dos rascunhos (para revisão, não vai para o site) ── */

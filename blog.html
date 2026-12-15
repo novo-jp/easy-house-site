@@ -256,7 +256,7 @@
   campo.addEventListener('input', function () {
     var q = norm(campo.value.trim());
     var visiveis = 0;
-    itens.forEach(function (el) { var ok = !q || norm(el.textContent).indexOf(q) > -1; el.hidden = !ok; if (ok) visiveis++; });
+    itens.forEach(function (el) { var ok = !q || norm(el.textContent + ' ' + (el.getAttribute('data-busca') || '')).indexOf(q) > -1; el.hidden = !ok; if (ok) visiveis++; });
     document.querySelectorAll('[data-grupo]').forEach(function (g) { g.hidden = !g.querySelector('.serie-termos .cartao:not([hidden])'); });
     if (vazio) vazio.hidden = visiveis > 0;
   });

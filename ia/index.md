@@ -39,6 +39,15 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Até que idade dá para financiar uma casa no Japão?](https://easyhouse.homes/ia/respostas/idade-limite-financiamento-casa.md) — página: https://easyhouse.homes/respostas/idade-limite-financiamento-casa
 - [Nome sujo no cartão: quanto tempo até financiar casa](https://easyhouse.homes/ia/respostas/nome-sujo-cartao-quanto-tempo-financiamento.md) — página: https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento
 - [Quanto tempo de trabalho preciso para financiar casa?](https://easyhouse.homes/ia/respostas/tempo-de-trabalho-para-financiar-casa.md) — página: https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa
+- [Juros, bancos e prazo do financiamento de casa no Japão](https://easyhouse.homes/ia/respostas/bancos-juros-e-prazo.md) — página: https://easyhouse.homes/respostas/bancos-juros-e-prazo
+- [Depois das chaves: mudança, contas e garantia da casa](https://easyhouse.homes/ia/respostas/depois-da-entrega-da-casa.md) — página: https://easyhouse.homes/respostas/depois-da-entrega-da-casa
+- [Dívidas, cartões e CIC no financiamento de casa no Japão](https://easyhouse.homes/ia/respostas/dividas-cartoes-e-historico-de-credito.md) — página: https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito
+- [Do contrato às chaves: etapas, taxas e inkan no Japão](https://easyhouse.homes/ia/respostas/do-contrato-a-entrega-das-chaves.md) — página: https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves
+- [Como escolher a casa no Japão: terreno, riscos e casa usada](https://easyhouse.homes/ia/respostas/escolha-do-imovel.md) — página: https://easyhouse.homes/respostas/escolha-do-imovel
+- [Impostos, dedução e subsídio na compra de casa no Japão](https://easyhouse.homes/ia/respostas/impostos-deducao-e-subsidio.md) — página: https://easyhouse.homes/respostas/impostos-deducao-e-subsidio
+- [Proposta, desconto e sinal na compra de casa no Japão](https://easyhouse.homes/ia/respostas/proposta-negociacao-e-sinal.md) — página: https://easyhouse.homes/respostas/proposta-negociacao-e-sinal
+- [Quem pode comprar casa no Japão e o que o banco analisa](https://easyhouse.homes/ia/respostas/quem-pode-comprar-e-analise-do-banco.md) — página: https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco
+- [Seguro de incêndio, terremoto e 団信 na casa própria](https://easyhouse.homes/ia/respostas/seguro-de-incendio-terremoto-e-danshin.md) — página: https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin
 
 ## Blog
 

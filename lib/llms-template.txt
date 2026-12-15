@@ -91,8 +91,9 @@ Respostas completas em: /simular (ferramenta), /entregas (casos reais),
   com exemplo, erro comum e fontes oficiais (lei no e-Gov, ministérios)
 - /respostas — mais de 140 perguntas reais que clientes fizeram no atendimento sobre
   compra e financiamento de casa (banco, juros, dívidas, sinal, contrato, seguros,
-  impostos, subsídio, mudança), com resposta curta; as principais têm página própria
-  em /respostas/<slug>, com a resposta completa
+  impostos, subsídio, mudança), com resposta curta, reunidas em uma página por
+  assunto (ex.: /respostas/bancos-juros-e-prazo, /respostas/impostos-deducao-e-subsidio);
+  as principais têm página própria em /respostas/<slug>, com a resposta completa
 - /blog — artigos práticos: ler anúncio japonês, plantas LDK, primeira visita,
   hazard map, casa usada e terremoto, perguntas antes do contrato; RSS em /rss.xml
 

@@ -5,6 +5,8 @@
 
 Mais de 140 dúvidas que brasileiros e latinos trouxeram ao atendimento da Easy House sobre compra e financiamento de casa no Japão, cada uma com resposta direta. Os nomes e os detalhes de cada caso ficam de fora.
 
+Escolha o assunto ou busque uma palavra: cada pergunta abre já na resposta.
+
 ## Respostas completas
 
 - [Meu nome ficou sujo por atraso no cartão: quanto tempo até financiar?](https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento) (15/12/2026) — Não há prazo único: depende do que ficou registrado no seu histórico de crédito e do critério de cada banco.
@@ -12,625 +14,195 @@ Mais de 140 dúvidas que brasileiros e latinos trouxeram ao atendimento da Easy 
 - [Até que idade dá para fazer financiamento de casa no Japão?](https://easyhouse.homes/respostas/idade-limite-financiamento-casa) (14/12/2026) — O limite mais comum é quitar até os 80 anos: quanto mais tarde o pedido, menor o prazo e maior a parcela.
 - [Quanto tempo de trabalho preciso ter para financiar uma casa no Japão?](https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa) (14/12/2026) — Não há prazo único: cada banco decide. Um ano no emprego atual é o primeiro marco, e três anos abrem mais portas.
 
-## Quem pode comprar e o que o banco analisa
-
-**Preciso ir até um escritório para comprar com a Easy House?**
-
-Não. A Easy House atende no Japão todo por WhatsApp e vídeo, e marca encontros presenciais em local combinado, perto de você. Só o contrato de compra e o contrato com o banco são presenciais, no local definido pelo vendedor ou pelo banco.
-
-**Tenho nacionalidade japonesa. Muda alguma coisa?**
-
-Sim. A análise é a mesma de qualquer japonês: você não precisa comprovar visto e pode usar o Flat 35. Renda, tempo de emprego e dívidas continuam sendo analisados.
-
-**Quais documentos preciso para a pré-avaliação?**
-
-Em geral: cartão de residente (在留カード) frente e verso ou documento japonês, comprovante do seguro de saúde (マイナ保険証 ou 資格確認書), último 源泉徴収票, 課税証明書 mais recente, holerites recentes e dados de dívidas e cartões. O cartão antigo do seguro de saúde deixou de valer em dezembro de 2025. Cada banco pode pedir documentos extras. [Documentos por etapa](https://easyhouse.homes/documentos-financiamento)
-
-**Qual ano do 課税証明書 o banco pede?**
-
-O mais recente, que mostra a renda do ano anterior. O de 令和8年度, emitido a partir de junho de 2026, mostra a renda de 2025. De janeiro a maio, o último disponível ainda é o do ano fiscal anterior.
-
-**Qual a diferença entre pré-avaliação e pedido oficial?**
-
-A pré-avaliação (事前審査) é sem compromisso, costuma sair em 3 a 5 dias úteis e não exige contrato. O pedido oficial (本審査) vem depois do contrato de compra, com documentos completos, e leva de 1 a 2 semanas. Se o banco recusar o pedido oficial e o contrato tiver a cláusula de financiamento, o contrato se desfaz sem multa. [事前審査](https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa) · [本審査](https://easyhouse.homes/dicionario-imobiliario/hon-shinsa)
-
-**Por quanto tempo vale a pré-avaliação?**
-
-Em geral de 3 a 6 meses, conforme o banco. Depois disso, ou se a sua renda, emprego ou dívidas mudarem, é preciso refazer.
-
-**A pré-avaliação é feita para uma casa específica?**
-
-Ela usa um imóvel de referência compatível com o seu perfil. O valor indicado serve para buscar casas parecidas, mas o banco analisa de novo a casa escolhida no pedido oficial (本審査) e pode recusar o imóvel como garantia.
-
-**Por que a aprovação saiu menor que a pré-avaliação?**
-
-Com os juros subindo, o banco refaz a conta com a taxa nova e a capacidade de pagamento cai. Dívidas novas e o valor do imóvel também pesam.
-
-**Mudei de emprego há pouco tempo. Consigo financiar?**
-
-É possível pedir. Muitos bancos querem um tempo mínimo no emprego atual, com frequência 1 ano. O Flat 35 não exige tempo mínimo e aceita a renda anual estimada do novo emprego. [Quanto tempo de trabalho o banco pede](https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa)
-
-**Entrei no emprego há poucos meses. Como o banco calcula a minha renda?**
-
-Pela renda anual estimada (見込年収): soma o salário bruto dos holerites completos (o primeiro mês incompleto fica fora), divide pela quantidade e multiplica por 12. Alguns bancos pedem os últimos 12 holerites quando o 源泉徴収票 não cobre um ano inteiro.
-
-**Contrato por prazo determinado atrapalha?**
-
-Pesa na análise: os bancos preferem contrato por prazo indeterminado (無期雇用). Quem renova contratos com o mesmo empregador por mais de 5 anos pode pedir a conversão para prazo indeterminado (無期転換). A conversão só acontece se o trabalhador pedir.
-
-**Sou autônomo (kojin). Consigo financiar?**
-
-É possível pedir. O banco usa a renda declarada, já descontadas as despesas, nos 確定申告 dos últimos anos (muitos pedem 2 a 3) e o 納税証明書. Despesas altas reduzem a renda considerada. O resumo de receitas pode servir para a pré-avaliação; o pedido oficial exige a declaração. [Financiamento para autônomo](https://easyhouse.homes/financiamento-autonomo)
-
-**Estou de licença-maternidade. Posso financiar?**
-
-Pode pedir. Com um ano completo de trabalho, o banco costuma usar a renda do último 源泉徴収票; sem isso, considera o benefício. O banco pode pedir comprovante da data de volta ao trabalho. A regra muda de banco para banco.
-
-**Até que idade posso pedir financiamento?**
-
-Na maioria dos bancos e no Flat 35, o pedido vai até 69 anos e a quitação até 80; o prazo fica limitado a 80 menos a sua idade. Alguns bancos têm limites menores. No Flat 35, se a renda somada usar mais da metade do que a outra pessoa ganha, conta a idade do mais velho dos dois. [A conta da idade, com exemplos](https://easyhouse.homes/respostas/idade-limite-financiamento-casa)
-
-**Tenho mais de 50 anos. Ainda consigo?**
-
-É possível, com prazo menor e parcela maior. Alguns bancos de taxa variável recusam pela idade, e o Flat 35 costuma ser a alternativa. Incluir um filho que assume a dívida depois (親子リレー) pode alongar o prazo.
-
-**Posso somar minha renda com a do cônjuge ou do filho?**
-
-Sim, de duas formas: renda somada em um só financiamento (収入合算) ou um financiamento para cada um (ペアローン). O prazo máximo depende da idade de quem entra e das regras de cada banco. Todos os que entram assinam; a responsabilidade de cada um pela dívida depende da modalidade.
-
-**Meu filho pode ser o titular do financiamento?**
-
-Pode, se tiver renda e idade suficientes. A casa e a dívida ficam no nome dele, e em alguns bancos os pais podem entrar com renda somada. Vale decidir antes quem vai morar na casa e como fica a herança.
-
-**Sou fiador (保証人) de alguém. Isso pesa?**
-
-Pode pesar: o banco pode contar a dívida garantida no seu comprometimento de renda. Informe a fiança na ficha e confira o seu histórico de crédito antes do pedido.
-
-**Por que o banco liga na minha empresa?**
-
-Para confirmar que você trabalha onde declarou (在籍確認). Alguns bancos aceitam, no lugar da ligação, extratos com os últimos salários.
-
-**O banco informa por que reprovou? Posso tentar outro?**
-
-O banco não costuma informar o motivo. A recusa pode vir do histórico de crédito (CIC), da renda ou do imóvel, quando ele vale pouco como garantia. Outro banco pode ter um resultado diferente, e às vezes basta escolher outra casa, fora de área de risco.
-
-## Bancos, juros e prazo
-
-**Qual a diferença entre Flat 35 e banco privado?**
-
-O Flat 35 tem taxa fixa durante todo o prazo, exigências de status de residência e regras para o imóvel. O banco privado oferece em geral taxa variável, mais baixa hoje, mas que sobe se os juros do mercado subirem. Em dezembro de 2026, a menor taxa do Flat 35 (21 a 35 anos, financiando até 90% do valor) é 3,85% ao ano, a mais alta desde outubro de 2017. As melhores taxas variáveis anunciadas pelos bancos ficam por volta de 1,2% a 1,8%, com condições. [Flat 35 × banco, lado a lado](https://easyhouse.homes/financiamento-imovel-japao)
-
-**Por que a parcela do Flat 35 pode subir entre a aprovação e o contrato?**
-
-A taxa do Flat 35 é a do mês em que o dinheiro é liberado, não a do mês da aprovação. Com os juros subindo em 2026, houve parcelas que aumentaram cerca de ¥9.000 por mês entre a aprovação e a liberação.
-
-**A taxa é definida na aprovação?**
-
-Em geral, não. Vale a taxa do mês em que o dinheiro é liberado. Na taxa variável, depois disso ela continua mudando, em geral com revisão a cada 6 meses.
-
-**O que acontece com a parcela se a taxa variável subir?**
-
-Na maioria dos bancos, com parcelas iguais, a parcela só é recalculada a cada 5 anos, e o aumento fica limitado a 25% (regras dos 5 anos e dos 125%). A taxa, porém, sobe antes disso: cresce a parte de juros dentro da parcela e, se os juros passarem da parcela, sobram juros não pagos (未払利息) para depois. Nem todo banco segue essas regras; confirme no contrato.
-
-**Por que cada banco aprova um valor diferente?**
-
-Cada banco usa a própria regra de comprometimento da renda (返済比率), a própria taxa de teste e a própria forma de contar dependentes e dívidas. Por isso vale fazer a pré-avaliação em dois ou três bancos e comparar parcela, taxa e condições.
-
-**Quanto o banco cobra de taxa de financiamento?**
-
-Muitos bancos cobram 2,2% do valor financiado. Outros cobram um valor fixo bem menor: no Tokai Rokin, de ¥22.000 a ¥44.000 conforme a categoria do cliente (dezembro de 2026). Compare essa taxa junto com os juros.
-
-**Como funciona o desconto de juros do Tokai Rokin?**
-
-O desconto sobre a taxa de tabela depende da categoria do cliente: é maior para membros de sindicatos conveniados, um pouco menor para associados de cooperativa de consumo e menor para o público geral. Para receber o desconto cheio, é preciso cumprir quatro condições durante todo o financiamento: salário depositado no banco, poupança ou investimento de pelo menos ¥120.000 por ano, contrato do crédito rotativo (カードローン) e uso do app. Cada condição não cumprida soma 0,20 ponto à taxa. A taxa muda com frequência; confira no site do banco antes de decidir.
-
-**Preciso receber o salário no banco do financiamento?**
-
-Depende do banco. No Tokai Rokin, o salário depositado pelo empregador é condição do desconto; sem ele, a taxa sobe 0,20 ponto. Transferência programada (定期振込) feita por você não conta. Enquanto a empresa não muda o depósito, dá para pagar as parcelas depositando à mão, mas o desconto pode cair.
-
-**O salário pode cair na conta de um familiar?**
-
-Para o desconto, só costuma contar se o familiar também fizer parte do financiamento, por exemplo com renda somada.
-
-**Posso entregar o cartão do banco ao empregador para receber o salário?**
-
-Não entregue cartão nem senha. Informe banco, agência, tipo e número da conta, ou mostre a caderneta.
-
-**Preciso me associar a alguma cooperativa?**
-
-Não é obrigatório, mas pode baixar os juros: no Tokai Rokin, o associado de cooperativa de consumo, como a Meglia, tem desconto maior que o público geral. A adesão custa pouco, e o cartão da Meglia não é cartão de crédito.
-
-**Qual o prazo máximo do financiamento?**
-
-Em geral até 35 anos; alguns bancos vão a 40 ou 50 anos. A quitação costuma ter limite perto dos 80 anos de idade. No Flat 35 o prazo máximo é 35 anos; o Flat 50, de até 50 anos, é só para casa certificada de longa duração (長期優良住宅).
-
-**Prazo mais longo fica mais barato?**
-
-A parcela mensal fica menor, mas o total pago em juros fica maior. Prazo longo ajuda a caber no orçamento, e pagamentos antecipados depois reduzem o custo total.
-
-**Fazer aniversário antes do contrato muda algo?**
-
-Pode mudar. O prazo máximo é calculado pela idade; um ano a mais pode encurtar o prazo e aumentar a parcela.
-
-**Como funciona o financiamento em par (ペアローン)?**
-
-O casal faz dois financiamentos, cada um com valor, prazo e parcela próprios. Cada um tem o seu seguro de vida do financiamento (団信) e a sua dedução de imposto. Se um morrer, só a parte dele é quitada.
-
-**O financiamento em par exige casamento?**
-
-Na maioria dos bancos, o financiamento em par é para casais. Se vocês ainda não são casados, confirmem a regra do banco antes.
-
-**Refinanciar (借り換え) a casa compensa?**
-
-Compensa quando a economia de juros supera os custos: taxa do banco novo (com frequência 2,2% do valor), registro, escrivão e eventual honorário de quem intermedia. Faça a conta com o saldo e o prazo que faltam antes de decidir.
-
-**Quem tem taxa fixa pode refinanciar?**
-
-Pode. O Flat 35 não cobra multa por quitação antecipada; no banco privado, o período de taxa fixa pode ter taxa de quitação. O que decide é a conta entre taxa nova, saldo e custos.
-
-## Dívidas, cartões e histórico de crédito
-
-**Tenho financiamento de carro. Isso atrapalha?**
-
-Entra no cálculo de quanto da sua renda já está comprometido. Alguns bancos, como o Tokai Rokin, aceitam quitar o carro dentro do financiamento da casa, até um limite (cerca de ¥2 milhões em casos recentes). A dívida do carro some e o valor passa para a parcela da casa, por um prazo bem maior.
-
-**O banco pediu o documento do financiamento do carro e eu não tenho. E agora?**
-
-Serve o contrato ou o carnê com parcela e saldo. Sem eles, o relatório do CIC mostra o contrato, a parcela e o saldo.
-
-**Tenho empréstimo em financeira. Posso incluir no financiamento?**
-
-Em alguns bancos, sim. O banco paga a financeira direto, dentro do financiamento da casa. A condição é encerrar o contrato e apresentar o certificado de quitação (完済証明書).
-
-**O banco pode exigir que eu cancele cartões de crédito?**
-
-Pode. É comum o banco exigir quitação e cancelamento de cartões e linhas de crédito antes da liberação, com certificado (完済証明書 ou 解約証明書). Cancele só depois da orientação do banco, para não perder um cartão à toa. [Dívidas no cartão e o financiamento](https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa)
-
-**Parcelamento do celular conta como dívida?**
-
-Conta. A parcela do aparelho entra no comprometimento de renda e aparece no histórico de crédito (CIC), mesmo com valor pequeno. Atraso também aparece. Alguns bancos são flexíveis com valores pequenos, mas pedem o comprovante com parcela e saldo.
-
-**Como consulto o meu histórico de crédito?**
-
-Pelo site ou app do CIC, com smartphone, mediante uma pequena taxa. O relatório mostra contratos ativos, pagamentos e atrasos. Vale consultar antes da pré-avaliação.
-
-**Tive atraso grave no passado. Ainda consigo financiar?**
-
-Enquanto o atraso grave constar no CIC, a aprovação é muito difícil. O registro fica até 5 anos após o fim do contrato; depois disso, ele sai do relatório. [Quanto tempo até tentar de novo](https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento)
-
-**Por que o banco pede extratos do cartão dos últimos 6 meses?**
-
-Para ver uso e pontualidade. Saques, parcelamentos e rotativo mostram dívidas que não aparecem no holerite.
-
-**Posso fazer outro financiamento, como o do carro, durante o processo da casa?**
-
-Espere a liberação do financiamento da casa. Dívida nova antes disso muda o comprometimento de renda, e o banco pode reduzir ou cancelar a aprovação. Compras pequenas à vista no cartão não costumam atrapalhar; parcelamentos, sim.
-
-**Posso usar o cartão de crédito depois da entrega da casa?**
-
-Pode. A exigência de quitar ou cancelar vale até a liberação do dinheiro. Depois, use com controle: atrasos voltam a ficar registrados no CIC.
-
-**O banco oferece crédito para pequenas despesas?**
-
-Alguns oferecem crédito rotativo (カードローン) junto com o financiamento. No Tokai Rokin, contratar esse crédito, com limite a partir de ¥500.000, é uma das condições do desconto de juros. Ele tem juros maiores que os da casa: use só em emergência e confirme as condições com o banco.
-
-**Tenho apartamento financiado. Posso comprar uma casa?**
-
-Depende. Há três caminhos: segunda casa (o Flat 35 aceita segunda casa para uso próprio), vender o apartamento ou refinanciar. Para alugar o imóvel antigo, o banco que o financiou precisa autorizar; sem autorização, é quebra de contrato.
-
-## Escolha do imóvel
-
-**Como leio os preços em japonês?**
-
-万 vale 10 mil e 億 vale 100 milhões. Assim, 2,980万円 são ¥29,8 milhões e 1億2,000万円 são ¥120 milhões. [Como ler um anúncio japonês](https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones)
-
-**O terreno precisa ser próprio?**
-
-Para financiar, em geral sim: os bancos preferem terreno com propriedade plena (所有権). Terreno arrendado (借地権) reduz as opções de banco e o valor financiado. [Terreno e direitos do imóvel](https://easyhouse.homes/terreno-e-direitos-imovel-japao)
-
-**Casa usada antiga pode ser financiada? E com mais de 60 anos?**
-
-Pode, com mais exigências, e depende do banco. No Flat 35, a casa usada passa por vistoria técnica e recebe o certificado de conformidade (適合証明書); se a aprovação do projeto for anterior a 1º de junho de 1981, ela também precisa comprovar a resistência a terremotos. Bancos privados olham mais o valor do imóvel como garantia. [Casa usada e terremoto](https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto)
-
-**Qual o tamanho mínimo para o Flat 35?**
-
-Casa: 50㎡ de área construída desde abril de 2026 (antes eram 70㎡). Apartamento: 30㎡.
-
-**Se o banco não aceitar a casa, existe outra forma de financiar?**
-
-Existem empréstimos sem hipoteca (無担保ローン), com valor menor, prazo curto e juros maiores. Servem para casas baratas que o banco não aceita como garantia.
-
-**Como sei se a casa está em área de risco?**
-
-Consulte o mapa de riscos (ハザードマップ) da prefeitura: enchente e altura esperada da água, deslizamento e tsunami. O risco de enchente também é explicado na leitura do contrato (重要事項説明). [Como consultar o hazard map](https://easyhouse.homes/blog/hazard-map-antes-de-comprar)
-
-**Área de risco impede o financiamento?**
-
-Nem sempre, mas pode baixar o valor do imóvel como garantia, e há bancos que recusam casa fora da área urbanizada e em área de enchente. A área de risco também pode tirar o direito ao subsídio de casa nova.
-
-**O que é 市街化調整区域?**
-
-Área onde a prefeitura restringe construções novas. Reconstruir ou ampliar pode exigir licença, menos bancos aceitam e a revenda tende a ser mais difícil. [市街化調整区域 explicado](https://easyhouse.homes/blog/o-que-e-shigaika-chosei)
-
-**Esgoto público ou fossa: faz diferença?**
-
-Faz. Com fossa (浄化槽), o dono paga todo ano limpeza e inspeção obrigatórias. Com esgoto público, a taxa em geral vem junto com a conta de água.
-
-**Gás encanado ou gás LP?**
-
-O gás LP (botijão) costuma ser mais caro, e a casa pode vir ligada à distribuidora que instalou os equipamentos; trocar pode ter custo. A companhia de luz é de livre escolha.
-
-**É seguro comprar casa ainda em construção?**
-
-É comum no Japão. O contrato define especificações, prazo de entrega e opcionais. Antes da entrega há vistoria; aponte os defeitos por escrito.
-
-**A construtora deu desconto, mas cobrou opcionais. É normal?**
-
-Acontece: o preço cai, mas itens como ar-condicionado, cortinas, antena e garagem são cobrados à parte. Peça antes de assinar a lista escrita do que está incluso no preço.
-
-**Posso pedir o histórico de manutenção de uma casa usada?**
-
-Pode e deve: reformas, tratamento contra cupim, telhado e vazamentos. O vendedor informa os defeitos conhecidos no relatório de condições do imóvel (物件状況報告書).
-
-**A imobiliária precisa avisar se alguém morreu no imóvel?**
-
-Precisa, quando o fato pesa na decisão. Pela diretriz do Ministério da Terra (MLIT, 2021), morte natural ou acidente doméstico em geral não precisam ser informados por iniciativa da imobiliária, salvo se o corpo ficou muito tempo sem ser encontrado. Suicídio, homicídio ou morte de causa desconhecida, sim, e na compra e venda não há prazo que encerre esse dever. Se você perguntar, ela deve responder o que souber.
-
-**O vendedor tem que contar sobre enchentes, deslizamentos ou briga com vizinhos?**
-
-O corretor explica o mapa de riscos de enchente na leitura do contrato. Fatos conhecidos e relevantes (enchente passada, conflito com vizinho, morte não natural) o vendedor informa no relatório do imóvel (告知書); omitir pode gerar responsabilidade. Pergunte por escrito.
-
-**Terreno de esquina vale mais?**
-
-Em geral, sim: tem duas frentes, mais luz e acesso, e muitas prefeituras permitem construir um pouco mais nele.
-
-**O que o vendedor deixa numa casa usada?**
-
-A casa é vendida no estado em que está (現況). Ficam os itens listados na tabela de equipamentos do contrato (付帯設備表), como ar-condicionado e luminárias; o resto é negociado. A "limpeza" costuma ser só a retirada de lixo.
-
-**Como escolho pensando na escola dos filhos?**
-
-Cada endereço tem uma escola pública definida pela prefeitura (学区). Confira no site da prefeitura antes de fazer a proposta.
-
-## Proposta, negociação e sinal
-
-**Dá para negociar o preço?**
-
-Dá, pelo pedido de compra (買付証明書) com o valor proposto. O vendedor aceita, recusa ou faz contraproposta. Casas novas à venda há meses costumam ter mais margem. [O que vai escrito na proposta](https://easyhouse.homes/dicionario-imobiliario/kaitsuke-shomeisho)
-
-**Fiz proposta com desconto e perdi a casa para outro comprador. Por quê?**
-
-O pedido de compra não reserva a casa. O vendedor tende a escolher quem paga o preço cheio e quem já tem a pré-avaliação do banco. Para negociar com força, faça a pré-avaliação antes da proposta.
-
-**Quanto é o sinal (手付金)?**
-
-Normalmente de ¥100.000 a ¥300.000; alguns vendedores pedem ¥1 milhão ou 10% do preço. Quando o vendedor é imobiliária, o limite legal é 20% do preço. O sinal é pago pelo comprador com recursos próprios e abatido do preço na entrega. [手付金: como funciona o sinal](https://easyhouse.homes/dicionario-imobiliario/tetsukekin)
-
-**O sinal volta na entrega?**
-
-O sinal é parte do preço, não um depósito à parte. Quando o financiamento cobre 100% do preço, na entrega você paga o saldo (preço menos sinal) e o valor equivalente ao sinal sobra na sua conta. Se o financiamento não cobre tudo, não sobra.
-
-**Vou comprar à vista. Quanto pago no contrato?**
-
-Em geral 10% do preço como sinal no contrato e o restante na entrega, quando o registro passa para o seu nome.
-
-**Depois do contrato, o vendedor ainda pode vender para outro?**
-
-Enquanto você não tiver começado a cumprir o contrato, o vendedor pode desistir devolvendo o sinal em dobro (手付倍返し). Do mesmo jeito, o comprador pode desistir perdendo o sinal enquanto o vendedor não tiver começado a cumprir a parte dele. Depois disso, quem desiste paga a multa prevista no contrato. Na prática, a desistência do vendedor é rara.
-
-**Se o banco não aprovar o pedido oficial, perco o sinal?**
-
-Não, se o contrato tiver a cláusula de financiamento (住宅ローン特約) e a recusa vier dentro do prazo dela: o contrato é desfeito e o sinal volta. Confira na cláusula o banco, o valor e o prazo. [ローン特約: o que conferir](https://easyhouse.homes/dicionario-imobiliario/loan-tokuyaku)
-
-## Do contrato à entrega das chaves
-
-**Quais são as etapas, da proposta à entrega?**
-
-São cinco:
-
-1. Pedido de compra (買付証明書).
-2. Contrato de compra, com a leitura dos pontos importantes (重要事項説明).
-3. Pedido oficial ao banco (本審査), de 1 a 2 semanas.
-4. Contrato com o banco (金銭消費貸借契約).
-5. Liberação do dinheiro, registro e entrega (決済・引渡).
-
-[O contrato, da proposta às chaves](https://easyhouse.homes/contrato-compra-imovel-japao)
-
-**Quanto tempo leva da proposta à entrega?**
-
-Em média de 1 a 1,5 mês, nas cinco etapas acima. Casa em construção segue a data de conclusão da obra.
-
-**Quanto tempo dura a leitura do contrato?**
-
-A explicação dos pontos importantes, feita por corretor licenciado (宅建士), leva de 2 a 2,5 horas, seguida da assinatura. Pergunte tudo o que não entender; você pode pedir intérprete.
-
-**Quanto é o selo do contrato?**
-
-O imposto do selo (印紙税) do contrato de compra acima de ¥10 milhões e até ¥50 milhões é ¥10.000, pela taxa reduzida válida até 31 de março de 2027. É imposto e não é devolvido. [印紙税 explicado](https://easyhouse.homes/blog/o-que-e-inshizei)
-
-**O contrato com o banco também paga selo?**
-
-Paga, sem redução: o contrato de empréstimo (金銭消費貸借契約) acima de ¥10 milhões e até ¥50 milhões paga ¥20.000. Contrato eletrônico não paga selo.
-
-**O selo precisa ser carimbado?**
-
-Precisa. O selo (印紙) é inutilizado com carimbo ou assinatura que pegue o selo e o papel (消印); sem isso, há multa (過怠税).
-
-**Quanto custam as taxas além do preço?**
-
-Em geral de 7% a 10% do preço: comissão da imobiliária quando há intermediação (até 3% + ¥60.000 + imposto), registro e escrivão (司法書士), taxa do banco, seguro de incêndio, selo e acerto do IPTU. Muitos bancos financiam as taxas junto com a casa. [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao)
-
-**O anúncio mostra uma parcela. É isso que vou pagar?**
-
-Nem sempre. A simulação do anúncio costuma usar a menor taxa variável e só o preço da casa, sem as taxas e sem seguro. A parcela real sai da pré-avaliação. [Simular minha parcela](https://easyhouse.homes/simular)
-
-**O casal precisa ir junto em todas as etapas?**
-
-Todos os que entram no financiamento (titular, renda somada, devedor solidário) assinam pessoalmente o pedido oficial e o contrato com o banco. No contrato de compra, assinam os que vão ser donos.
-
-**Preciso registrar o carimbo (inkan)?**
-
-Sim. O carimbo registrado na prefeitura (実印) e o certificado (印鑑証明書) são exigidos no contrato com o banco e no registro. Ao mudar de cidade, o registro antigo perde a validade e é preciso registrar de novo. Estrangeiros podem registrar o nome em katakana, conforme a prefeitura. [実印 e 印鑑証明書](https://easyhouse.homes/dicionario-imobiliario/jitsuin)
-
-**Dá para registrar o inkan ou tirar o certificado sem faltar ao trabalho?**
-
-Dá. O registro pode ser feito por procurador (代理人), com procuração, mas leva alguns dias: a prefeitura envia uma carta de confirmação pelo correio. O certificado (印鑑証明書) pode ser retirado por outra pessoa que leve o cartão de registro do carimbo (印鑑登録証), sem procuração. Na konbini, só o próprio titular, com o cartão MyNumber. A maioria das prefeituras não abre no fim de semana; confira o site da sua.
-
-**Carimbo feito em máquina serve como 実印?**
-
-Serve, se atender às regras da prefeitura: tamanho, material que não deforme e nada de borracha. Um carimbo igual a muitos outros é mais fácil de copiar, então vale mandar fazer um próprio.
-
-**O carimbo deve ter o nome em romaji, katakana ou japonês?**
-
-Deve corresponder ao nome registrado no 住民票: romaji, katakana registrado ou nome de uso (通称名).
-
-**Posso incluir o ar-condicionado no financiamento?**
-
-Muitos bancos aceitam opcionais e pequenas obras com orçamento. O dinheiro liberado tem que ser usado no item declarado, com nota real. Há bancos que não aceitam ar-condicionado de loja sem contrato de obra.
-
-**Posso incluir garagem, muro ou outra obra no financiamento?**
-
-Em muitos bancos, sim, com orçamento de empresa de reforma, contrato de obra (請負契約書) e, depois, comprovante de conclusão com fotos (工事完了確認書). Alguns não aceitam prestador autônomo. Valor de obra não usado volta ao banco como pagamento antecipado.
-
-**Sobra dinheiro das taxas? Para quem vai?**
-
-Quando as taxas reais saem menores que a estimativa financiada, a diferença costuma voltar para você; nos casos recentes, entre ¥20.000 e ¥100.000. Valor liberado para obra ou opcional que não aconteceu não é sobra: volta ao banco.
-
-**Posso entrar na casa antes da entrega para medir os móveis?**
-
-Com autorização da imobiliária, sim. Antes da entrega não é permitido levar mudança nem colocar placa com o nome.
-
-**Para que serve a vistoria antes da entrega?**
-
-A construtora explica o funcionamento da casa e você aponta defeitos, como riscos, peças quebradas e acabamento. Os reparos são feitos antes da entrega ou logo depois, com data combinada; em seguida, valem as garantias.
-
-**Por que a entrega de uma casa usada pode atrasar?**
-
-Algumas compras dependem de autorizações ou correções antes da liberação do dinheiro, como regularizar o uso do imóvel na prefeitura ou cortar uma árvore que invade o terreno vizinho. Pergunte no início o que falta, para ter uma data realista.
-
-**Contrato e entrega das chaves são no mesmo dia?**
-
-Em geral não. A liberação do dinheiro e a entrega (決済・引渡) acontecem num dia, no banco, com o escrivão; a vistoria costuma ser em outra data. As chaves saem em geral no dia da liberação, mas podem atrasar se faltar instalar itens, como ar-condicionado. [決済](https://easyhouse.homes/dicionario-imobiliario/kessai) · [引渡し](https://easyhouse.homes/dicionario-imobiliario/hikiwatashi)
-
-**No dia da entrega, o dinheiro do financiamento passa pela minha conta?**
-
-Passa. O banco deposita na sua conta e transfere a quem deve receber (vendedor, imobiliária, escrivão). Algumas taxas podem ter de ser pagas em dinheiro no mesmo dia; leve o cartão do banco.
-
-**Como sei o endereço oficial da casa nova?**
-
-Copie do contrato ou da certidão de registro e confirme na prefeitura. Em terreno com mais de um número (por exemplo, a faixa de recuo), confirme qual é o principal. Se registrar errado, a prefeitura corrige (住所訂正).
-
-**Que documento recebo depois do registro?**
-
-O escrivão envia o 登記識別情報, código que substitui a antiga escritura e prova a propriedade. Guarde em local seguro e não fotografe nem compartilhe o código. [O registro do imóvel](https://easyhouse.homes/dicionario-imobiliario/toki)
-
-**A escritura voltou pelo correio. E agora?**
-
-O 登記識別情報 costuma vir por correio registrado; se ninguém retira no prazo, volta ao escrivão. Ligue para ele e combine novo envio.
-
-**Por que o extrato mostra o valor total do empréstimo e depois um débito?**
-
-O banco libera o valor aprovado; a parte não usada (por exemplo, obra cancelada) volta como pagamento antecipado, e o saldo devedor passa a ser o valor usado. A primeira parcela pode vir maior por causa dos juros dos dias corridos.
-
-## Seguros
-
-**O seguro de incêndio é obrigatório? Por quantos anos?**
-
-O banco costuma exigir o seguro de incêndio para liberar o dinheiro. Desde outubro de 2022, cada contrato de seguro vale no máximo 5 anos e depois é renovado. [火災保険 explicado](https://easyhouse.homes/blog/o-que-e-kasai-hoken)
-
-**Preciso renovar o seguro de incêndio depois de 5 anos?**
-
-Sim. O contrato do financiamento costuma exigir o seguro durante todo o prazo, e deixar vencer deixa a casa sem proteção. Confira a cláusula no contrato com o banco.
-
-**Quanto custa o seguro de incêndio?**
-
-Varia com região, estrutura da casa, coberturas e terremoto. Em planos de 5 anos de clientes recentes, foi de cerca de ¥65.000 a ¥186.000. Compare pelo menos dois orçamentos.
-
-**Qual plano escolher?**
-
-A diferença entre os planos está em água e enchente (水災), danos acidentais e roubo. Quem mora em área de enchente pelo mapa de riscos deve manter a cobertura de 水災.
-
-**Posso contratar o seguro de incêndio com outra seguradora?**
-
-Pode. O banco costuma exigir só a apólice ou o comprovante antes de liberar o dinheiro; a cotação enviada pela construtora é opcional.
-
-**O seguro precisa ser pago até o dia da entrega?**
-
-Precisa, para a cobertura começar no dia em que a casa passa a ser sua. Em geral se paga na konbini ou por transferência.
-
-**Vale contratar seguro de terremoto?**
-
-Ele só é vendido junto com o de incêndio e cobre de 30% a 50% do valor segurado no incêndio. Incêndio causado por terremoto não é coberto pelo seguro de incêndio comum, só pelo de terremoto.
-
-**Quem pode cancelar o seguro?**
-
-Só o contratante do seguro. Ao cancelar, a seguradora devolve a parte proporcional do período não usado.
-
-**O que é o 団信?**
-
-Seguro de vida do financiamento: se o titular morre ou fica com invalidez grave, a dívida é quitada. O básico já vem na taxa na maioria dos bancos. A versão com três doenças graves (câncer, AVC e infarto) custa cerca de 0,3 ponto a mais; num exemplo real, a parcela passou de cerca de ¥80.300 para ¥84.500. [団信 explicado](https://easyhouse.homes/blog/o-que-e-danshin)
-
-**Posso mudar a cobertura do 団信 depois?**
-
-Em geral, não: a cobertura extra de doenças graves só pode ser escolhida na contratação. Na versão com três doenças, o câncer costuma quitar a dívida com o diagnóstico; infarto e AVC exigem condições, como 60 dias de limitação para trabalhar.
-
-**O 団信 do Flat 35 cobre o casal?**
-
-Só na modalidade para casal (デュエット), com custo maior; no padrão, cobre só o titular. No Tokai Rokin também existe 団信 para o casal, com acréscimo na taxa.
-
-**Meu seguro de saúde particular substitui o 団信 com doenças graves?**
-
-Não. O seguro particular paga indenizações a você; o 団信 quita o saldo do financiamento. São coberturas diferentes: compare custo e o que cada um paga antes de recusar a opção.
-
-**Tenho colesterol alto ou outra doença. Preciso declarar?**
-
-Sim. A declaração de saúde (告知書) tem que ser verdadeira; omitir pode anular o seguro quando a família mais precisar. Doenças controladas muitas vezes são aceitas, e há 団信 com regras mais flexíveis (ワイド団信), com taxa maior.
-
-**Um corretor de seguros entrou em contato. É confiável?**
-
-Confirme com a Easy House o nome da seguradora e do agente antes de passar os seus dados. Você pode comparar orçamentos de mais de uma seguradora.
-
-## Impostos, dedução e subsídio
-
-**Como funciona a dedução do financiamento (住宅ローン控除)?**
-
-Desconta do imposto de renda, e de parte do imposto residencial, 0,7% do saldo devedor no fim de cada ano, até um teto que depende da casa. Vale para quem passar a morar até 31 de dezembro de 2030. São 13 anos para casa nova que atende ao padrão de eficiência energética e para usada de alta eficiência; nas demais casas usadas, 10 anos. Casa nova que não atende ao padrão energético, em regra, fica de fora. [住宅ローン控除 explicado](https://easyhouse.homes/blog/o-que-e-jutaku-loan-kojo)
-
-**Preciso fazer declaração para receber a dedução?**
-
-No primeiro ano, sim: declaração de imposto (確定申告) entre fevereiro e março do ano seguinte; quem passou a morar em 2026 declara em 2027. Do segundo ano em diante, quem é empregado recebe pelo ajuste de fim de ano da empresa (年末調整). Dá para declarar pelo e-Tax.
-
-**Que documentos levo na primeira declaração da dedução?**
-
-Contrato de compra, certidão de registro (ou o número do imóvel), 源泉徴収票, MyNumber e o saldo do financiamento. Casa com padrão de eficiência energética precisa também do certificado. Quem passou a morar a partir de 2024 com banco no sistema novo (調書方式) não precisa do comprovante de saldo: entrega ao banco o pedido de aplicação (適用申請書) e o saldo chega pela マイナポータル.
-
-**Mudar antes do fim do ano antecipa a dedução?**
-
-Antecipa. A dedução começa no ano em que você passa a morar: morando até 31 de dezembro, declara no ano seguinte; mudando em janeiro, a primeira declaração fica um ano depois. É preciso morar de fato na casa até 31 de dezembro de cada ano.
-
-**Se eu pagar parte antes, diminui o prazo ou a parcela?**
-
-Depende da opção: redução de prazo (期間短縮型) economiza mais juros; redução de parcela (返済額軽減型) alivia o mês. Escolha no app ou com o banco antes de confirmar. Se o prazo total cair abaixo de 10 anos, a dedução do imposto acaba. [繰上返済 explicado](https://easyhouse.homes/blog/o-que-e-kuriage-hensai)
-
-**Quanto é o imposto de aquisição (不動産取得税) e quando chega?**
-
-É cobrado uma vez pela província, alguns meses após o registro. A alíquota para moradia é 3% do valor venal até 31 de março de 2027. Casa nova dentro do limite de área abate ¥12 milhões do valor venal da construção (¥13 milhões se certificada de longa duração), e o terreno de moradia também tem redução; muitas vezes o imposto zera ou fica baixo. Em Aichi, imóveis registrados em geral não precisam de declaração, mas algumas reduções dependem de pedido. [不動産取得税 explicado](https://easyhouse.homes/blog/o-que-e-fudosan-shutokuzei)
-
-**Quem paga o IPTU (固定資産税) no ano da compra?**
-
-A prefeitura cobra de quem era dono em 1º de janeiro. Na compra, o comprador reembolsa o vendedor pela parte do ano a partir da entrega (清算). Do ano seguinte em diante, a cobrança vem no seu nome. [固定資産税 explicado](https://easyhouse.homes/blog/o-que-e-kotei-shisanzei)
-
-**Casa nova tem desconto no IPTU?**
-
-Tem: metade do imposto da construção por 3 anos (5 anos se certificada de longa duração), dentro do limite de área. Depois, o valor volta ao normal.
-
-**Que subsídio existe para casa nova?**
-
-O programa みらいエコ住宅2026 paga ¥1,1 milhão para casa GX e, para famílias com filhos menores de 18 anos ou casais jovens, ¥750.000 para casa certificada de longa duração (長期優良住宅) e ¥350.000 para ZEH (valores base; maiores em regiões frias). Quem pede é a construtora ou o vendedor cadastrado. O programa aceita pedidos até 31 de dezembro de 2026 ou até acabar a verba; para casa ZEH feita sob encomenda, o prazo terminou em 30 de setembro. Para 2027, confira o programa seguinte.
-
-**Casa em área de risco recebe o subsídio?**
-
-Não recebe se estiver em 市街化調整区域 e, ao mesmo tempo, em área de alerta de deslizamento (土砂災害警戒区域) ou de inundação prevista (浸水想定区域), conforme os critérios do programa. Fora da 市街化調整区域 também há casos excluídos, quando o endereço está em área de desastre designada (災害危険区域). Confira antes de contar com o valor.
-
-**Como recebo o subsídio?**
-
-A construtora faz o pedido, recebe o dinheiro e repassa a você, como desconto ou depósito. Em casos recentes, o repasse veio em até 1 mês depois do aviso de aprovação, que chega pelo correio; pela regra do programa, a empresa tem até 2 meses.
-
-**Recebi seguro-desemprego no ano. Preciso declarar?**
-
-O seguro-desemprego não é tributado e não entra na declaração. Se o imposto retido (源泉徴収票) não fechar com o ano, por exemplo após troca de emprego, a declaração (確定申告) acerta e pode devolver imposto.
-
-**Preciso vincular o MyNumber à conta do banco?**
-
-Para o financiamento, não. Registrar uma conta para receber restituições e benefícios do governo (公金受取口座) é opcional e agiliza devoluções de imposto.
-
-## Depois da entrega
-
-**Quem transfere água, luz e gás?**
-
-O comprador. Luz: escolha livre de companhia. Água: pedido à prefeitura antes da mudança. Gás: a distribuidora do imóvel (LP) ou a companhia local, com alguém em casa para a abertura. Faça tudo com uma semana de antecedência para não ficar sem água ou gás no primeiro dia.
-
-**Em casa nova, quem pede a ligação do gás? Posso trocar de empresa?**
-
-Muitas construtoras pedem a ligação; confirme data e empresa, porque alguém precisa estar em casa na abertura. Em vários loteamentos novos, o gás LP vem de uma central do bairro ligada a uma só distribuidora, e a troca costuma não ser possível. Pergunte antes de comprar.
-
-**Quero instalar uma tomada de gás para aquecedor. Preciso avisar alguém?**
-
-Precisa. A tomada de gás (ガスコンセント) é instalada pela distribuidora de gás ou por empresa autorizada; peça o orçamento a ela.
-
-**Senti cheiro de gás. O que faço?**
-
-Não acenda fogo nem mexa em interruptores ou tomadas, nem no exaustor. Abra as janelas, feche o registro do gás, saia de casa e ligue do lado de fora para o número de emergência da distribuidora.
-
-**A conta de água é mensal?**
-
-Em muitas cidades a cobrança é a cada 2 meses. A primeira conta pode assustar por somar dois meses.
-
-**Quando cancelo a internet antiga?**
-
-Contrate a nova com antecedência, pois a instalação pode levar semanas, e cancele a antiga depois da mudança. Verifique multa de cancelamento e devolução de aparelhos.
-
-**A região nova não tem internet por fibra. E agora?**
-
-Bairros novos podem demorar a receber fibra. Consulte as operadoras antes da mudança; as alternativas são internet móvel (roteador 4G/5G) ou via satélite.
-
-**Como recebo as cartas no endereço novo?**
-
-Peça o encaminhamento de correspondência nos Correios (転居届), online ou na agência; vale por 1 ano.
-
-**Com quanto tempo aviso o aluguel atual?**
-
-Em geral 1 mês antes, mas alguns contratos pedem 2 meses e cobram limpeza na saída. Confira o contrato antes de marcar a mudança.
-
-**Como devolvo o apartamento do governo (県営住宅) ao me mudar?**
-
-Pegue os formulários de saída no escritório do conjunto, avise com a antecedência que o contrato pede e agende a vistoria. A cobrança final chega depois.
-
-**Preciso mudar o endereço da carteira de motorista e do carro?**
-
-Precisa. A carteira se atualiza na delegacia ou no centro de habilitação logo após a mudança. O registro do carro muda em até 15 dias, com novo certificado de garagem (車庫証明).
-
-**Preciso de certificado de garagem (車庫証明) na casa própria?**
-
-Para registrar o carro no endereço novo, em geral sim. Na garagem da própria casa, usa-se a declaração de uso próprio (自認書) no lugar do contrato de vaga.
-
-**A casa nova vem com antena de TV?**
-
-Em geral não. É preciso instalar antena ou usar TV a cabo ou internet; peça orçamento antes da mudança.
-
-**Preciso trocar a fechadura?**
-
-Na casa usada, troque o cilindro da fechadura logo após a entrega. Na casa nova, as chaves costumam vir lacradas, e o primeiro uso da chave definitiva desativa a chave da obra.
-
-**Entupimento ou cano com defeito na casa nova: quem paga?**
-
-Defeitos na estrutura e infiltração de chuva são responsabilidade do vendedor da casa nova por 10 anos (品確法). Outros itens seguem a garantia pós-venda da construtora, com prazos no manual. Entupimento por uso é do morador.
-
-**Papel de parede descolando: tem garantia?**
-
-Acabamentos entram na garantia pós-venda da construtora, em geral de 1 a 2 anos. Fotografe e avise a construtora logo.
-
-**Preciso cumprimentar os vizinhos? E a taxa do bairro?**
-
-É costume levar um pequeno presente (pano de prato, detergente) aos vizinhos dos lados, da frente e de trás na mudança. A taxa da associação do bairro (自治会) é cobrada pelo representante local; pergunte aos vizinhos ou à prefeitura.
-
-**Chegou um questionário do governo sobre a casa ou a compra. É obrigatório responder?**
-
-Depende do nome no envelope. O censo nacional (国勢調査) e as outras pesquisas estatísticas principais (基幹統計) são de resposta obrigatória por lei (統計法). A pesquisa do Ministério da Terra sobre o preço da compra é voluntária, e pesquisas de empresas são opcionais.
-
-## Fontes
-
-Juros, impostos e subsídios mudam. Valores conferidos em 15/12/2026; confirme antes de decidir.
-
-- [住宅金融支援機構 — 【フラット35】ご利用条件](https://www.flat35.com/loan/flat35/conditions.html)
-- [国土交通省 — 住宅ローン減税](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000017.html)
-- [みらいエコ住宅2026事業 (oficial)](https://mirai-eco2026.mlit.go.jp/about/)
-- [国土交通省 — 認定長期優良住宅に対する税の特例](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000020.html)
-- [東海ろうきん — 住宅ローンの金利引下げ制度](https://tokai.rokin.or.jp/banking/loan/housing/new/incentives/)
-- [民法 (e-Gov)](https://laws.e-gov.go.jp/law/129AC0000000089)
-- [宅地建物取引業法 (e-Gov)](https://laws.e-gov.go.jp/law/327AC1000000176)
-- [印紙税法 (e-Gov)](https://laws.e-gov.go.jp/law/342AC0000000023)
-- [CIC — 信用情報](https://www.cic.co.jp/)
+## [Quem pode comprar e o que o banco analisa](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco)
+
+Documentos, pré-avaliação, tempo de emprego, idade, renda somada e o que fazer quando o banco recusa.
+
+- [Preciso ir até um escritório para comprar com a Easy House?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#preciso-ir-ate-um-escritorio-para-comprar-com-a-easy-house)
+- [Tenho nacionalidade japonesa. Muda alguma coisa?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#tenho-nacionalidade-japonesa-muda-alguma-coisa)
+- [Quais documentos preciso para a pré-avaliação?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#quais-documentos-preciso-para-a-pre-avaliacao)
+- [Qual ano do 課税証明書 o banco pede?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#qual-ano-do-課税証明書-o-banco-pede)
+- [Qual a diferença entre pré-avaliação e pedido oficial?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#qual-a-diferenca-entre-pre-avaliacao-e-pedido-oficial)
+- [Por quanto tempo vale a pré-avaliação?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#por-quanto-tempo-vale-a-pre-avaliacao)
+- [A pré-avaliação é feita para uma casa específica?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#a-pre-avaliacao-e-feita-para-uma-casa-especifica)
+- [Por que a aprovação saiu menor que a pré-avaliação?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#por-que-a-aprovacao-saiu-menor-que-a-pre-avaliacao)
+- [Mudei de emprego há pouco tempo. Consigo financiar?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#mudei-de-emprego-ha-pouco-tempo-consigo-financiar)
+- [Entrei no emprego há poucos meses. Como o banco calcula a minha renda?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#entrei-no-emprego-ha-poucos-meses-como-o-banco-calcula-a-minha-renda)
+- [Contrato por prazo determinado atrapalha?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#contrato-por-prazo-determinado-atrapalha)
+- [Sou autônomo (kojin). Consigo financiar?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#sou-autonomo-kojin-consigo-financiar)
+- [Estou de licença-maternidade. Posso financiar?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#estou-de-licenca-maternidade-posso-financiar)
+- [Até que idade posso pedir financiamento?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#ate-que-idade-posso-pedir-financiamento)
+- [Tenho mais de 50 anos. Ainda consigo?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#tenho-mais-de-50-anos-ainda-consigo)
+- [Posso somar minha renda com a do cônjuge ou do filho?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#posso-somar-minha-renda-com-a-do-conjuge-ou-do-filho)
+- [Meu filho pode ser o titular do financiamento?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#meu-filho-pode-ser-o-titular-do-financiamento)
+- [Sou fiador (保証人) de alguém. Isso pesa?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#sou-fiador-保証人-de-alguem-isso-pesa)
+- [Por que o banco liga na minha empresa?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#por-que-o-banco-liga-na-minha-empresa)
+- [O banco informa por que reprovou? Posso tentar outro?](https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco#o-banco-informa-por-que-reprovou-posso-tentar-outro)
+
+## [Bancos, juros e prazo](https://easyhouse.homes/respostas/bancos-juros-e-prazo)
+
+Flat 35 ou banco, taxa fixa ou variável, descontos, prazo máximo, financiamento em par e refinanciamento.
+
+- [Qual a diferença entre Flat 35 e banco privado?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#qual-a-diferenca-entre-flat-35-e-banco-privado)
+- [Por que a parcela do Flat 35 pode subir entre a aprovação e o contrato?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#por-que-a-parcela-do-flat-35-pode-subir-entre-a-aprovacao-e-o-contrato)
+- [A taxa é definida na aprovação?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#a-taxa-e-definida-na-aprovacao)
+- [O que acontece com a parcela se a taxa variável subir?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#o-que-acontece-com-a-parcela-se-a-taxa-variavel-subir)
+- [Por que cada banco aprova um valor diferente?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#por-que-cada-banco-aprova-um-valor-diferente)
+- [Quanto o banco cobra de taxa de financiamento?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#quanto-o-banco-cobra-de-taxa-de-financiamento)
+- [Como funciona o desconto de juros do Tokai Rokin?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#como-funciona-o-desconto-de-juros-do-tokai-rokin)
+- [Preciso receber o salário no banco do financiamento?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#preciso-receber-o-salario-no-banco-do-financiamento)
+- [O salário pode cair na conta de um familiar?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#o-salario-pode-cair-na-conta-de-um-familiar)
+- [Posso entregar o cartão do banco ao empregador para receber o salário?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#posso-entregar-o-cartao-do-banco-ao-empregador-para-receber-o-salario)
+- [Preciso me associar a alguma cooperativa?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#preciso-me-associar-a-alguma-cooperativa)
+- [Qual o prazo máximo do financiamento?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#qual-o-prazo-maximo-do-financiamento)
+- [Prazo mais longo fica mais barato?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#prazo-mais-longo-fica-mais-barato)
+- [Fazer aniversário antes do contrato muda algo?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#fazer-aniversario-antes-do-contrato-muda-algo)
+- [Como funciona o financiamento em par (ペアローン)?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#como-funciona-o-financiamento-em-par-ペアローン)
+- [O financiamento em par exige casamento?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#o-financiamento-em-par-exige-casamento)
+- [Refinanciar (借り換え) a casa compensa?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#refinanciar-借り換え-a-casa-compensa)
+- [Quem tem taxa fixa pode refinanciar?](https://easyhouse.homes/respostas/bancos-juros-e-prazo#quem-tem-taxa-fixa-pode-refinanciar)
+
+## [Dívidas, cartões e histórico de crédito](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito)
+
+Carro, celular, cartão e atraso antigo: o que entra na conta do banco e como consultar o CIC.
+
+- [Tenho financiamento de carro. Isso atrapalha?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#tenho-financiamento-de-carro-isso-atrapalha)
+- [O banco pediu o documento do financiamento do carro e eu não tenho. E agora?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#o-banco-pediu-o-documento-do-financiamento-do-carro-e-eu-nao-tenho-e-agora)
+- [Tenho empréstimo em financeira. Posso incluir no financiamento?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#tenho-emprestimo-em-financeira-posso-incluir-no-financiamento)
+- [O banco pode exigir que eu cancele cartões de crédito?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#o-banco-pode-exigir-que-eu-cancele-cartoes-de-credito)
+- [Parcelamento do celular conta como dívida?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#parcelamento-do-celular-conta-como-divida)
+- [Como consulto o meu histórico de crédito?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#como-consulto-o-meu-historico-de-credito)
+- [Tive atraso grave no passado. Ainda consigo financiar?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#tive-atraso-grave-no-passado-ainda-consigo-financiar)
+- [Por que o banco pede extratos do cartão dos últimos 6 meses?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#por-que-o-banco-pede-extratos-do-cartao-dos-ultimos-6-meses)
+- [Posso fazer outro financiamento, como o do carro, durante o processo da casa?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#posso-fazer-outro-financiamento-como-o-do-carro-durante-o-processo-da-casa)
+- [Posso usar o cartão de crédito depois da entrega da casa?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#posso-usar-o-cartao-de-credito-depois-da-entrega-da-casa)
+- [O banco oferece crédito para pequenas despesas?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#o-banco-oferece-credito-para-pequenas-despesas)
+- [Tenho apartamento financiado. Posso comprar uma casa?](https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito#tenho-apartamento-financiado-posso-comprar-uma-casa)
+
+## [Escolha do imóvel](https://easyhouse.homes/respostas/escolha-do-imovel)
+
+Terreno, casa usada antiga, área de risco, gás, esgoto e o que o vendedor precisa contar.
+
+- [Como leio os preços em japonês?](https://easyhouse.homes/respostas/escolha-do-imovel#como-leio-os-precos-em-japones)
+- [O terreno precisa ser próprio?](https://easyhouse.homes/respostas/escolha-do-imovel#o-terreno-precisa-ser-proprio)
+- [Casa usada antiga pode ser financiada? E com mais de 60 anos?](https://easyhouse.homes/respostas/escolha-do-imovel#casa-usada-antiga-pode-ser-financiada-e-com-mais-de-60-anos)
+- [Qual o tamanho mínimo para o Flat 35?](https://easyhouse.homes/respostas/escolha-do-imovel#qual-o-tamanho-minimo-para-o-flat-35)
+- [Se o banco não aceitar a casa, existe outra forma de financiar?](https://easyhouse.homes/respostas/escolha-do-imovel#se-o-banco-nao-aceitar-a-casa-existe-outra-forma-de-financiar)
+- [Como sei se a casa está em área de risco?](https://easyhouse.homes/respostas/escolha-do-imovel#como-sei-se-a-casa-esta-em-area-de-risco)
+- [Área de risco impede o financiamento?](https://easyhouse.homes/respostas/escolha-do-imovel#area-de-risco-impede-o-financiamento)
+- [O que é 市街化調整区域?](https://easyhouse.homes/respostas/escolha-do-imovel#o-que-e-市街化調整区域)
+- [Esgoto público ou fossa: faz diferença?](https://easyhouse.homes/respostas/escolha-do-imovel#esgoto-publico-ou-fossa-faz-diferenca)
+- [Gás encanado ou gás LP?](https://easyhouse.homes/respostas/escolha-do-imovel#gas-encanado-ou-gas-lp)
+- [É seguro comprar casa ainda em construção?](https://easyhouse.homes/respostas/escolha-do-imovel#e-seguro-comprar-casa-ainda-em-construcao)
+- [A construtora deu desconto, mas cobrou opcionais. É normal?](https://easyhouse.homes/respostas/escolha-do-imovel#a-construtora-deu-desconto-mas-cobrou-opcionais-e-normal)
+- [Posso pedir o histórico de manutenção de uma casa usada?](https://easyhouse.homes/respostas/escolha-do-imovel#posso-pedir-o-historico-de-manutencao-de-uma-casa-usada)
+- [A imobiliária precisa avisar se alguém morreu no imóvel?](https://easyhouse.homes/respostas/escolha-do-imovel#a-imobiliaria-precisa-avisar-se-alguem-morreu-no-imovel)
+- [O vendedor tem que contar sobre enchentes, deslizamentos ou briga com vizinhos?](https://easyhouse.homes/respostas/escolha-do-imovel#o-vendedor-tem-que-contar-sobre-enchentes-deslizamentos-ou-briga-com-vizinhos)
+- [Terreno de esquina vale mais?](https://easyhouse.homes/respostas/escolha-do-imovel#terreno-de-esquina-vale-mais)
+- [O que o vendedor deixa numa casa usada?](https://easyhouse.homes/respostas/escolha-do-imovel#o-que-o-vendedor-deixa-numa-casa-usada)
+- [Como escolho pensando na escola dos filhos?](https://easyhouse.homes/respostas/escolha-do-imovel#como-escolho-pensando-na-escola-dos-filhos)
+
+## [Proposta, negociação e sinal](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal)
+
+Como pedir desconto, quanto é o sinal e o que acontece em caso de desistência, com exemplos.
+
+- [Dá para negociar o preço?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#da-para-negociar-o-preco)
+- [Fiz proposta com desconto e perdi a casa para outro comprador. Por quê?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#fiz-proposta-com-desconto-e-perdi-a-casa-para-outro-comprador-por-que)
+- [Quanto é o sinal (手付金)?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#quanto-e-o-sinal-手付金)
+- [O sinal volta na entrega?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#o-sinal-volta-na-entrega)
+- [Vou comprar à vista. Quanto pago no contrato?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#vou-comprar-a-vista-quanto-pago-no-contrato)
+- [Depois do contrato, o vendedor ainda pode vender para outro?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#depois-do-contrato-o-vendedor-ainda-pode-vender-para-outro)
+- [Se o banco não aprovar o pedido oficial, perco o sinal?](https://easyhouse.homes/respostas/proposta-negociacao-e-sinal#se-o-banco-nao-aprovar-o-pedido-oficial-perco-o-sinal)
+
+## [Do contrato à entrega das chaves](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves)
+
+As cinco etapas, o prazo, as taxas, o carimbo registrado e o que acontece no dia da entrega.
+
+- [Quais são as etapas, da proposta à entrega?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#quais-sao-as-etapas-da-proposta-a-entrega)
+- [Quanto tempo leva da proposta à entrega?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#quanto-tempo-leva-da-proposta-a-entrega)
+- [Quanto tempo dura a leitura do contrato?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#quanto-tempo-dura-a-leitura-do-contrato)
+- [Quanto é o selo do contrato?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#quanto-e-o-selo-do-contrato)
+- [O contrato com o banco também paga selo?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#o-contrato-com-o-banco-tambem-paga-selo)
+- [O selo precisa ser carimbado?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#o-selo-precisa-ser-carimbado)
+- [Quanto custam as taxas além do preço?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#quanto-custam-as-taxas-alem-do-preco)
+- [O anúncio mostra uma parcela. É isso que vou pagar?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#o-anuncio-mostra-uma-parcela-e-isso-que-vou-pagar)
+- [O casal precisa ir junto em todas as etapas?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#o-casal-precisa-ir-junto-em-todas-as-etapas)
+- [Preciso registrar o carimbo (inkan)?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#preciso-registrar-o-carimbo-inkan)
+- [Dá para registrar o inkan ou tirar o certificado sem faltar ao trabalho?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#da-para-registrar-o-inkan-ou-tirar-o-certificado-sem-faltar-ao-trabalho)
+- [Carimbo feito em máquina serve como 実印?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#carimbo-feito-em-maquina-serve-como-実印)
+- [O carimbo deve ter o nome em romaji, katakana ou japonês?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#o-carimbo-deve-ter-o-nome-em-romaji-katakana-ou-japones)
+- [Posso incluir o ar-condicionado no financiamento?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#posso-incluir-o-ar-condicionado-no-financiamento)
+- [Posso incluir garagem, muro ou outra obra no financiamento?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#posso-incluir-garagem-muro-ou-outra-obra-no-financiamento)
+- [Sobra dinheiro das taxas? Para quem vai?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#sobra-dinheiro-das-taxas-para-quem-vai)
+- [Posso entrar na casa antes da entrega para medir os móveis?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#posso-entrar-na-casa-antes-da-entrega-para-medir-os-moveis)
+- [Para que serve a vistoria antes da entrega?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#para-que-serve-a-vistoria-antes-da-entrega)
+- [Por que a entrega de uma casa usada pode atrasar?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#por-que-a-entrega-de-uma-casa-usada-pode-atrasar)
+- [Contrato e entrega das chaves são no mesmo dia?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#contrato-e-entrega-das-chaves-sao-no-mesmo-dia)
+- [No dia da entrega, o dinheiro do financiamento passa pela minha conta?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#no-dia-da-entrega-o-dinheiro-do-financiamento-passa-pela-minha-conta)
+- [Como sei o endereço oficial da casa nova?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#como-sei-o-endereco-oficial-da-casa-nova)
+- [Que documento recebo depois do registro?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#que-documento-recebo-depois-do-registro)
+- [A escritura voltou pelo correio. E agora?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#a-escritura-voltou-pelo-correio-e-agora)
+- [Por que o extrato mostra o valor total do empréstimo e depois um débito?](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves#por-que-o-extrato-mostra-o-valor-total-do-emprestimo-e-depois-um-debito)
+
+## [Seguros](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin)
+
+O que é obrigatório, quanto custa, o que o seguro de terremoto cobre e como funciona o 団信.
+
+- [O seguro de incêndio é obrigatório? Por quantos anos?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#o-seguro-de-incendio-e-obrigatorio-por-quantos-anos)
+- [Preciso renovar o seguro de incêndio depois de 5 anos?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#preciso-renovar-o-seguro-de-incendio-depois-de-5-anos)
+- [Quanto custa o seguro de incêndio?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#quanto-custa-o-seguro-de-incendio)
+- [Qual plano escolher?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#qual-plano-escolher)
+- [Posso contratar o seguro de incêndio com outra seguradora?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#posso-contratar-o-seguro-de-incendio-com-outra-seguradora)
+- [O seguro precisa ser pago até o dia da entrega?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#o-seguro-precisa-ser-pago-ate-o-dia-da-entrega)
+- [Vale contratar seguro de terremoto?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#vale-contratar-seguro-de-terremoto)
+- [Quem pode cancelar o seguro?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#quem-pode-cancelar-o-seguro)
+- [O que é o 団信?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#o-que-e-o-団信)
+- [Posso mudar a cobertura do 団信 depois?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#posso-mudar-a-cobertura-do-団信-depois)
+- [O 団信 do Flat 35 cobre o casal?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#o-団信-do-flat-35-cobre-o-casal)
+- [Meu seguro de saúde particular substitui o 団信 com doenças graves?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#meu-seguro-de-saude-particular-substitui-o-団信-com-doencas-graves)
+- [Tenho colesterol alto ou outra doença. Preciso declarar?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#tenho-colesterol-alto-ou-outra-doenca-preciso-declarar)
+- [Um corretor de seguros entrou em contato. É confiável?](https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin#um-corretor-de-seguros-entrou-em-contato-e-confiavel)
+
+## [Impostos, dedução e subsídio](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio)
+
+Dedução de 0,7% do saldo, imposto de aquisição, IPTU, subsídio de casa nova e os prazos de cada um.
+
+- [Como funciona a dedução do financiamento (住宅ローン控除)?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#como-funciona-a-deducao-do-financiamento-住宅ローン控除)
+- [Preciso fazer declaração para receber a dedução?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#preciso-fazer-declaracao-para-receber-a-deducao)
+- [Que documentos levo na primeira declaração da dedução?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#que-documentos-levo-na-primeira-declaracao-da-deducao)
+- [Mudar antes do fim do ano antecipa a dedução?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#mudar-antes-do-fim-do-ano-antecipa-a-deducao)
+- [Se eu pagar parte antes, diminui o prazo ou a parcela?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#se-eu-pagar-parte-antes-diminui-o-prazo-ou-a-parcela)
+- [Quanto é o imposto de aquisição (不動産取得税) e quando chega?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#quanto-e-o-imposto-de-aquisicao-不動産取得税-e-quando-chega)
+- [Quem paga o IPTU (固定資産税) no ano da compra?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#quem-paga-o-iptu-固定資産税-no-ano-da-compra)
+- [Casa nova tem desconto no IPTU?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#casa-nova-tem-desconto-no-iptu)
+- [Que subsídio existe para casa nova?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#que-subsidio-existe-para-casa-nova)
+- [Casa em área de risco recebe o subsídio?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#casa-em-area-de-risco-recebe-o-subsidio)
+- [Como recebo o subsídio?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#como-recebo-o-subsidio)
+- [Recebi seguro-desemprego no ano. Preciso declarar?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#recebi-seguro-desemprego-no-ano-preciso-declarar)
+- [Preciso vincular o MyNumber à conta do banco?](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio#preciso-vincular-o-mynumber-a-conta-do-banco)
+
+## [Depois da entrega](https://easyhouse.homes/respostas/depois-da-entrega-da-casa)
+
+Água, luz, gás, internet, endereço, garagem, garantia da casa nova e a relação com os vizinhos.
+
+- [Quem transfere água, luz e gás?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#quem-transfere-agua-luz-e-gas)
+- [Em casa nova, quem pede a ligação do gás? Posso trocar de empresa?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#em-casa-nova-quem-pede-a-ligacao-do-gas-posso-trocar-de-empresa)
+- [Quero instalar uma tomada de gás para aquecedor. Preciso avisar alguém?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#quero-instalar-uma-tomada-de-gas-para-aquecedor-preciso-avisar-alguem)
+- [Senti cheiro de gás. O que faço?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#senti-cheiro-de-gas-o-que-faco)
+- [A conta de água é mensal?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#a-conta-de-agua-e-mensal)
+- [Quando cancelo a internet antiga?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#quando-cancelo-a-internet-antiga)
+- [A região nova não tem internet por fibra. E agora?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#a-regiao-nova-nao-tem-internet-por-fibra-e-agora)
+- [Como recebo as cartas no endereço novo?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#como-recebo-as-cartas-no-endereco-novo)
+- [Com quanto tempo aviso o aluguel atual?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#com-quanto-tempo-aviso-o-aluguel-atual)
+- [Como devolvo o apartamento do governo (県営住宅) ao me mudar?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#como-devolvo-o-apartamento-do-governo-県営住宅-ao-me-mudar)
+- [Preciso mudar o endereço da carteira de motorista e do carro?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-mudar-o-endereco-da-carteira-de-motorista-e-do-carro)
+- [Preciso de certificado de garagem (車庫証明) na casa própria?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-de-certificado-de-garagem-車庫証明-na-casa-propria)
+- [A casa nova vem com antena de TV?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#a-casa-nova-vem-com-antena-de-tv)
+- [Preciso trocar a fechadura?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-trocar-a-fechadura)
+- [Entupimento ou cano com defeito na casa nova: quem paga?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#entupimento-ou-cano-com-defeito-na-casa-nova-quem-paga)
+- [Papel de parede descolando: tem garantia?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#papel-de-parede-descolando-tem-garantia)
+- [Preciso cumprimentar os vizinhos? E a taxa do bairro?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-cumprimentar-os-vizinhos-e-a-taxa-do-bairro)
+- [Chegou um questionário do governo sobre a casa ou a compra. É obrigatório responder?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#chegou-um-questionario-do-governo-sobre-a-casa-ou-a-compra-e-obrigatorio-responder)
 
 Atualizado em 15/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
 
