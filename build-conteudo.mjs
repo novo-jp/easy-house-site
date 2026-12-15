@@ -176,8 +176,8 @@ ${hreflang}
 <meta property="og:description" content="${esc(descricao)}"/>
 <meta property="og:image" content="${SITE}/images/opt/consultoria-1024.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<link rel="stylesheet" href="/theme-v2.css?v=9"/>
-<link rel="stylesheet" href="/casas.css?v=13"/>
+<link rel="stylesheet" href="/theme-v2.css?v=10"/>
+<link rel="stylesheet" href="/casas.css?v=14"/>
 <style>
 .resposta {
   padding: 22px 24px; border-radius: var(--radius-lg); margin: 26px 0 8px;
@@ -246,7 +246,7 @@ ${lang === 'es' ? drawerEs : L.drawer}
 </main>
 
 ${lang === 'es' ? footEs : L.foot}
-<script src="/theme-v2.js?v=8" defer></script>
+<script src="/theme-v2.js?v=10" defer></script>
 <script src="/casas-comum.js?v=10" defer></script>
 <script src="/analytics.js" defer></script>
 </body>

@@ -73,6 +73,14 @@
       font-style: normal;
     }
 
+    /* Os dois botões do topo do site, em versão simples */
+    header { flex-wrap: wrap; justify-content: space-between; }
+    .portas { display: flex; gap: 10px; }
+    header .portas a { min-height: 46px; padding: 8px 18px; border-radius: 99px; justify-content: center; font-size: 14px; font-weight: 700; line-height: 1.2; text-align: center; border: 1.5px solid var(--blue); background: var(--blue); color: #fff; }
+    header .portas a + a { background: #fff; color: var(--dark); border-color: #B98A3E; }
+    header .portas a:focus-visible { outline: 3px solid var(--dark); outline-offset: 3px; }
+    @media (max-width: 620px) { header { padding: 16px 20px; } .portas { width: 100%; } header .portas a { flex: 1; padding-inline: 8px; } }
+
     .hero {
       background: linear-gradient(135deg, #EEF4FF, #ECFDF3);
       padding: 48px 32px 40px;
@@ -164,6 +172,10 @@
     <div class="logo-mark"><span>E</span></div>
     <span class="logo-text">EASY <em>HOUSE</em></span>
   </a>
+  <nav class="portas" aria-label="Principais páginas">
+    <a href="/comprar/imoveis">Imóveis à venda</a>
+    <a href="/simular">Simular parcela</a>
+  </nav>
 </header>
 
 <div class="hero">

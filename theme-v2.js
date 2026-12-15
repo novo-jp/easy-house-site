@@ -41,18 +41,69 @@
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 1000) closeDrawer();
+      if (window.innerWidth > 1240) closeDrawer();   // mesmo corte do CSS
     });
   }
 
   /* ---------- Barra de navegação ao rolar ---------- */
   var nav = document.getElementById('nav');
   if (nav) {
+    var raiz = document.documentElement;
+    var ultimoY = window.scrollY;
     var onScroll = function () {
-      nav.classList.toggle('scrolled', window.scrollY > 24);
+      var y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 24);
+      // No celular a linha da marca recolhe ao descer e volta ao subir; os dois
+      // botões ficam sempre. A folga de 8 px ignora o tremor do dedo.
+      if (y < 120) raiz.classList.remove('nav-recolhida');
+      else if (Math.abs(y - ultimoY) > 8) {
+        raiz.classList.toggle('nav-recolhida', y > ultimoY && !(drawer && drawer.classList.contains('open')));
+      } else return;
+      ultimoY = y;
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
+    // Quem navega por teclado precisa ver a linha recolhida quando o foco entra.
+    nav.addEventListener('focusin', function () { raiz.classList.remove('nav-recolhida'); });
+  }
+
+  /* ---------- Botões do topo: imóveis à venda e simular ---------- */
+  if (nav && nav.querySelector('.porta')) {
+    var guardar = function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) { /* modo privado */ } };
+    var ler = function (k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } };
+
+    if (!ler('eh_brilho')) { nav.classList.add('nav--brilho'); guardar('eh_brilho', '1'); }
+
+    // Contagem real do acervo. Sem número confiável (erro, coleta parada) o
+    // texto do HTML fica: "0 casas" no botão principal espantaria a pessoa.
+    var apoio = nav.querySelector('[data-acervo]');
+    var mostrarAcervo = function (n) {
+      if (apoio && Number.isInteger(n) && n >= 10) apoio.textContent = n.toLocaleString('pt-BR') + ' casas para ver';
+    };
+    var salvo = (ler('eh_acervo') || '').split('|');   // "total|quando"
+    if (salvo.length === 2 && Date.now() - Number(salvo[1]) < 6e5) mostrarAcervo(Number(salvo[0]));
+    else if (apoio && window.fetch) {
+      fetch('/api/casas?somenteTotal=1')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (!d) return;
+          mostrarAcervo(d.totalAcervo);
+          guardar('eh_acervo', d.totalAcervo + '|' + Date.now());
+        })
+        .catch(function () { /* fica o texto do HTML */ });
+    }
+
+    // Mesmo evento dos botões da /entregas, para comparar as páginas.
+    nav.addEventListener('click', function (e) {
+      var porta = e.target.closest('[data-porta]');
+      if (!porta || !navigator.sendBeacon) return;
+      var id = ler('eh_session');
+      if (!id) { id = 'S' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); guardar('eh_session', id); }
+      navigator.sendBeacon('/api/event', new Blob([JSON.stringify({
+        event: 'primary_cta_click', sessionId: id, step: location.pathname,
+        source: { landing: location.pathname }, payload: { posicao: porta.dataset.porta }
+      })], { type: 'application/json' }));
+    });
   }
 
   /* ---------- Revelação ao rolar ---------- */
