@@ -33,15 +33,15 @@
 .alu__img--planta { background: #fff; object-fit: contain !important; }
 .alu__troca {
   position: absolute; right: 10px; bottom: 10px; display: flex; gap: 4px; padding: 3px;
-  border-radius: var(--radius-pill); background: rgba(11,10,20,.82); backdrop-filter: blur(8px); border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill); background: rgba(16,32,46,.82); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.22);
 }
 .alu__dot {
   min-height: 32px; padding: 4px 11px; border-radius: var(--radius-pill); font-size: .74rem; font-weight: 700;
-  color: var(--pearl-dim); background: transparent; border: 0;
+  color: rgba(255,255,255,.82); background: transparent; border: 0;
 }
 .alu__dot[lang="ja"] { font-family: var(--font-jp); }
-.alu__dot[aria-pressed="true"] { background: var(--pearl); color: var(--ink); }
-.alu__dot:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 1px; }
+.alu__dot[aria-pressed="true"] { background: #fff; color: var(--navy); }
+.alu__dot:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
 .no-js .alu__troca { display: none; }
 
 /* ── Selo próprio ──────────────────────────────────────────── */
@@ -65,7 +65,7 @@
 /* ── Modal "o que está incluso" ─────────────────────────────── */
 .modal { position: fixed; inset: 0; z-index: 1200; display: none; align-items: center; justify-content: center; padding: 16px; }
 .modal.open { display: flex; }
-.modal__fundo { position: absolute; inset: 0; background: rgba(4,4,10,.78); backdrop-filter: blur(4px); }
+.modal__fundo { position: absolute; inset: 0; background: rgba(16,32,46,.5); backdrop-filter: blur(4px); }
 .modal__caixa {
   position: relative; width: min(560px, 100%); max-height: 88vh; overflow-y: auto;
   background: var(--ink-soft); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); padding: clamp(22px, 4vw, 32px);
@@ -91,7 +91,7 @@
 .opcao-vaga span { font-size: .88rem; color: var(--pearl-dim); line-height: 1.5; }
 .opcao-vaga b { color: var(--pearl); }
 
-.cartao-box { margin-top: 14px; padding: 15px 17px; border-radius: 12px; background: rgba(91,216,204,.09); border: 1px solid rgba(91,216,204,.3); }
+.cartao-box { margin-top: 14px; padding: 15px 17px; border-radius: 12px; background: var(--tint); border: 1px solid #D5E1F5; }
 .cartao-box strong { color: var(--teal); }
 .cartao-box p { font-size: .87rem; color: var(--pearl-dim); line-height: 1.6; }
 .cartao-box .linha { display: flex; justify-content: space-between; gap: 10px; margin-top: 8px; font-size: .92rem; color: var(--pearl); }

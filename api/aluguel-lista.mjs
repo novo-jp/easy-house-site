@@ -42,7 +42,7 @@ const Cartao = require('../lib/aluguel-cartao.js');
 const CAMINHO = '/imoveis';
 export const POR_PAGINA_LISTA = 18;
 const WHATSAPP = Cartao.WHATSAPP;
-const VERSAO = 2;   // ?v= dos arquivos desta página (aluguel.css, aluguel-busca.js, custos.js)
+const VERSAO = 3;   // ?v= dos arquivos desta página (aluguel.css, aluguel-busca.js, custos.js)
 
 const yenPt = (v) => '¥' + Number(v).toLocaleString('pt-BR');
 const diaMes = (iso) => (iso && /^\d{4}-\d{2}-\d{2}/.test(iso) ? iso.slice(8, 10) + '/' + iso.slice(5, 7) : null);

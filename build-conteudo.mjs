@@ -176,13 +176,13 @@ ${hreflang}
 <meta property="og:description" content="${esc(descricao)}"/>
 <meta property="og:image" content="${SITE}/images/opt/consultoria-1024.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<link rel="stylesheet" href="/theme-v2.css?v=8"/>
-<link rel="stylesheet" href="/casas.css?v=10"/>
+<link rel="stylesheet" href="/theme-v2.css?v=9"/>
+<link rel="stylesheet" href="/casas.css?v=13"/>
 <style>
 .resposta {
   padding: 22px 24px; border-radius: var(--radius-lg); margin: 26px 0 8px;
-  background: linear-gradient(145deg, rgba(91,216,204,.1), rgba(212,165,116,.06));
-  border: 1px solid rgba(91,216,204,.28);
+  background: linear-gradient(145deg, var(--tint), var(--tint-green));
+  border: 1px solid #D5E1F5;
 }
 .resposta p { font-size: 1.06rem; line-height: 1.65; color: var(--pearl); }
 .resposta p + p { margin-top: 12px; }

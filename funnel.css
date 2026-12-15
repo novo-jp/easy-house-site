@@ -10,12 +10,12 @@
   --navy-soft: #1E3566;
   --green: #16A34A;
   --green-dark: #128040;
-  --wa: #25D366;
+  --wa: #128040;            /* verde escuro: texto branco 5:1 (o #25D366 dava 2:1) */
   --gold: #B8860B;
 
   --ink: #16202E;
   --ink-soft: #4A5768;
-  --ink-mute: #6B7789;
+  --ink-mute: #5F6B7C;      /* 5,1:1 no fundo (o #6B7789 dava 4,3:1) */
 
   --bg: #F6F8FB;
   --surface: #FFFFFF;
@@ -95,7 +95,7 @@ a { color: var(--navy); }
   box-shadow: 0 3px 12px rgba(37,211,102,.3);
   transition: background .2s;
 }
-.fx-wa-top:hover { background: #1FBF5B; }
+.fx-wa-top:hover { background: #0E6635; }
 .fx-wa-top svg { width: 16px; height: 16px; }
 
 /* Em telas estreitas o selo de confiança cede o lugar: o botão vale mais. */
@@ -196,11 +196,11 @@ a { color: var(--navy); }
 .fx-btn:active { transform: scale(.985); }
 .fx-btn--primary { background: var(--navy); color: #fff; flex: 1; box-shadow: 0 4px 14px rgba(18,34,74,.22); }
 .fx-btn--primary:hover { background: var(--navy-soft); }
-.fx-btn--primary:disabled { background: var(--line-strong); color: #fff; box-shadow: none; cursor: not-allowed; }
-.fx-btn--green { background: var(--green); color: #fff; flex: 1; box-shadow: 0 4px 14px rgba(22,163,74,.24); }
-.fx-btn--green:hover { background: var(--green-dark); }
+.fx-btn--primary:disabled { background: var(--line-strong); color: #4A5768; box-shadow: none; cursor: not-allowed; }
+.fx-btn--green { background: var(--green-dark); color: #fff; flex: 1; box-shadow: 0 4px 14px rgba(18,128,64,.24); }
+.fx-btn--green:hover { background: #0E6635; }
 .fx-btn--wa { background: var(--wa); color: #fff; }
-.fx-btn--wa:hover { background: #1FBF5B; }
+.fx-btn--wa:hover { background: #0E6635; }
 .fx-btn--ghost { background: var(--surface); color: var(--navy); border: 2px solid var(--line); }
 .fx-btn--ghost:hover { border-color: var(--line-strong); }
 .fx-btn--back {
@@ -209,7 +209,7 @@ a { color: var(--navy); }
 }
 .fx-btn--block { width: 100%; }
 .fx-btn svg { width: 18px; height: 18px; }
-.fx-btn--wa { box-shadow: 0 4px 14px rgba(37,211,102,.28); }
+.fx-btn--wa { box-shadow: 0 4px 14px rgba(18,128,64,.28); }
 .fx-btn--wa svg { width: 21px; height: 21px; }
 
 /* Separador "ou" entre dois caminhos de ação */
