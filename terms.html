@@ -15,12 +15,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Amaranth:wght@400;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     :root {
-      --dark:    #3C3A32;
-      --gold:    #8D8269;
-      --blue:    #2E7C96;
-      --cream:   #F7F4EF;
+      --dark:    #12224A;
+      --gold:    #067647;
+      --blue:    #1E3566;
+      --cream:   #F6F8FB;
       --white:   #FFFFFF;
-      --border:  #E0DAD0;
+      --border:  #E2E8F0;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,13 +28,14 @@
     body {
       font-family: 'Raleway', sans-serif;
       background: var(--cream);
-      color: var(--dark);
+      color: #16202E;
       line-height: 1.8;
     }
 
     /* ── HEADER ── */
     header {
-      background: var(--dark);
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
       padding: 20px 32px;
       display: flex;
       align-items: center;
@@ -64,7 +65,7 @@
     }
     .logo-text {
       font-family: 'Amaranth', sans-serif;
-      color: var(--white);
+      color: var(--dark);
       font-size: 20px;
       letter-spacing: 0.05em;
     }
@@ -75,21 +76,21 @@
 
     /* ── HERO BAND ── */
     .hero {
-      background: var(--blue);
+      background: linear-gradient(135deg, #EEF4FF, #ECFDF3);
       padding: 48px 32px 40px;
       text-align: center;
     }
     .hero h1 {
       font-family: 'Amaranth', sans-serif;
       font-size: clamp(24px, 5vw, 38px);
-      color: var(--white);
+      color: var(--dark);
       letter-spacing: 0.02em;
       margin-bottom: 10px;
     }
     .hero p {
-      color: rgba(255,255,255,0.75);
+      color: #4A5768;
       font-size: 14px;
-      font-weight: 300;
+      font-weight: 400;
     }
 
     /* ── CONTENT ── */
@@ -141,7 +142,7 @@
     }
     section p, section li {
       font-size: 15px;
-      color: #4a4740;
+      color: #4A5768;
       margin-bottom: 12px;
     }
     section ul, section ol {
@@ -153,8 +154,9 @@
 
     /* ── FOOTER ── */
     footer {
-      background: var(--dark);
-      color: rgba(255,255,255,0.5);
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      color: #5F6B7C;
       text-align: center;
       padding: 28px 20px;
       font-size: 13px;

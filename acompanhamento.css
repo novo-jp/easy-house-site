@@ -79,7 +79,7 @@ h3 { font-size: 1.12rem; }
 /* sobretítulo da /entregas: traço curto + caixa alta em verde-petróleo */
 .sobre {
   display: inline-flex; align-items: center; gap: 10px;
-  color: var(--teal); font-size: .74rem; letter-spacing: .16em;
+  color: var(--teal-escuro); font-size: .74rem; letter-spacing: .16em;   /* --teal dava 4,4:1 em texto tão pequeno */
   text-transform: uppercase; font-weight: 600; margin: 0;
 }
 .sobre::before { content: ''; width: 22px; height: 1px; background: var(--latao); }
