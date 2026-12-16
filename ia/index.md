@@ -35,6 +35,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 ## Perguntas reais de clientes (compra e financiamento)
 
 - [Perguntas reais sobre comprar e financiar casa no Japão](https://easyhouse.homes/ia/respostas.md) — página: https://easyhouse.homes/respostas
+- [Aluguel de ¥90.000: quanto de casa dá para comprar?](https://easyhouse.homes/ia/respostas/aluguel-90-mil-quanto-de-casa-comprar.md) — página: https://easyhouse.homes/respostas/aluguel-90-mil-quanto-de-casa-comprar
 - [Tenho dívidas no cartão: consigo financiar uma casa?](https://easyhouse.homes/ia/respostas/dividas-no-cartao-financiamento-casa.md) — página: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa
 - [Até que idade dá para financiar uma casa no Japão?](https://easyhouse.homes/ia/respostas/idade-limite-financiamento-casa.md) — página: https://easyhouse.homes/respostas/idade-limite-financiamento-casa
 - [Nome sujo no cartão: quanto tempo até financiar casa](https://easyhouse.homes/ia/respostas/nome-sujo-cartao-quanto-tempo-financiamento.md) — página: https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento

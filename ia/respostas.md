@@ -1,5 +1,5 @@
 > Versão em texto da página https://easyhouse.homes/respostas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-15.
+> Atualizado em 2026-12-16.
 
 # Perguntas reais sobre comprar e financiar casa no Japão
 
@@ -9,6 +9,7 @@ Escolha o assunto ou busque uma palavra: cada pergunta abre já na resposta.
 
 ## Respostas completas
 
+- [Pago ¥90.000 de aluguel: quanto de casa consigo comprar?](https://easyhouse.homes/respostas/aluguel-90-mil-quanto-de-casa-comprar) (16/12/2026) — Uma parcela de ¥90.000 aponta uma faixa de preço, mas o valor financiado depende das suas outras parcelas e da análise do banco.
 - [Meu nome ficou sujo por atraso no cartão: quanto tempo até financiar?](https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento) (15/12/2026) — Não há prazo único: depende do que ficou registrado no seu histórico de crédito e do critério de cada banco.
 - [Tenho dívidas no cartão: consigo financiar uma casa no Japão?](https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa) (14/12/2026) — Dívida não impede sozinha: ela entra na conta da renda e reduz o valor da casa. Atraso registrado pesa mais.
 - [Até que idade dá para fazer financiamento de casa no Japão?](https://easyhouse.homes/respostas/idade-limite-financiamento-casa) (14/12/2026) — O limite mais comum é quitar até os 80 anos: quanto mais tarde o pedido, menor o prazo e maior a parcela.
@@ -204,7 +205,7 @@ Dedução de 0,7% do saldo, imposto de aquisição, IPTU, subsídio de casa nova
 - [Preciso cumprimentar os vizinhos? E a taxa do bairro?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-cumprimentar-os-vizinhos-e-a-taxa-do-bairro)
 - [Chegou um questionário do governo sobre a casa ou a compra. É obrigatório responder?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#chegou-um-questionario-do-governo-sobre-a-casa-ou-a-compra-e-obrigatorio-responder)
 
-Atualizado em 15/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 16/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 
