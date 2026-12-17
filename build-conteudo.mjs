@@ -308,7 +308,7 @@ const juntar = (itens, e) => (itens.length > 1 ? `${itens.slice(0, -1).join(', '
 function paginaQuantoCusta(casas) {
   const D = dadosQuantoCusta(casas);
   const T = porTamanho(casas);
-  const reais = (v) => `R$ ${(Math.round(v * CAMBIO.reaisPorIene / 1000) * 1000).toLocaleString('pt-BR')}`;
+  const reais = (v) => `R$&nbsp;${(Math.round(v * CAMBIO.reaisPorIene / 1000) * 1000).toLocaleString('pt-BR')}`;
   const provs = juntar(D.provincias, 'e');
   const p = casas.map((c) => c.preco).filter(Boolean).sort((a, b) => a - b);
   const q = (n) => p[Math.floor(p.length * n)];
@@ -595,7 +595,7 @@ const pct = (taxa) => `${String(Number((taxa * 100).toFixed(2))).replace('.', ',
 function paginaQuantoCustaEs(casas) {
   const D = dadosQuantoCusta(casas);
   const T = porTamanho(casas);
-  const dolares = (v) => `US$ ${(Math.round(v / CAMBIO.ienesPorDolar / 1000) * 1000).toLocaleString('en-US')}`;
+  const dolares = (v) => `US$&nbsp;${(Math.round(v / CAMBIO.ienesPorDolar / 1000) * 1000).toLocaleString('en-US')}`;
   const provs = juntar(D.provincias, 'y');
   return pagina({
     lang: 'es',

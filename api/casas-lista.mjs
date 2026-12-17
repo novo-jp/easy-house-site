@@ -422,10 +422,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
     </form>
   </div>
 
-  <!-- Casas por cidade: links de verdade para /casas-a-venda/<cidade>.
-       O sitemap sozinho não basta — página que ninguém linka é página órfã, e
-       o Google trata como tal. Os filtros acima são noindex de propósito
-       (navegação facetada); estes são páginas com texto próprio. -->
+${'' /* Links de verdade para /casas-a-venda/<cidade>: só o sitemap deixaria essas páginas órfãs. Os filtros acima ficam fora do índice de propósito (navegação facetada). */}
   <section class="section section--narrow busca-editorial" aria-labelledby="cidades-t">
     <h2 class="h-section" id="cidades-t">Casas por cidade</h2>
     <p class="lead">Cada cidade tem uma página com os preços, as plantas e as estações do acervo de hoje.</p>
