@@ -17,6 +17,7 @@ import { carregarCasas, financingConfig, casasConfig } from './lib/casas-fonte.m
 import { formatarYen } from './lib/casas.mjs';
 import { navEs, drawerEs, footEs } from './lib/layout-es.mjs';
 import { trechosVetados } from './lib/tema-excluido.mjs';
+import { ehNova } from './lib/casas-cidade.mjs';
 
 if (existsSync('.env.local')) {
   for (const linha of readFileSync('.env.local', 'utf8').split('\n')) {
@@ -257,6 +258,25 @@ ${lang === 'es' ? footEs : L.foot}
    1. Quanto custa comprar uma casa no Japão
    ═══════════════════════════════════════════════════════════════ */
 
+/* "Quanto custa uma casa no Japão em reais" (e "en dólares") está entre as
+   buscas mais sugeridas pelo Google. Cotação de venda do fechamento PTAX do
+   Banco Central do Brasil; a página mostra a data. Atualizar os três campos
+   juntos ao rodar este gerador. */
+const CAMBIO = { data: '16/12/2026', reaisPorIene: 0.03559, ienesPorDolar: 162.14 };
+
+/** Preço mediano por tamanho (número de quartos da planta) e por estado. */
+function porTamanho(casas) {
+  const quartos = (c) => Number(String(c.planta || '').match(/^\d/)?.[0]) || null;
+  const grupo = (f) => {
+    const v = casas.filter((c) => c.preco > 0 && f(c)).map((c) => c.preco).sort((a, b) => a - b);
+    return { total: v.length, mediana: v.length ? v[Math.floor(v.length / 2)] : null };
+  };
+  return {
+    ate3: grupo((c) => quartos(c) && quartos(c) <= 3), de4: grupo((c) => quartos(c) === 4), de5: grupo((c) => quartos(c) >= 5),
+    nova: grupo(ehNova), usada: grupo((c) => !ehNova(c)),
+  };
+}
+
 /** Os números de "quanto custa", calculados uma vez para as duas línguas. */
 function dadosQuantoCusta(casas) {
   const p = casas.map((c) => c.preco).filter(Boolean).sort((a, b) => a - b);
@@ -287,6 +307,8 @@ const juntar = (itens, e) => (itens.length > 1 ? `${itens.slice(0, -1).join(', '
 
 function paginaQuantoCusta(casas) {
   const D = dadosQuantoCusta(casas);
+  const T = porTamanho(casas);
+  const reais = (v) => `R$ ${(Math.round(v * CAMBIO.reaisPorIene / 1000) * 1000).toLocaleString('pt-BR')}`;
   const provs = juntar(D.provincias, 'e');
   const p = casas.map((c) => c.preco).filter(Boolean).sort((a, b) => a - b);
   const q = (n) => p[Math.floor(p.length * n)];
@@ -308,7 +330,7 @@ function paginaQuantoCusta(casas) {
   return pagina({
     slug: 'quanto-custa-casa-japao',
     titulo: 'Quanto custa comprar uma casa no Japão em 2026 | Easy House',
-    descricao: `Preços reais de ${casas.length} casas à venda em ${provs}: mediana de ${yen(mediana)}, com custos de aquisição e parcela estimada. Dados de imóveis disponíveis hoje, em português.`,
+    descricao: `Preços reais de ${casas.length} casas à venda em ${provs}: mediana de ${yen(mediana)}, em ienes e em reais, com custos da compra e parcela estimada.`,
     h1: 'Quanto custa comprar uma casa no Japão',
     resposta: `<p>Entre as <strong>${casas.length} casas que a Easy House tem disponíveis hoje</strong> em ${cidades} cidades de ${provs}, o preço mediano é de <strong>${yen(mediana)}</strong>. Metade custa menos que isso.</p>
       <p>A faixa vai de <strong>${yen(p[0])}</strong> a <strong>${yen(p[p.length - 1])}</strong>. Além do preço do imóvel, some cerca de <strong>${Math.round(taxaAquisicao * 100)}%</strong> em custos de aquisição — impostos de registro, escritura e taxas.</p>`,
@@ -326,6 +348,18 @@ function paginaQuantoCusta(casas) {
   <tfoot><tr><td>Total</td><td>${casas.length}</td></tr></tfoot>
 </table>
 <p class="nota-fonte">Fonte: acervo da Easy House, atualizado semanalmente. <a href="/comprar/imoveis" style="color:var(--teal)">Ver as casas disponíveis</a>.</p>
+
+<h2>Quanto custa uma casa pequena, média ou grande no Japão</h2>
+<p>O preço mediano divide a lista ao meio: metade das casas custa menos, metade custa mais. Em reais, pela cotação do Banco Central de ${CAMBIO.data}:</p>
+<table class="tabela-dados">
+  <thead><tr><th>Casa</th><th>Preço mediano</th><th>Em reais</th></tr></thead>
+  <tbody>
+    ${[['Até 3 quartos', T.ate3], ['4 quartos', T.de4], ['5 quartos ou mais', T.de5], ['Casa nova', T.nova], ['Casa usada', T.usada]].filter(([, g]) => g.total >= 5)
+      .map(([n, g]) => `<tr><td>${n} <span class="nota-fonte">(${g.total} casas)</span></td><td>${yen(g.mediana)}</td><td>${reais(g.mediana)}</td></tr>`).join('\n    ')}
+  </tbody>
+</table>
+<p class="nota-fonte">¥100 = R$ ${(CAMBIO.reaisPorIene * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} em ${CAMBIO.data} (PTAX, Banco Central do Brasil). O câmbio muda todo dia: use os valores em reais só como referência.</p>
+<p>O número de quartos não decide o preço sozinho: a localização e o tamanho do terreno pesam junto.</p>
 
 <h3>O que se recebe por esse preço</h3>
 <p>A casa mediana desse acervo tem <strong>${med(areas)} m² construídos</strong> e <strong>${med(terrenos)} m² de terreno</strong> — medidas bem acima do que o mesmo valor compra em uma capital brasileira. ${novas} das ${casas.length} são construção nova ou de até dois anos.</p>
@@ -346,7 +380,7 @@ function paginaQuantoCusta(casas) {
 <p>Esse número é indicativo. A parcela real depende do banco, da entrada, do prazo aprovado e da análise do seu perfil — e a Easy House não é instituição financeira, então não aprova crédito. Para uma estimativa com os seus dados, use o <a href="/simular" style="color:var(--teal)">simulador gratuito</a>.</p>
 
 <h2>Casa usada custa menos?</h2>
-<p>Nem sempre. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.</p>
+<p>${T.usada.mediana < T.nova.mediana ? `Na lista de hoje, em geral sim: o preço mediano das usadas é ${yen(T.usada.mediana)}, contra ${yen(T.nova.mediana)} das novas. Mas não é regra.` : 'Nem sempre.'} No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.</p>
 <p>No acervo atual há casas reformadas e prontas para morar em toda a faixa de preço. O que muda entre elas costuma ser localização e tamanho do terreno, não a idade isolada.</p>`,
     faq: [
       ['Estrangeiro pode comprar imóvel no Japão?',
@@ -560,12 +594,14 @@ const pct = (taxa) => `${String(Number((taxa * 100).toFixed(2))).replace('.', ',
 
 function paginaQuantoCustaEs(casas) {
   const D = dadosQuantoCusta(casas);
+  const T = porTamanho(casas);
+  const dolares = (v) => `US$ ${(Math.round(v / CAMBIO.ienesPorDolar / 1000) * 1000).toLocaleString('en-US')}`;
   const provs = juntar(D.provincias, 'y');
   return pagina({
     lang: 'es',
     slug: 'es/gastos-comprar-vivienda',
     titulo: 'Cuánto cuesta comprar una casa en Japón en 2026 | Easy House',
-    descricao: `Precios reales de ${casas.length} casas en venta en ${provs}: mediana de ${yen(D.mediana)}, con gastos de compra y cuota estimada. Datos de viviendas disponibles hoy.`,
+    descricao: `Precios reales de ${casas.length} casas en venta en ${provs}: mediana de ${yen(D.mediana)}, en yenes y en dólares, con gastos de compra y cuota estimada.`,
     h1: 'Cuánto cuesta comprar una casa en Japón',
     resposta: `<p>Entre las <strong>${casas.length} casas que Easy House tiene disponibles hoy</strong> en ${D.cidades} ciudades de ${provs}, el precio mediano es de <strong>${yen(D.mediana)}</strong>. La mitad cuesta menos que eso.</p>
       <p>El rango va de <strong>${yen(D.min)}</strong> a <strong>${yen(D.max)}</strong>. Además del precio de la vivienda, suma alrededor de <strong>${Math.round(D.taxaAquisicao * 100)}%</strong> en gastos de compra: impuestos de registro, escritura y comisiones.</p>`,
@@ -583,6 +619,18 @@ function paginaQuantoCustaEs(casas) {
   <tfoot><tr><td>Total</td><td>${casas.length}</td></tr></tfoot>
 </table>
 <p class="nota-fonte">Fuente: inventario de Easy House, actualizado cada semana. <a href="/es/casas-en-venta" style="color:var(--teal)">Ver las casas por ciudad</a>.</p>
+
+<h2>Cuánto cuesta una casa pequeña, mediana o grande en Japón</h2>
+<p>El precio mediano divide la lista por la mitad: la mitad de las casas cuesta menos y la otra mitad, más. En dólares, con la cotización del ${CAMBIO.data}:</p>
+<table class="tabela-dados">
+  <thead><tr><th>Casa</th><th>Precio mediano</th><th>En dólares</th></tr></thead>
+  <tbody>
+    ${[['Hasta 3 dormitorios', T.ate3], ['4 dormitorios', T.de4], ['5 dormitorios o más', T.de5], ['Casa nueva', T.nova], ['Casa usada', T.usada]].filter(([, g]) => g.total >= 5)
+      .map(([n, g]) => `<tr><td>${n} <span class="nota-fonte">(${g.total} casas)</span></td><td>${yen(g.mediana)}</td><td>${dolares(g.mediana)}</td></tr>`).join('\n    ')}
+  </tbody>
+</table>
+<p class="nota-fonte">US$1 = ¥${CAMBIO.ienesPorDolar.toFixed(2)} el ${CAMBIO.data} (PTAX, Banco Central de Brasil). El cambio varía todos los días: usa los valores en dólares solo como referencia.</p>
+<p>La cantidad de dormitorios no decide el precio por sí sola: la ubicación y el tamaño del terreno también pesan.</p>
 
 <h3>Qué se recibe por ese precio</h3>
 <p>La casa mediana de este inventario tiene <strong>${D.areaMed} m² construidos</strong> y <strong>${D.terrenoMed} m² de terreno</strong>. ${D.novas} de las ${casas.length} son de construcción nueva o de hasta dos años.</p>
@@ -603,7 +651,7 @@ function paginaQuantoCustaEs(casas) {
 <p>Ese número es indicativo. La cuota real depende del banco, del pago inicial, del plazo aprobado y del análisis de tu perfil, y Easy House no es una institución financiera: no aprueba créditos. Para una estimación con tus datos, usa el <a href="/simular-es" style="color:var(--teal)">simulador gratuito</a>.</p>
 
 <h2>¿Una casa usada cuesta menos?</h2>
-<p>No siempre. En el mercado japonés, el valor de la construcción se deprecia rápido —contablemente, una casa de madera se considera sin valor alrededor de los 22 años—, pero el terreno mantiene su valor. Por eso una casa antigua en un barrio valorizado puede costar más que una nueva en una zona lejana.</p>
+<p>${T.usada.mediana < T.nova.mediana ? `En la lista de hoy, en general sí: el precio mediano de las usadas es ${yen(T.usada.mediana)}, frente a ${yen(T.nova.mediana)} de las nuevas. Pero no es una regla.` : 'No siempre.'} En el mercado japonés, el valor de la construcción se deprecia rápido —contablemente, una casa de madera se considera sin valor alrededor de los 22 años—, pero el terreno mantiene su valor. Por eso una casa antigua en un barrio valorizado puede costar más que una nueva en una zona lejana.</p>
 <p>En el inventario actual hay <a href="/es/casas-nuevas" style="color:var(--teal)">casas nuevas</a> y <a href="/es/casas-usadas" style="color:var(--teal)">usadas</a> en todo el rango de precios. Lo que cambia entre ellas suele ser la ubicación y el tamaño del terreno, no solo la antigüedad.</p>`,
     faq: [
       ['¿Un extranjero puede comprar una vivienda en Japón?',

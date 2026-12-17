@@ -11,8 +11,8 @@ Tudo em português, com o termo japonês ao lado — é ele que aparece nos docu
 
 O mapa da compra inteira e quanto ela custa além do preço da casa.
 
-- [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao) (Guia) — Estrangeiro pode comprar casa no Japão. Veja as 7 etapas, do imóvel às chaves, o que muda no financiamento e os custos além do preço — em português.
-- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 889 casas à venda em Aichi e Mie: mediana de ¥28,900,000, com custos de aquisição e parcela estimada. Dados de imóveis disponíveis hoje, em português.
+- [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao) (Guia) — Brasileiro pode comprar casa no Japão? Pode. Veja as 7 etapas, do imóvel às chaves, se vale a pena, o financiamento e os custos além do preço.
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
 - [Simulador de financiamento](https://easyhouse.homes/simular) (Ferramenta) — Em um minuto, a faixa de imóvel compatível com a parcela que cabe no seu mês. Não pede documento.
 - [Dúvidas frequentes](https://easyhouse.homes/duvidas) (Dúvidas) — Respostas curtas sobre compra, financiamento, contrato, custos e o que vem depois das chaves.
 
@@ -63,7 +63,7 @@ Da proposta ao registro: cada documento que você vai assinar e o que ele muda.
 
 Comissão, impostos e o que muda quando a casa é sua.
 
-- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 889 casas à venda em Aichi e Mie: mediana de ¥28,900,000, com custos de aquisição e parcela estimada. Dados de imóveis disponíveis hoje, em português.
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
 - [仲介手数料: comissão de intermediação](https://easyhouse.homes/dicionario-imobiliario/chukai-tesuryo) (Dicionário) — A comissão paga à imobiliária quando a compra se conclui. A lei fixa o teto por faixas de preço.
 - [司法書士: profissional de registro (escrivão judicial)](https://easyhouse.homes/dicionario-imobiliario/shihoshoshi) (Dicionário) — O profissional habilitado que cuida do registro da transferência e da hipoteca no dia do pagamento.
 - [実印: carimbo registrado](https://easyhouse.homes/dicionario-imobiliario/jitsuin) (Dicionário) — O carimbo registrado na prefeitura e a sua certidão, exigidos no financiamento e no registro.

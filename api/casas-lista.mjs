@@ -193,7 +193,7 @@ export function textoSobreACompra(todas) {
   return `
   <section class="section section--narrow busca-editorial sobre-compra" aria-labelledby="sobre-compra-t">
     <h2 class="h-section" id="sobre-compra-t">Casas à venda no Japão, com atendimento em português</h2>
-    <p class="lead">A Easy House ajuda brasileiros, latinos e outros estrangeiros a comprar a casa própria no Japão. Atendemos em português, espanhol, inglês e japonês, da escolha do imóvel até a entrega das chaves.</p>
+    <p class="lead">A Easy House é uma imobiliária no Japão que ajuda brasileiros, latinos e outros estrangeiros a comprar a casa própria. Atendemos em português, espanhol, inglês e japonês, da escolha do imóvel até a entrega das chaves.</p>
     <div class="sobre-compra__grade">
       <div>
         <h3>Cidades onde temos casas</h3>
@@ -230,7 +230,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
   const provTexto = provincias.length > 1 ? provincias.slice(0, -1).join(', ') + ' e ' + provincias.at(-1) : (provincias[0] || 'Japão');
   const temFiltro = filtrosAtivos(f).length > 0 || pedido.pagina > 1 || ordem !== ORDEM_PADRAO;
 
-  const titulo = `Casas à venda em ${provTexto} | ${r.totalAcervo} imóveis em português | EASY HOUSE`;
+  const titulo = `Casas à venda no Japão: ${r.totalAcervo} imóveis em ${provTexto} | Easy House`;
   const descricao = `${r.totalAcervo} casas à venda em ${provTexto}, com preço, planta e parcela estimada. Atendimento em português e ajuda com o financiamento para estrangeiros.`;
 
   // cidades agrupadas por província, com contagem para os filtros atuais

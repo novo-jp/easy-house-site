@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/guia-comprar-casa-japon, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # Cómo comprar casa en Japón siendo extranjero
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Un extranjero puede comprar casa en Japón.** Ser dueño de una vivienda no depende del tipo de visa. Lo que cambia de persona a persona es el **financiamiento**, y por ahí empieza la mayoría de las compras.
 
@@ -34,6 +34,20 @@ En Flat 35 el orden cambia: el análisis del banco va antes de la compraventa, y
 ## El precio no es el costo total
 
 Además del precio de la casa entran impuestos de adquisición, registro, escribano (司法書士), seguro contra incendio y, cuando corresponde, comisión de intermediación. Mira la cuenta completa en [cuánto cuesta comprar una casa en Japón](https://easyhouse.homes/es/gastos-comprar-vivienda).
+
+## Requisitos para comprar casa en Japón
+
+Para **comprar** no se exige una nacionalidad ni una visa específica. Para **financiar**, el banco revisa tu empleo, tus ingresos declarados y tus deudas, y pide papeles en cada etapa: mira la [lista de documentos](https://easyhouse.homes/es/documentos-hipoteca).
+
+## ¿Conviene comprar casa en Japón?
+
+Depende de cuánto tiempo piensas quedarte y de cuánto pagas hoy de alquiler. Tres cuentas ayudan a decidir:
+
+- **Cuota o alquiler:** compara el total por mes. A la cuota se suman el impuesto anual de la vivienda (固定資産税), el seguro de la casa y el mantenimiento.
+- **Tiempo en la casa:** los gastos de compra se pagan una vez, al comienzo. Cuantos más años vives en ella, más se reparten.
+- **Reventa:** la construcción pierde valor con los años y el terreno suele conservarlo más. Quien vende pronto puede recibir menos de lo que pagó.
+
+El [simulador](https://easyhouse.homes/simular-es) muestra la cuota estimada para compararla con tu alquiler.
 
 ## Dónde buscar
 

@@ -1,11 +1,11 @@
 > Versão em texto da página https://easyhouse.homes/guia-comprar-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Como comprar casa no Japão sendo estrangeiro
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
-**Estrangeiro pode comprar casa no Japão.** Ser dono de imóvel não depende do tipo de visto. O que muda de pessoa para pessoa é o **financiamento** — e é por ele que a maioria das compras começa.
+**Brasileiro pode comprar casa no Japão, assim como qualquer estrangeiro.** Ser dono de imóvel não depende do tipo de visto. O que muda de pessoa para pessoa é o **financiamento** — e é por ele que a maioria das compras começa.
 
 ## Antes de procurar casa: descubra quanto pode pagar
 
@@ -34,6 +34,16 @@ No Flat 35 a ordem muda: a análise do banco vem antes da compra e venda, e a vi
 ## O preço não é o custo total
 
 Além do preço da casa entram impostos de aquisição, registro, escrivão (司法書士), seguro contra incêndio e, quando houver, corretagem. Veja a conta completa em [quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao).
+
+## Comprar casa no Japão vale a pena?
+
+Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Três contas ajudam a decidir:
+
+- **Parcela ou aluguel:** compare o total por mês. À parcela somam-se o imposto anual do imóvel (固定資産税, o "IPTU" do Japão), o seguro da casa e a manutenção.
+- **Tempo na casa:** os custos da compra são pagos uma vez, no começo. Quanto mais anos você mora nela, mais eles se diluem.
+- **Revenda:** a construção perde valor com os anos, e o terreno costuma segurar mais. Quem vende cedo pode receber menos do que pagou.
+
+O [simulador](https://easyhouse.homes/simular) mostra a parcela estimada para comparar com o seu aluguel.
 
 ## Onde procurar
 

@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/financiamento-autonomo, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Autônomo (個人事業主) pode financiar casa no Japão?
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 **Resposta curta:** pode pedir. A diferença está em como o banco lê a sua renda: ele não olha o quanto você fatura, e sim o quanto você **declara de renda** no imposto.
 

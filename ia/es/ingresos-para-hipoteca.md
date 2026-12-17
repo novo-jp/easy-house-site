@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/ingresos-para-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # ¿Cuánto necesito ganar para una hipoteca en Japón?
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Respuesta corta:** no existe un ingreso mínimo que valga para todos los bancos. Lo que existe es una regla de **cuánto de tu ingreso puede ir a cuotas**, y cuenta todas las cuotas, no solo la de la casa.
 

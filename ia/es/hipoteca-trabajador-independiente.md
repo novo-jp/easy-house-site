@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/hipoteca-trabajador-independiente, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # ¿Un trabajador independiente (個人事業主) puede tener hipoteca en Japón?
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Respuesta corta:** puede solicitarla. La diferencia está en cómo el banco lee tus ingresos: no mira cuánto facturas, sino cuánto **declaras como ingreso** en el impuesto.
 

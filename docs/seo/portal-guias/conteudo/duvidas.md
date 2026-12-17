@@ -5,7 +5,7 @@ slug: duvidas
 contentType: hub
 title: Dúvidas sobre comprar casa no Japão
 publishedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-17
 status: publicado
 sourceFiles:
   - FAQs das páginas aprovadas em 31/10/2026 (quanto custa, financiamento, guias)
@@ -14,7 +14,7 @@ sourceFiles:
 ---
 ## Comprar
 
-### Estrangeiro pode comprar casa no Japão?
+### Brasileiro ou outro estrangeiro pode comprar casa no Japão?
 Sim. Não existe restrição de nacionalidade nem exigência de visto específico para **comprar** um imóvel no Japão — o registro de propriedade é aberto a estrangeiros. O que varia de pessoa para pessoa é o financiamento, quando a compra depende dele. [Como comprar casa no Japão sendo estrangeiro](/guia-comprar-casa-japao)
 
 ### Quanto tempo leva para comprar uma casa?
@@ -22,6 +22,12 @@ O que mais varia é a busca: há quem encontre a casa na primeira semana e quem 
 
 ### Dá para negociar o preço?
 Dá para propor. A proposta de compra (買付証明書) pode trazer um valor menor que o anunciado. Se o vendedor aceita depende do tempo de anúncio, do interesse de outros compradores e das condições da sua proposta — pagar sem depender de financiamento, por exemplo, pesa. [O que vai escrito na proposta](/dicionario-imobiliario/kaitsuke-shomeisho)
+
+### Comprar casa no Japão vale a pena?
+Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Compare o total por mês (parcela, imposto anual, seguro e manutenção) com o aluguel e lembre que os custos da compra são pagos no começo: quanto mais anos na casa, mais eles se diluem. Quem vende cedo pode receber menos do que pagou. [As contas para decidir](/guia-comprar-casa-japao) · [Simular minha parcela](/simular)
+
+### Vale a pena comprar uma casa abandonada (akiya) no Japão?
+O preço baixo não conta tudo. Akiya (空き家) é casa vazia, muitas vezes antiga e em área rural. Antes de decidir, some a reforma e confira a norma sísmica, a frente para a rua, água e esgoto, e se a lei permite reconstruir no terreno. O financiamento costuma ser mais difícil, porque o banco também avalia o imóvel. Algumas prefeituras anunciam essas casas num cadastro próprio (空き家バンク). [O que verificar numa casa antiga](/blog/casa-usada-antiga-e-terremoto) · [Terreno e direitos](/terreno-e-direitos-imovel-japao)
 
 ### Vale a pena comprar casa usada?
 Pode valer: mais terreno e bairros prontos pelo mesmo dinheiro. Em troca, é preciso conferir a data da aprovação do projeto (a norma sísmica mudou em 1981 e, para casas de madeira, em 2000), o estado real da casa e o que o vendedor responde por defeitos. [Casa nova, usada ou sob encomenda](/casa-nova-usada-ou-sob-encomenda) · [Casa usada e terremoto](/blog/casa-usada-antiga-e-terremoto)
@@ -81,7 +87,7 @@ Impostos de aquisição e de registro, honorários do 司法書士, seguro contr
 A lei fixa um teto por faixas do preço. Para imóveis acima de ¥4 milhões, o máximo equivale a 3% do preço + ¥60.000, mais o imposto de consumo; imóveis de valor baixo têm regra especial. Comprando direto da construtora, sem intermediação, não há comissão. [仲介手数料](/dicionario-imobiliario/chukai-tesuryo)
 
 ### Que impostos se pagam?
-Na compra: o imposto do selo no contrato (印紙税), o imposto de registro (登録免許税) e, alguns meses depois, o imposto de aquisição da província (不動産取得税). Todo ano: o 固定資産税 e, nas áreas urbanizadas, o 都市計画税. Há reduções para moradia, com prazos definidos em lei. [Os termos de impostos no dicionário](/dicionario-imobiliario#impostos)
+Na compra: o imposto do selo no contrato (印紙税), o imposto de registro (登録免許税) e, alguns meses depois, o imposto de aquisição da província (不動産取得税). Todo ano: o 固定資産税 (o “IPTU” do Japão) e, nas áreas urbanizadas, o 都市計画税. Há reduções para moradia, com prazos definidos em lei. [Os termos de impostos no dicionário](/dicionario-imobiliario#impostos)
 
 ## Depois da compra
 

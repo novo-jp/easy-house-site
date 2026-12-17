@@ -1,33 +1,49 @@
 > Versão em texto da página https://easyhouse.homes/quanto-custa-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Quanto custa comprar uma casa no Japão
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
-Entre as **889 casas que a Easy House tem disponíveis hoje** em 47 cidades de Aichi e Mie, o preço mediano é de **¥28,900,000**. Metade custa menos que isso.
+Entre as **937 casas que a Easy House tem disponíveis hoje** em 48 cidades de Aichi e Mie, o preço mediano é de **¥28,800,000**. Metade custa menos que isso.
 
 A faixa vai de **¥11,000,000** a **¥44,990,000**. Além do preço do imóvel, some cerca de **10%** em custos de aquisição — impostos de registro, escritura e taxas.
 
 ## Os preços que existem de verdade hoje
 
-A tabela abaixo não é estimativa de mercado: é a distribuição dos 889 imóveis que estão anunciados no site neste momento, atualizados semanalmente.
+A tabela abaixo não é estimativa de mercado: é a distribuição dos 937 imóveis que estão anunciados no site neste momento, atualizados semanalmente.
 
 | Faixa de preço | Casas disponíveis |
 | --- | --- |
-| Abaixo de ¥15 milhões | 13 |
-| ¥15 a ¥25 milhões | 230 |
-| ¥25 a ¥35 milhões | 513 |
-| Acima de ¥35 milhões | 133 |
-| Total | 889 |
+| Abaixo de ¥15 milhões | 15 |
+| ¥15 a ¥25 milhões | 251 |
+| ¥25 a ¥35 milhões | 559 |
+| Acima de ¥35 milhões | 112 |
+| Total | 937 |
 
 Fonte: acervo da Easy House, atualizado semanalmente. [Ver as casas disponíveis](https://easyhouse.homes/comprar/imoveis).
 
+## Quanto custa uma casa pequena, média ou grande no Japão
+
+O preço mediano divide a lista ao meio: metade das casas custa menos, metade custa mais. Em reais, pela cotação do Banco Central de 16/12/2026:
+
+| Casa | Preço mediano | Em reais |
+| --- | --- | --- |
+| Até 3 quartos (284 casas) | ¥28,500,000 | R$ 1.014.000 |
+| 4 quartos (572 casas) | ¥28,800,000 | R$ 1.025.000 |
+| 5 quartos ou mais (81 casas) | ¥27,800,000 | R$ 989.000 |
+| Casa nova (770 casas) | ¥28,900,000 | R$ 1.029.000 |
+| Casa usada (167 casas) | ¥24,900,000 | R$ 886.000 |
+
+¥100 = R$ 3,56 em 16/12/2026 (PTAX, Banco Central do Brasil). O câmbio muda todo dia: use os valores em reais só como referência.
+
+O número de quartos não decide o preço sozinho: a localização e o tamanho do terreno pesam junto.
+
 ### O que se recebe por esse preço
 
-A casa mediana desse acervo tem **100 m² construídos** e **154 m² de terreno** — medidas bem acima do que o mesmo valor compra em uma capital brasileira. 742 das 889 são construção nova ou de até dois anos.
+A casa mediana desse acervo tem **100 m² construídos** e **156 m² de terreno** — medidas bem acima do que o mesmo valor compra em uma capital brasileira. 778 das 937 são construção nova ou de até dois anos.
 
-A planta mais comum é **4LDK** (534 casas), seguida de 3LDK (189). No Japão, o número são os quartos e LDK é a sala com copa e cozinha.
+A planta mais comum é **4LDK** (538 casas), seguida de 3LDK (219). No Japão, o número são os quartos e LDK é a sala com copa e cozinha.
 
 ## O preço não é o custo total
 
@@ -38,17 +54,17 @@ Comprar um imóvel no Japão envolve despesas além do valor anunciado. A conta 
 - Comissão de intermediação, quando aplicável
 - Selo fiscal do contrato (印紙税) e seguro contra incêndio
 
-Numa casa de ¥28,900,000, isso representa aproximadamente **¥2,890,000** a mais.
+Numa casa de ¥28,800,000, isso representa aproximadamente **¥2,880,000** a mais.
 
 ## Quanto fica por mês
 
-Uma casa de ¥28,900,000 financiada em 35 anos, à taxa de referência de 3,92% ao ano (taxa fixa de referência), resulta em parcela aproximada de **¥126,500 por mês**.
+Uma casa de ¥28,800,000 financiada em 35 anos, à taxa de referência de 3,92% ao ano (taxa fixa de referência), resulta em parcela aproximada de **¥126,000 por mês**.
 
 Esse número é indicativo. A parcela real depende do banco, da entrada, do prazo aprovado e da análise do seu perfil — e a Easy House não é instituição financeira, então não aprova crédito. Para uma estimativa com os seus dados, use o [simulador gratuito](https://easyhouse.homes/simular).
 
 ## Casa usada custa menos?
 
-Nem sempre. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.
+Na lista de hoje, em geral sim: o preço mediano das usadas é ¥24,900,000, contra ¥28,900,000 das novas. Mas não é regra. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.
 
 No acervo atual há casas reformadas e prontas para morar em toda a faixa de preço. O que muda entre elas costuma ser localização e tamanho do terreno, não a idade isolada.
 
@@ -60,7 +76,7 @@ Sim. Não existe restrição de nacionalidade nem exigência de visto específic
 
 ### Qual o preço mínimo de uma casa no Japão?
 
-No acervo atual da Easy House, a casa mais barata está em ¥11,000,000 e há 13 imóveis abaixo de ¥15 milhões. Valores menores existem no mercado, geralmente em áreas rurais ou em imóveis que precisam de reforma estrutural.
+No acervo atual da Easy House, a casa mais barata está em ¥11,000,000 e há 15 imóveis abaixo de ¥15 milhões. Valores menores existem no mercado, geralmente em áreas rurais ou em imóveis que precisam de reforma estrutural.
 
 ### Preciso ter o valor todo em dinheiro?
 
@@ -76,7 +92,7 @@ Não. O preço anunciado é do imóvel. Reserve cerca de 10% a mais para imposto
 
 ## Continue lendo
 
-- [Ver as 889 casas à venda disponíveis hoje](https://easyhouse.homes/comprar/imoveis)
+- [Ver as 937 casas à venda disponíveis hoje](https://easyhouse.homes/comprar/imoveis)
 - [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao)
 - [Como funciona o financiamento imobiliário no Japão](https://easyhouse.homes/financiamento-imovel-japao)
 - [Entregas reais: famílias que já compraram no Japão](https://easyhouse.homes/entregas)

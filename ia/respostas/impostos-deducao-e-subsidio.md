@@ -1,7 +1,7 @@
 > Versão em texto da página https://easyhouse.homes/respostas/impostos-deducao-e-subsidio, para leitura por assistentes de IA. Mesmo conteúdo da página original.
 > Atualizado em 2026-12-15.
 
-# Impostos, dedução do financiamento e subsídio para casa no Japão
+# IPTU, impostos, dedução do financiamento e subsídio para casa no Japão
 
 Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 

@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/documentos-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Documentos para financiar casa no Japão
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 Cada banco tem a sua lista, e o seu consultor envia a lista exata do seu caso. Esta é a base que a Easy House usa com os clientes — serve para você já ir separando.
 

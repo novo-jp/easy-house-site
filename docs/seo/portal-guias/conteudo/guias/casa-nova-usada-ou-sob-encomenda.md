@@ -4,9 +4,9 @@ locale: pt-BR
 slug: casa-nova-usada-ou-sob-encomenda
 contentType: guia
 cluster: escolha-do-imovel
-title: Casa nova, usada ou sob encomenda no Japão: qual a diferença?
+title: Casa nova, usada ou construir no Japão: qual a diferença?
 h1: Casa nova, usada ou sob encomenda no Japão: como escolher
-description: Diferenças entre casa pronta de construtora (建売), casa usada (中古) e casa sob encomenda (注文住宅) no Japão: prazo, custos, riscos e financiamento.
+description: Comprar casa nova (建売), casa usada (中古) ou construir uma casa no Japão (注文住宅): prazo, custos, riscos e financiamento de cada caminho.
 summary: As três formas de comprar casa no Japão, lado a lado: prazo, custos, riscos e o que conferir em cada uma.
 sourceFiles:
   - Guia EasyHouse 2026 - Completo.docx, cap. 3 e 4
@@ -18,7 +18,7 @@ references:
 author: EASY HOUSE
 reviewer: sem revisor nomeado
 publishedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-17
 status: publicado
 relatedIds:
   - EH-ED-102

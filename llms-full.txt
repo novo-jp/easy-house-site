@@ -168,35 +168,51 @@ A Easy House é imobiliária, não instituição financeira. Ela organiza o seu 
 <!-- https://easyhouse.homes/quanto-custa-casa-japao -->
 
 > Versão em texto da página https://easyhouse.homes/quanto-custa-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Quanto custa comprar uma casa no Japão
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
-Entre as **889 casas que a Easy House tem disponíveis hoje** em 47 cidades de Aichi e Mie, o preço mediano é de **¥28,900,000**. Metade custa menos que isso.
+Entre as **937 casas que a Easy House tem disponíveis hoje** em 48 cidades de Aichi e Mie, o preço mediano é de **¥28,800,000**. Metade custa menos que isso.
 
 A faixa vai de **¥11,000,000** a **¥44,990,000**. Além do preço do imóvel, some cerca de **10%** em custos de aquisição — impostos de registro, escritura e taxas.
 
 ## Os preços que existem de verdade hoje
 
-A tabela abaixo não é estimativa de mercado: é a distribuição dos 889 imóveis que estão anunciados no site neste momento, atualizados semanalmente.
+A tabela abaixo não é estimativa de mercado: é a distribuição dos 937 imóveis que estão anunciados no site neste momento, atualizados semanalmente.
 
 | Faixa de preço | Casas disponíveis |
 | --- | --- |
-| Abaixo de ¥15 milhões | 13 |
-| ¥15 a ¥25 milhões | 230 |
-| ¥25 a ¥35 milhões | 513 |
-| Acima de ¥35 milhões | 133 |
-| Total | 889 |
+| Abaixo de ¥15 milhões | 15 |
+| ¥15 a ¥25 milhões | 251 |
+| ¥25 a ¥35 milhões | 559 |
+| Acima de ¥35 milhões | 112 |
+| Total | 937 |
 
 Fonte: acervo da Easy House, atualizado semanalmente. [Ver as casas disponíveis](https://easyhouse.homes/comprar/imoveis).
 
+## Quanto custa uma casa pequena, média ou grande no Japão
+
+O preço mediano divide a lista ao meio: metade das casas custa menos, metade custa mais. Em reais, pela cotação do Banco Central de 16/12/2026:
+
+| Casa | Preço mediano | Em reais |
+| --- | --- | --- |
+| Até 3 quartos (284 casas) | ¥28,500,000 | R$ 1.014.000 |
+| 4 quartos (572 casas) | ¥28,800,000 | R$ 1.025.000 |
+| 5 quartos ou mais (81 casas) | ¥27,800,000 | R$ 989.000 |
+| Casa nova (770 casas) | ¥28,900,000 | R$ 1.029.000 |
+| Casa usada (167 casas) | ¥24,900,000 | R$ 886.000 |
+
+¥100 = R$ 3,56 em 16/12/2026 (PTAX, Banco Central do Brasil). O câmbio muda todo dia: use os valores em reais só como referência.
+
+O número de quartos não decide o preço sozinho: a localização e o tamanho do terreno pesam junto.
+
 ### O que se recebe por esse preço
 
-A casa mediana desse acervo tem **100 m² construídos** e **154 m² de terreno** — medidas bem acima do que o mesmo valor compra em uma capital brasileira. 742 das 889 são construção nova ou de até dois anos.
+A casa mediana desse acervo tem **100 m² construídos** e **156 m² de terreno** — medidas bem acima do que o mesmo valor compra em uma capital brasileira. 778 das 937 são construção nova ou de até dois anos.
 
-A planta mais comum é **4LDK** (534 casas), seguida de 3LDK (189). No Japão, o número são os quartos e LDK é a sala com copa e cozinha.
+A planta mais comum é **4LDK** (538 casas), seguida de 3LDK (219). No Japão, o número são os quartos e LDK é a sala com copa e cozinha.
 
 ## O preço não é o custo total
 
@@ -207,17 +223,17 @@ Comprar um imóvel no Japão envolve despesas além do valor anunciado. A conta 
 - Comissão de intermediação, quando aplicável
 - Selo fiscal do contrato (印紙税) e seguro contra incêndio
 
-Numa casa de ¥28,900,000, isso representa aproximadamente **¥2,890,000** a mais.
+Numa casa de ¥28,800,000, isso representa aproximadamente **¥2,880,000** a mais.
 
 ## Quanto fica por mês
 
-Uma casa de ¥28,900,000 financiada em 35 anos, à taxa de referência de 3,92% ao ano (taxa fixa de referência), resulta em parcela aproximada de **¥126,500 por mês**.
+Uma casa de ¥28,800,000 financiada em 35 anos, à taxa de referência de 3,92% ao ano (taxa fixa de referência), resulta em parcela aproximada de **¥126,000 por mês**.
 
 Esse número é indicativo. A parcela real depende do banco, da entrada, do prazo aprovado e da análise do seu perfil — e a Easy House não é instituição financeira, então não aprova crédito. Para uma estimativa com os seus dados, use o [simulador gratuito](https://easyhouse.homes/simular).
 
 ## Casa usada custa menos?
 
-Nem sempre. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.
+Na lista de hoje, em geral sim: o preço mediano das usadas é ¥24,900,000, contra ¥28,900,000 das novas. Mas não é regra. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.
 
 No acervo atual há casas reformadas e prontas para morar em toda a faixa de preço. O que muda entre elas costuma ser localização e tamanho do terreno, não a idade isolada.
 
@@ -229,7 +245,7 @@ Sim. Não existe restrição de nacionalidade nem exigência de visto específic
 
 ### Qual o preço mínimo de uma casa no Japão?
 
-No acervo atual da Easy House, a casa mais barata está em ¥11,000,000 e há 13 imóveis abaixo de ¥15 milhões. Valores menores existem no mercado, geralmente em áreas rurais ou em imóveis que precisam de reforma estrutural.
+No acervo atual da Easy House, a casa mais barata está em ¥11,000,000 e há 15 imóveis abaixo de ¥15 milhões. Valores menores existem no mercado, geralmente em áreas rurais ou em imóveis que precisam de reforma estrutural.
 
 ### Preciso ter o valor todo em dinheiro?
 
@@ -245,7 +261,7 @@ Não. O preço anunciado é do imóvel. Reserve cerca de 10% a mais para imposto
 
 ## Continue lendo
 
-- [Ver as 889 casas à venda disponíveis hoje](https://easyhouse.homes/comprar/imoveis)
+- [Ver as 937 casas à venda disponíveis hoje](https://easyhouse.homes/comprar/imoveis)
 - [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao)
 - [Como funciona o financiamento imobiliário no Japão](https://easyhouse.homes/financiamento-imovel-japao)
 - [Entregas reais: famílias que já compraram no Japão](https://easyhouse.homes/entregas)
@@ -275,11 +291,11 @@ Não. O preço anunciado é do imóvel. Reserve cerca de 10% a mais para imposto
 <!-- https://easyhouse.homes/custo-inicial-aluguel-japao -->
 
 > Versão em texto da página https://easyhouse.homes/custo-inicial-aluguel-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Quanto custa entrar num apartamento alugado no Japão
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 Para alugar no Japão paga-se muito mais que o primeiro aluguel. Num apartamento de **¥60,000** mais **¥5,000** de condomínio, a entrada fica em torno de **¥280,800** — cerca de **4,3 vezes o valor mensal**.
 
@@ -366,11 +382,11 @@ Sim. As taxas fixas (limpeza, chaves, administrativa) variam pouco, mas corretag
 <!-- https://easyhouse.homes/financiamento-imovel-japao -->
 
 > Versão em texto da página https://easyhouse.homes/financiamento-imovel-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Financiamento imobiliário no Japão para estrangeiros
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 **Comprar e financiar são coisas diferentes.** Não há restrição de nacionalidade para comprar um imóvel no Japão. A dificuldade, quando existe, está no crédito — e cada banco decide pelos seus próprios critérios.
 
@@ -462,7 +478,7 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 - [Quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento)
 - [Documentos para financiar, por etapa](https://easyhouse.homes/documentos-financiamento)
 - [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao)
-- [Ver as 889 casas à venda disponíveis](https://easyhouse.homes/comprar/imoveis)
+- [Ver as 937 casas à venda disponíveis](https://easyhouse.homes/comprar/imoveis)
 
 ## Para aprofundar
 
@@ -488,13 +504,13 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 <!-- https://easyhouse.homes/guia-comprar-casa-japao -->
 
 > Versão em texto da página https://easyhouse.homes/guia-comprar-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Como comprar casa no Japão sendo estrangeiro
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
-**Estrangeiro pode comprar casa no Japão.** Ser dono de imóvel não depende do tipo de visto. O que muda de pessoa para pessoa é o **financiamento** — e é por ele que a maioria das compras começa.
+**Brasileiro pode comprar casa no Japão, assim como qualquer estrangeiro.** Ser dono de imóvel não depende do tipo de visto. O que muda de pessoa para pessoa é o **financiamento** — e é por ele que a maioria das compras começa.
 
 ## Antes de procurar casa: descubra quanto pode pagar
 
@@ -523,6 +539,16 @@ No Flat 35 a ordem muda: a análise do banco vem antes da compra e venda, e a vi
 ## O preço não é o custo total
 
 Além do preço da casa entram impostos de aquisição, registro, escrivão (司法書士), seguro contra incêndio e, quando houver, corretagem. Veja a conta completa em [quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao).
+
+## Comprar casa no Japão vale a pena?
+
+Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Três contas ajudam a decidir:
+
+- **Parcela ou aluguel:** compare o total por mês. À parcela somam-se o imposto anual do imóvel (固定資産税, o "IPTU" do Japão), o seguro da casa e a manutenção.
+- **Tempo na casa:** os custos da compra são pagos uma vez, no começo. Quanto mais anos você mora nela, mais eles se diluem.
+- **Revenda:** a construção perde valor com os anos, e o terreno costuma segurar mais. Quem vende cedo pode receber menos do que pagou.
+
+O [simulador](https://easyhouse.homes/simular) mostra a parcela estimada para comparar com o seu aluguel.
 
 ## Onde procurar
 
@@ -566,11 +592,11 @@ Easy House não é instituição financeira e não aprova crédito. Quem decide 
 <!-- https://easyhouse.homes/financiamento-trabalho-haken -->
 
 > Versão em texto da página https://easyhouse.homes/financiamento-trabalho-haken, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Trabalho em empreiteira (haken) pode financiar casa no Japão?
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 **Resposta curta:** pode pedir, e não existe recusa automática. Mas o banco olha com atenção a estabilidade do vínculo — e é aí que o tempo de trabalho pesa.
 
@@ -644,11 +670,11 @@ Em muitos casos, sim — cada banco tem regras para compor renda.
 <!-- https://easyhouse.homes/financiamento-autonomo -->
 
 > Versão em texto da página https://easyhouse.homes/financiamento-autonomo, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Autônomo (個人事業主) pode financiar casa no Japão?
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 **Resposta curta:** pode pedir. A diferença está em como o banco lê a sua renda: ele não olha o quanto você fatura, e sim o quanto você **declara de renda** no imposto.
 
@@ -717,11 +743,11 @@ Não. O dono de empresa costuma receber salário da própria empresa, e o banco 
 <!-- https://easyhouse.homes/renda-minima-financiamento -->
 
 > Versão em texto da página https://easyhouse.homes/renda-minima-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Quanto preciso ganhar para financiar uma casa no Japão?
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 **Resposta curta:** não existe uma renda mínima que valha para todos os bancos. O que existe é uma regra de **quanto da sua renda pode ir para parcelas** — e ela conta todas as parcelas, não só a da casa.
 
@@ -797,11 +823,11 @@ O bônus faz parte da renda anual do 源泉徴収票, que é a base da análise.
 <!-- https://easyhouse.homes/documentos-financiamento -->
 
 > Versão em texto da página https://easyhouse.homes/documentos-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Documentos para financiar casa no Japão
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 Cada banco tem a sua lista, e o seu consultor envia a lista exata do seu caso. Esta é a base que a Easy House usa com os clientes — serve para você já ir separando.
 
@@ -882,35 +908,51 @@ Lista de referência. O banco pode pedir documentos adicionais conforme o caso.
 <!-- https://easyhouse.homes/es/gastos-comprar-vivienda -->
 
 > Versión en texto de la página https://easyhouse.homes/es/gastos-comprar-vivienda, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # Cuánto cuesta comprar una casa en Japón
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
-Entre las **889 casas que Easy House tiene disponibles hoy** en 47 ciudades de Aichi y Mie, el precio mediano es de **¥28,900,000**. La mitad cuesta menos que eso.
+Entre las **937 casas que Easy House tiene disponibles hoy** en 48 ciudades de Aichi y Mie, el precio mediano es de **¥28,800,000**. La mitad cuesta menos que eso.
 
 El rango va de **¥11,000,000** a **¥44,990,000**. Además del precio de la vivienda, suma alrededor de **10%** en gastos de compra: impuestos de registro, escritura y comisiones.
 
 ## Los precios que existen hoy
 
-La tabla de abajo no es una estimación del mercado: es la distribución de las 889 viviendas anunciadas en el sitio en este momento, actualizadas cada semana.
+La tabla de abajo no es una estimación del mercado: es la distribución de las 937 viviendas anunciadas en el sitio en este momento, actualizadas cada semana.
 
 | Rango de precio | Casas disponibles |
 | --- | --- |
-| Menos de ¥15 millones | 13 |
-| ¥15 a ¥25 millones | 230 |
-| ¥25 a ¥35 millones | 513 |
-| Más de ¥35 millones | 133 |
-| Total | 889 |
+| Menos de ¥15 millones | 15 |
+| ¥15 a ¥25 millones | 251 |
+| ¥25 a ¥35 millones | 559 |
+| Más de ¥35 millones | 112 |
+| Total | 937 |
 
 Fuente: inventario de Easy House, actualizado cada semana. [Ver las casas por ciudad](https://easyhouse.homes/es/casas-en-venta).
 
+## Cuánto cuesta una casa pequeña, mediana o grande en Japón
+
+El precio mediano divide la lista por la mitad: la mitad de las casas cuesta menos y la otra mitad, más. En dólares, con la cotización del 16/12/2026:
+
+| Casa | Precio mediano | En dólares |
+| --- | --- | --- |
+| Hasta 3 dormitorios (284 casas) | ¥28,500,000 | US$ 176,000 |
+| 4 dormitorios (572 casas) | ¥28,800,000 | US$ 178,000 |
+| 5 dormitorios o más (81 casas) | ¥27,800,000 | US$ 171,000 |
+| Casa nueva (770 casas) | ¥28,900,000 | US$ 178,000 |
+| Casa usada (167 casas) | ¥24,900,000 | US$ 154,000 |
+
+US$1 = ¥162.14 el 16/12/2026 (PTAX, Banco Central de Brasil). El cambio varía todos los días: usa los valores en dólares solo como referencia.
+
+La cantidad de dormitorios no decide el precio por sí sola: la ubicación y el tamaño del terreno también pesan.
+
 ### Qué se recibe por ese precio
 
-La casa mediana de este inventario tiene **100 m² construidos** y **154 m² de terreno**. 742 de las 889 son de construcción nueva o de hasta dos años.
+La casa mediana de este inventario tiene **100 m² construidos** y **156 m² de terreno**. 778 de las 937 son de construcción nueva o de hasta dos años.
 
-La distribución más común es **4LDK** (534 casas), seguida de 3LDK (189). En Japón, el número son los dormitorios y LDK es la sala con comedor y cocina.
+La distribución más común es **4LDK** (538 casas), seguida de 3LDK (219). En Japón, el número son los dormitorios y LDK es la sala con comedor y cocina.
 
 ## El precio no es el costo total
 
@@ -921,17 +963,17 @@ Comprar una vivienda en Japón tiene gastos además del valor anunciado. La cuen
 - Comisión de intermediación, cuando corresponde
 - Timbre fiscal del contrato (印紙税) y seguro contra incendio
 
-En una casa de ¥28,900,000, eso representa aproximadamente **¥2,890,000** más.
+En una casa de ¥28,800,000, eso representa aproximadamente **¥2,880,000** más.
 
 ## Cuánto queda por mes
 
-Una casa de ¥28,900,000 financiada a 35 años, con la tasa de referencia de 3,92% anual (fija), da una cuota aproximada de **¥126,500 por mes**.
+Una casa de ¥28,800,000 financiada a 35 años, con la tasa de referencia de 3,92% anual (fija), da una cuota aproximada de **¥126,000 por mes**.
 
 Ese número es indicativo. La cuota real depende del banco, del pago inicial, del plazo aprobado y del análisis de tu perfil, y Easy House no es una institución financiera: no aprueba créditos. Para una estimación con tus datos, usa el [simulador gratuito](https://easyhouse.homes/simular-es).
 
 ## ¿Una casa usada cuesta menos?
 
-No siempre. En el mercado japonés, el valor de la construcción se deprecia rápido —contablemente, una casa de madera se considera sin valor alrededor de los 22 años—, pero el terreno mantiene su valor. Por eso una casa antigua en un barrio valorizado puede costar más que una nueva en una zona lejana.
+En la lista de hoy, en general sí: el precio mediano de las usadas es ¥24,900,000, frente a ¥28,900,000 de las nuevas. Pero no es una regla. En el mercado japonés, el valor de la construcción se deprecia rápido —contablemente, una casa de madera se considera sin valor alrededor de los 22 años—, pero el terreno mantiene su valor. Por eso una casa antigua en un barrio valorizado puede costar más que una nueva en una zona lejana.
 
 En el inventario actual hay [casas nuevas](https://easyhouse.homes/es/casas-nuevas) y [usadas](https://easyhouse.homes/es/casas-usadas) en todo el rango de precios. Lo que cambia entre ellas suele ser la ubicación y el tamaño del terreno, no solo la antigüedad.
 
@@ -943,7 +985,7 @@ Sí. No hay restricción de nacionalidad ni exigencia de una visa específica pa
 
 ### ¿Cuál es el precio mínimo de una casa en Japón?
 
-En el inventario actual de Easy House, la casa más barata cuesta ¥11,000,000 y hay 13 viviendas por debajo de ¥15 millones. Existen valores menores en el mercado, en general en zonas rurales o en viviendas que necesitan reforma estructural.
+En el inventario actual de Easy House, la casa más barata cuesta ¥11,000,000 y hay 15 viviendas por debajo de ¥15 millones. Existen valores menores en el mercado, en general en zonas rurales o en viviendas que necesitan reforma estructural.
 
 ### ¿Necesito tener todo el valor en efectivo?
 
@@ -959,7 +1001,7 @@ No. El precio anunciado es el de la vivienda. Reserva alrededor de 10% más para
 
 ## Sigue leyendo
 
-- [Ver las 889 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
+- [Ver las 937 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
 - [Cómo funciona la hipoteca en Japón para extranjeros](https://easyhouse.homes/es/financiamiento-hipotecario-tokai)
 - [Cómo comprar casa en Japón siendo extranjero](https://easyhouse.homes/es/guia-comprar-casa-japon)
 - [Simular qué rango de vivienda cabe en tu presupuesto](https://easyhouse.homes/simular-es)
@@ -979,11 +1021,11 @@ No. El precio anunciado es el de la vivienda. Reserva alrededor de 10% más para
 <!-- https://easyhouse.homes/es/financiamiento-hipotecario-tokai -->
 
 > Versión en texto de la página https://easyhouse.homes/es/financiamiento-hipotecario-tokai, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # Hipoteca en Japón para extranjeros
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Comprar y financiar son cosas distintas.** No hay restricción de nacionalidad para comprar una vivienda en Japón. La dificultad, cuando existe, está en el crédito, y cada banco decide con sus propios criterios.
 
@@ -1074,7 +1116,7 @@ Algunas líneas trabajan sin pago inicial, para determinados perfiles. Pero los 
 - [¿Un trabajador por contratista (haken) puede tener hipoteca?](https://easyhouse.homes/es/hipoteca-trabajo-haken)
 - [¿Cuánto necesito ganar para una hipoteca?](https://easyhouse.homes/es/ingresos-para-hipoteca)
 - [Cuánto cuesta comprar una casa en Japón](https://easyhouse.homes/es/gastos-comprar-vivienda)
-- [Ver las 889 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
+- [Ver las 937 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
 
 ---
 
@@ -1091,11 +1133,11 @@ Algunas líneas trabajan sin pago inicial, para determinados perfiles. Pero los 
 <!-- https://easyhouse.homes/es/guia-comprar-casa-japon -->
 
 > Versión en texto de la página https://easyhouse.homes/es/guia-comprar-casa-japon, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # Cómo comprar casa en Japón siendo extranjero
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Un extranjero puede comprar casa en Japón.** Ser dueño de una vivienda no depende del tipo de visa. Lo que cambia de persona a persona es el **financiamiento**, y por ahí empieza la mayoría de las compras.
 
@@ -1126,6 +1168,20 @@ En Flat 35 el orden cambia: el análisis del banco va antes de la compraventa, y
 ## El precio no es el costo total
 
 Además del precio de la casa entran impuestos de adquisición, registro, escribano (司法書士), seguro contra incendio y, cuando corresponde, comisión de intermediación. Mira la cuenta completa en [cuánto cuesta comprar una casa en Japón](https://easyhouse.homes/es/gastos-comprar-vivienda).
+
+## Requisitos para comprar casa en Japón
+
+Para **comprar** no se exige una nacionalidad ni una visa específica. Para **financiar**, el banco revisa tu empleo, tus ingresos declarados y tus deudas, y pide papeles en cada etapa: mira la [lista de documentos](https://easyhouse.homes/es/documentos-hipoteca).
+
+## ¿Conviene comprar casa en Japón?
+
+Depende de cuánto tiempo piensas quedarte y de cuánto pagas hoy de alquiler. Tres cuentas ayudan a decidir:
+
+- **Cuota o alquiler:** compara el total por mes. A la cuota se suman el impuesto anual de la vivienda (固定資産税), el seguro de la casa y el mantenimiento.
+- **Tiempo en la casa:** los gastos de compra se pagan una vez, al comienzo. Cuantos más años vives en ella, más se reparten.
+- **Reventa:** la construcción pierde valor con los años y el terreno suele conservarlo más. Quien vende pronto puede recibir menos de lo que pagó.
+
+El [simulador](https://easyhouse.homes/simular-es) muestra la cuota estimada para compararla con tu alquiler.
 
 ## Dónde buscar
 
@@ -1160,11 +1216,11 @@ Easy House no es una institución financiera y no aprueba créditos. Decide el b
 <!-- https://easyhouse.homes/es/hipoteca-trabajo-haken -->
 
 > Versión en texto de la página https://easyhouse.homes/es/hipoteca-trabajo-haken, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # ¿Un trabajador por contratista (haken) puede tener hipoteca en Japón?
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Respuesta corta:** puede solicitarla, y no existe un rechazo automático. Pero el banco mira con atención la estabilidad del vínculo, y ahí pesa el tiempo de trabajo.
 
@@ -1229,11 +1285,11 @@ En muchos casos, sí; cada banco tiene reglas para sumar ingresos.
 <!-- https://easyhouse.homes/es/hipoteca-trabajador-independiente -->
 
 > Versión en texto de la página https://easyhouse.homes/es/hipoteca-trabajador-independiente, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # ¿Un trabajador independiente (個人事業主) puede tener hipoteca en Japón?
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Respuesta corta:** puede solicitarla. La diferencia está en cómo el banco lee tus ingresos: no mira cuánto facturas, sino cuánto **declaras como ingreso** en el impuesto.
 
@@ -1293,11 +1349,11 @@ No. El dueño de empresa suele recibir sueldo de su propia empresa, y el banco a
 <!-- https://easyhouse.homes/es/ingresos-para-hipoteca -->
 
 > Versión en texto de la página https://easyhouse.homes/es/ingresos-para-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # ¿Cuánto necesito ganar para una hipoteca en Japón?
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 **Respuesta corta:** no existe un ingreso mínimo que valga para todos los bancos. Lo que existe es una regla de **cuánto de tu ingreso puede ir a cuotas**, y cuenta todas las cuotas, no solo la de la casa.
 
@@ -1364,11 +1420,11 @@ El bono forma parte del ingreso anual del 源泉徴収票, que es la base del an
 <!-- https://easyhouse.homes/es/documentos-hipoteca -->
 
 > Versión en texto de la página https://easyhouse.homes/es/documentos-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # Documentos para una hipoteca en Japón
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 Cada banco tiene su lista, y tu asesor te envía la lista exacta de tu caso. Esta es la base que Easy House usa con sus clientes: te sirve para ir separando los papeles.
 
@@ -1452,8 +1508,8 @@ Tudo em português, com o termo japonês ao lado — é ele que aparece nos docu
 
 O mapa da compra inteira e quanto ela custa além do preço da casa.
 
-- [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao) (Guia) — Estrangeiro pode comprar casa no Japão. Veja as 7 etapas, do imóvel às chaves, o que muda no financiamento e os custos além do preço — em português.
-- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 889 casas à venda em Aichi e Mie: mediana de ¥28,900,000, com custos de aquisição e parcela estimada. Dados de imóveis disponíveis hoje, em português.
+- [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao) (Guia) — Brasileiro pode comprar casa no Japão? Pode. Veja as 7 etapas, do imóvel às chaves, se vale a pena, o financiamento e os custos além do preço.
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
 - [Simulador de financiamento](https://easyhouse.homes/simular) (Ferramenta) — Em um minuto, a faixa de imóvel compatível com a parcela que cabe no seu mês. Não pede documento.
 - [Dúvidas frequentes](https://easyhouse.homes/duvidas) (Dúvidas) — Respostas curtas sobre compra, financiamento, contrato, custos e o que vem depois das chaves.
 
@@ -1504,7 +1560,7 @@ Da proposta ao registro: cada documento que você vai assinar e o que ele muda.
 
 Comissão, impostos e o que muda quando a casa é sua.
 
-- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 889 casas à venda em Aichi e Mie: mediana de ¥28,900,000, com custos de aquisição e parcela estimada. Dados de imóveis disponíveis hoje, em português.
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
 - [仲介手数料: comissão de intermediação](https://easyhouse.homes/dicionario-imobiliario/chukai-tesuryo) (Dicionário) — A comissão paga à imobiliária quando a compra se conclui. A lei fixa o teto por faixas de preço.
 - [司法書士: profissional de registro (escrivão judicial)](https://easyhouse.homes/dicionario-imobiliario/shihoshoshi) (Dicionário) — O profissional habilitado que cuida do registro da transferência e da hipoteca no dia do pagamento.
 - [実印: carimbo registrado](https://easyhouse.homes/dicionario-imobiliario/jitsuin) (Dicionário) — O carimbo registrado na prefeitura e a sua certidão, exigidos no financiamento e no registro.
@@ -1685,15 +1741,15 @@ Atualizado em 15/12/2026 · Explicações próprias da EASY HOUSE. Os verbetes c
 <!-- https://easyhouse.homes/duvidas -->
 
 > Versão em texto da página https://easyhouse.homes/duvidas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-17.
 
 # Dúvidas sobre comprar casa no Japão
 
-23 perguntas que os brasileiros mais fazem antes de comprar uma casa no Japão, com resposta direta. Quando o assunto pede mais do que um parágrafo, o link leva à explicação completa.
+25 perguntas que os brasileiros mais fazem antes de comprar uma casa no Japão, com resposta direta. Quando o assunto pede mais do que um parágrafo, o link leva à explicação completa.
 
 ## Comprar
 
-### Estrangeiro pode comprar casa no Japão?
+### Brasileiro ou outro estrangeiro pode comprar casa no Japão?
 
 Sim. Não existe restrição de nacionalidade nem exigência de visto específico para **comprar** um imóvel no Japão — o registro de propriedade é aberto a estrangeiros. O que varia de pessoa para pessoa é o financiamento, quando a compra depende dele. [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao)
 
@@ -1704,6 +1760,14 @@ O que mais varia é a busca: há quem encontre a casa na primeira semana e quem 
 ### Dá para negociar o preço?
 
 Dá para propor. A proposta de compra (買付証明書) pode trazer um valor menor que o anunciado. Se o vendedor aceita depende do tempo de anúncio, do interesse de outros compradores e das condições da sua proposta — pagar sem depender de financiamento, por exemplo, pesa. [O que vai escrito na proposta](https://easyhouse.homes/dicionario-imobiliario/kaitsuke-shomeisho)
+
+### Comprar casa no Japão vale a pena?
+
+Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Compare o total por mês (parcela, imposto anual, seguro e manutenção) com o aluguel e lembre que os custos da compra são pagos no começo: quanto mais anos na casa, mais eles se diluem. Quem vende cedo pode receber menos do que pagou. [As contas para decidir](https://easyhouse.homes/guia-comprar-casa-japao) · [Simular minha parcela](https://easyhouse.homes/simular)
+
+### Vale a pena comprar uma casa abandonada (akiya) no Japão?
+
+O preço baixo não conta tudo. Akiya (空き家) é casa vazia, muitas vezes antiga e em área rural. Antes de decidir, some a reforma e confira a norma sísmica, a frente para a rua, água e esgoto, e se a lei permite reconstruir no terreno. O financiamento costuma ser mais difícil, porque o banco também avalia o imóvel. Algumas prefeituras anunciam essas casas num cadastro próprio (空き家バンク). [O que verificar numa casa antiga](https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto) · [Terreno e direitos](https://easyhouse.homes/terreno-e-direitos-imovel-japao)
 
 ### Vale a pena comprar casa usada?
 
@@ -1781,7 +1845,7 @@ A lei fixa um teto por faixas do preço. Para imóveis acima de ¥4 milhões, o 
 
 ### Que impostos se pagam?
 
-Na compra: o imposto do selo no contrato (印紙税), o imposto de registro (登録免許税) e, alguns meses depois, o imposto de aquisição da província (不動産取得税). Todo ano: o 固定資産税 e, nas áreas urbanizadas, o 都市計画税. Há reduções para moradia, com prazos definidos em lei. [Os termos de impostos no dicionário](https://easyhouse.homes/dicionario-imobiliario#impostos)
+Na compra: o imposto do selo no contrato (印紙税), o imposto de registro (登録免許税) e, alguns meses depois, o imposto de aquisição da província (不動産取得税). Todo ano: o 固定資産税 (o “IPTU” do Japão) e, nas áreas urbanizadas, o 都市計画税. Há reduções para moradia, com prazos definidos em lei. [Os termos de impostos no dicionário](https://easyhouse.homes/dicionario-imobiliario#impostos)
 
 ## Depois da compra
 
@@ -1795,7 +1859,7 @@ Pode ter: a dedução (住宅ローン控除) vale para quem financia a casa ond
 
 Não achou a sua? Veja as [perguntas reais que clientes já fizeram sobre compra e financiamento](https://easyhouse.homes/respostas).
 
-Atualizado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 
@@ -9629,11 +9693,11 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 <!-- https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda -->
 
 > Versão em texto da página https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-17.
 
 # Casa nova, usada ou sob encomenda no Japão: como escolher
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · atualizado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 
 **No Japão há três caminhos: a casa pronta vendida pela construtora (建売住宅, tateuri), a casa usada (中古住宅, chūko) e a casa construída sob encomenda num terreno seu (注文住宅, chūmon).** Mudam o prazo até a mudança, o que você consegue escolher e onde está o risco.
 
@@ -9668,7 +9732,7 @@ Depende do prazo, do orçamento total (não só do preço) e de quanto você que
 - [住宅の品質確保の促進等に関する法律 (e-Gov)](https://laws.e-gov.go.jp/law/411AC0000000081)
 - [宅地建物取引業法 (e-Gov)](https://laws.e-gov.go.jp/law/327AC1000000176)
 
-Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
@@ -10416,7 +10480,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 - [不動産登記: registro do imóvel](https://easyhouse.homes/dicionario-imobiliario/toki)
 - [Dúvidas frequentes](https://easyhouse.homes/duvidas)
 - [Do contrato à entrega das chaves: etapas, taxas e carimbo (inkan)](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves)
-- [Impostos, dedução do financiamento e subsídio para casa no Japão](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio)
+- [IPTU, impostos, dedução do financiamento e subsídio para casa no Japão](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio)
 - [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
 
 ---
@@ -10790,7 +10854,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 > Versão em texto da página https://easyhouse.homes/respostas/impostos-deducao-e-subsidio, para leitura por assistentes de IA. Mesmo conteúdo da página original.
 > Atualizado em 2026-12-15.
 
-# Impostos, dedução do financiamento e subsídio para casa no Japão
+# IPTU, impostos, dedução do financiamento e subsídio para casa no Japão
 
 Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 

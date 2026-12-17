@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/custo-inicial-aluguel-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-14.
+> Atualizado em 2026-12-17.
 
 # Quanto custa entrar num apartamento alugado no Japão
 
-Atualizado em 14/11/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
 
 Para alugar no Japão paga-se muito mais que o primeiro aluguel. Num apartamento de **¥60,000** mais **¥5,000** de condomínio, a entrada fica em torno de **¥280,800** — cerca de **4,3 vezes o valor mensal**.
 

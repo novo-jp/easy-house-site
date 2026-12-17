@@ -1,13 +1,13 @@
 > Versão em texto da página https://easyhouse.homes/duvidas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-17.
 
 # Dúvidas sobre comprar casa no Japão
 
-23 perguntas que os brasileiros mais fazem antes de comprar uma casa no Japão, com resposta direta. Quando o assunto pede mais do que um parágrafo, o link leva à explicação completa.
+25 perguntas que os brasileiros mais fazem antes de comprar uma casa no Japão, com resposta direta. Quando o assunto pede mais do que um parágrafo, o link leva à explicação completa.
 
 ## Comprar
 
-### Estrangeiro pode comprar casa no Japão?
+### Brasileiro ou outro estrangeiro pode comprar casa no Japão?
 
 Sim. Não existe restrição de nacionalidade nem exigência de visto específico para **comprar** um imóvel no Japão — o registro de propriedade é aberto a estrangeiros. O que varia de pessoa para pessoa é o financiamento, quando a compra depende dele. [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao)
 
@@ -18,6 +18,14 @@ O que mais varia é a busca: há quem encontre a casa na primeira semana e quem 
 ### Dá para negociar o preço?
 
 Dá para propor. A proposta de compra (買付証明書) pode trazer um valor menor que o anunciado. Se o vendedor aceita depende do tempo de anúncio, do interesse de outros compradores e das condições da sua proposta — pagar sem depender de financiamento, por exemplo, pesa. [O que vai escrito na proposta](https://easyhouse.homes/dicionario-imobiliario/kaitsuke-shomeisho)
+
+### Comprar casa no Japão vale a pena?
+
+Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Compare o total por mês (parcela, imposto anual, seguro e manutenção) com o aluguel e lembre que os custos da compra são pagos no começo: quanto mais anos na casa, mais eles se diluem. Quem vende cedo pode receber menos do que pagou. [As contas para decidir](https://easyhouse.homes/guia-comprar-casa-japao) · [Simular minha parcela](https://easyhouse.homes/simular)
+
+### Vale a pena comprar uma casa abandonada (akiya) no Japão?
+
+O preço baixo não conta tudo. Akiya (空き家) é casa vazia, muitas vezes antiga e em área rural. Antes de decidir, some a reforma e confira a norma sísmica, a frente para a rua, água e esgoto, e se a lei permite reconstruir no terreno. O financiamento costuma ser mais difícil, porque o banco também avalia o imóvel. Algumas prefeituras anunciam essas casas num cadastro próprio (空き家バンク). [O que verificar numa casa antiga](https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto) · [Terreno e direitos](https://easyhouse.homes/terreno-e-direitos-imovel-japao)
 
 ### Vale a pena comprar casa usada?
 
@@ -95,7 +103,7 @@ A lei fixa um teto por faixas do preço. Para imóveis acima de ¥4 milhões, o 
 
 ### Que impostos se pagam?
 
-Na compra: o imposto do selo no contrato (印紙税), o imposto de registro (登録免許税) e, alguns meses depois, o imposto de aquisição da província (不動産取得税). Todo ano: o 固定資産税 e, nas áreas urbanizadas, o 都市計画税. Há reduções para moradia, com prazos definidos em lei. [Os termos de impostos no dicionário](https://easyhouse.homes/dicionario-imobiliario#impostos)
+Na compra: o imposto do selo no contrato (印紙税), o imposto de registro (登録免許税) e, alguns meses depois, o imposto de aquisição da província (不動産取得税). Todo ano: o 固定資産税 (o “IPTU” do Japão) e, nas áreas urbanizadas, o 都市計画税. Há reduções para moradia, com prazos definidos em lei. [Os termos de impostos no dicionário](https://easyhouse.homes/dicionario-imobiliario#impostos)
 
 ## Depois da compra
 
@@ -109,7 +117,7 @@ Pode ter: a dedução (住宅ローン控除) vale para quem financia a casa ond
 
 Não achou a sua? Veja as [perguntas reais que clientes já fizeram sobre compra e financiamento](https://easyhouse.homes/respostas).
 
-Atualizado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 

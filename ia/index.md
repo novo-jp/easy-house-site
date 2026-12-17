@@ -28,7 +28,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Dicionário imobiliário japonês–português](https://easyhouse.homes/ia/dicionario-imobiliario.md) — página: https://easyhouse.homes/dicionario-imobiliario
 - [Dúvidas sobre comprar casa no Japão: respostas diretas](https://easyhouse.homes/ia/duvidas.md) — página: https://easyhouse.homes/duvidas
 - [Blog da Easy House: casa própria no Japão na prática](https://easyhouse.homes/ia/blog.md) — página: https://easyhouse.homes/blog
-- [Casa nova, usada ou sob encomenda no Japão: qual a diferença?](https://easyhouse.homes/ia/casa-nova-usada-ou-sob-encomenda.md) — página: https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda
+- [Casa nova, usada ou construir no Japão: qual a diferença?](https://easyhouse.homes/ia/casa-nova-usada-ou-sob-encomenda.md) — página: https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda
 - [Contrato de compra de imóvel no Japão: etapas e cuidados](https://easyhouse.homes/ia/contrato-compra-imovel-japao.md) — página: https://easyhouse.homes/contrato-compra-imovel-japao
 - [Terreno e direitos no Japão: o que conferir antes de comprar](https://easyhouse.homes/ia/terreno-e-direitos-imovel-japao.md) — página: https://easyhouse.homes/terreno-e-direitos-imovel-japao
 
@@ -46,7 +46,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Dívidas, cartões e CIC no financiamento de casa no Japão](https://easyhouse.homes/ia/respostas/dividas-cartoes-e-historico-de-credito.md) — página: https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito
 - [Do contrato às chaves: etapas, taxas e inkan no Japão](https://easyhouse.homes/ia/respostas/do-contrato-a-entrega-das-chaves.md) — página: https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves
 - [Como escolher a casa no Japão: terreno, riscos e casa usada](https://easyhouse.homes/ia/respostas/escolha-do-imovel.md) — página: https://easyhouse.homes/respostas/escolha-do-imovel
-- [Impostos, dedução e subsídio na compra de casa no Japão](https://easyhouse.homes/ia/respostas/impostos-deducao-e-subsidio.md) — página: https://easyhouse.homes/respostas/impostos-deducao-e-subsidio
+- [IPTU, impostos, dedução e subsídio da casa no Japão](https://easyhouse.homes/ia/respostas/impostos-deducao-e-subsidio.md) — página: https://easyhouse.homes/respostas/impostos-deducao-e-subsidio
 - [Proposta, desconto e sinal na compra de casa no Japão](https://easyhouse.homes/ia/respostas/proposta-negociacao-e-sinal.md) — página: https://easyhouse.homes/respostas/proposta-negociacao-e-sinal
 - [Quem pode comprar casa no Japão e o que o banco analisa](https://easyhouse.homes/ia/respostas/quem-pode-comprar-e-analise-do-banco.md) — página: https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco
 - [Seguro de incêndio, terremoto e 団信 na casa própria](https://easyhouse.homes/ia/respostas/seguro-de-incendio-terremoto-e-danshin.md) — página: https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin

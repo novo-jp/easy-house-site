@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-17.
 
 # Casa nova, usada ou sob encomenda no Japão: como escolher
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · atualizado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 
 **No Japão há três caminhos: a casa pronta vendida pela construtora (建売住宅, tateuri), a casa usada (中古住宅, chūko) e a casa construída sob encomenda num terreno seu (注文住宅, chūmon).** Mudam o prazo até a mudança, o que você consegue escolher e onde está o risco.
 
@@ -38,7 +38,7 @@ Depende do prazo, do orçamento total (não só do preço) e de quanto você que
 - [住宅の品質確保の促進等に関する法律 (e-Gov)](https://laws.e-gov.go.jp/law/411AC0000000081)
 - [宅地建物取引業法 (e-Gov)](https://laws.e-gov.go.jp/law/327AC1000000176)
 
-Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 

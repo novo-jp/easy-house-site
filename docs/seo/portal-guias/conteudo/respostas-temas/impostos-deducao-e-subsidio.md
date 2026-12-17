@@ -6,8 +6,8 @@ contentType: tema
 ordem: 8
 assunto: Impostos, dedução e subsídio
 cluster: respostas
-title: Impostos, dedução e subsídio na compra de casa no Japão
-h1: Impostos, dedução do financiamento e subsídio para casa no Japão
+title: IPTU, impostos, dedução e subsídio da casa no Japão
+h1: IPTU, impostos, dedução do financiamento e subsídio para casa no Japão
 description: Dedução do financiamento no imposto de renda, imposto de aquisição, IPTU e subsídio para casa nova no Japão, com prazos e valores de dezembro de 2026.
 summary: Dedução de 0,7% do saldo, imposto de aquisição, IPTU, subsídio de casa nova e os prazos de cada um.
 sourceFiles:

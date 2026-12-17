@@ -94,7 +94,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 - [不動産登記: registro do imóvel](https://easyhouse.homes/dicionario-imobiliario/toki)
 - [Dúvidas frequentes](https://easyhouse.homes/duvidas)
 - [Do contrato à entrega das chaves: etapas, taxas e carimbo (inkan)](https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves)
-- [Impostos, dedução do financiamento e subsídio para casa no Japão](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio)
+- [IPTU, impostos, dedução do financiamento e subsídio para casa no Japão](https://easyhouse.homes/respostas/impostos-deducao-e-subsidio)
 - [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
 
 ---

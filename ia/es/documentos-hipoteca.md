@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/documentos-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-11-14.
+> Actualizado el 2026-12-17.
 
 # Documentos para una hipoteca en Japón
 
-Actualizado el 14/11/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
 
 Cada banco tiene su lista, y tu asesor te envía la lista exacta de tu caso. Esta es la base que Easy House usa con sus clientes: te sirve para ir separando los papeles.
 
