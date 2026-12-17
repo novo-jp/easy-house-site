@@ -18,7 +18,7 @@ import { lerFiltros, resolverLocal, buscar, facetas, diagnosticoVazio, filtrosAt
          filtrosParaParams, idadeDoAcervo, ORDENS, ORDEM_PADRAO, chave } from '../lib/casas-busca.mjs';
 import { documento, esc, SITE, ICONE_WA } from '../lib/casas-html.mjs';
 import { paginaCidade, paginaProvincia, paginaHub, paginaTipo, acharCidade, acharProvincia,
-         cidadesComPagina, CAMINHOS, CAMINHO_BASE as CIDADE_BASE, MINIMO_PARA_SITEMAP } from '../lib/casas-cidade.mjs';
+         cidadesComPagina, CAMINHOS, CAMINHO_BASE as CIDADE_BASE, MINIMO_PARA_SITEMAP, ORGANIZACAO } from '../lib/casas-cidade.mjs';
 import { navEs, drawerEs, footEs } from '../lib/layout-es.mjs';
 import { carregarAlugueis } from '../lib/aluguel-fonte.mjs';
 
@@ -158,6 +158,68 @@ function estadoVazio(f, ordem, diag, rot, total) {
   </div>`;
 }
 
+/* ── Texto abaixo das casas ──────────────────────────────────── */
+
+/** "A, B e C" */
+const lista = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} e ${xs.at(-1)}` : xs[0] || '');
+
+/* Cidades citadas no texto, na ordem em que o público as procura. Só entra a
+   que tem casas suficientes hoje (a mesma regra do sitemap), para o texto
+   nunca prometer cidade sem imóvel. */
+const CIDADES_CITADAS = {
+  aichi: ['nagoya', 'toyota', 'okazaki', 'toyohashi', 'nishio', 'anjo', 'kariya', 'hekinan', 'ichinomiya', 'kasugai'],
+  mie: ['suzuka', 'yokkaichi', 'tsu', 'kuwana'],
+};
+const MAPA = 'https://www.google.com/maps/search/%E6%84%9B%E7%9F%A5%E7%9C%8C%E7%A2%A7%E5%8D%97%E5%B8%82%E5%85%A5%E8%88%B9%E7%94%BA4-37-2';
+
+/**
+ * Quem é a Easy House, onde atende e como ajuda a financiar. Antes deste bloco
+ * (17/12/2026) a página não dizia "casas à venda", "financiamento" nem
+ * "estrangeiros" em nenhum texto visível. "Casas à venda em <cidade>" continua
+ * sendo o alvo das páginas de cidade; aqui as cidades só aparecem no texto.
+ */
+export function textoSobreACompra(todas) {
+  const frases = Object.entries(CIDADES_CITADAS).map(([prov, ordem]) => {
+    const casas = todas.filter((c) => chave(c.prefeitura || '') === prov);
+    const comCasas = new Map(cidadesComPagina(casas, MINIMO_PARA_SITEMAP).map((c) => [c.chave, c.nome]));
+    const nomes = ordem.filter((k) => comCasas.has(k)).map((k) => esc(comCasas.get(k)));
+    if (!casas.length) return null;
+    const nome = esc(casas[0].prefeitura);
+    const casa = casas.length === 1 ? 'casa à venda' : 'casas à venda';
+    return `<a href="${CAMINHOS.pt.hub}/${prov}">${casas.length.toLocaleString('pt-BR')} ${casa} em ${nome}</a>${nomes.length ? `, em cidades como ${lista(nomes)}` : ''}`;
+  }).filter(Boolean);
+  const wa = `https://wa.me/${casasConfig.whatsapp.numero}?text=${encodeURIComponent('Olá! Procuro uma casa para comprar e não encontrei no site. Podem me ajudar?')}`;
+
+  return `
+  <section class="section section--narrow busca-editorial sobre-compra" aria-labelledby="sobre-compra-t">
+    <h2 class="h-section" id="sobre-compra-t">Casas à venda no Japão, com atendimento em português</h2>
+    <p class="lead">A Easy House ajuda brasileiros, latinos e outros estrangeiros a comprar a casa própria no Japão. Atendemos em português, espanhol, inglês e japonês, da escolha do imóvel até a entrega das chaves.</p>
+    <div class="sobre-compra__grade">
+      <div>
+        <h3>Cidades onde temos casas</h3>
+        ${frases.length ? `<p>Hoje são ${frases.join('. Também há ')}.</p>` : ''}
+        <p>Há casas novas e usadas. Cada anúncio mostra o preço, a planta e uma estimativa da parcela.</p>
+      </div>
+      <div>
+        <h3>Financiamento imobiliário para estrangeiros</h3>
+        <p>Temos consultor de financiamento certificado no Japão (<span lang="ja">住宅ローンアドバイザー</span>). Explicamos os documentos, falamos com o banco em japonês e acompanhamos a análise. A aprovação é sempre decisão do banco.</p>
+        <p class="sobre-compra__links"><a href="/simular">Simular o financiamento</a> · <a href="/financiamento-imovel-japao">Como funciona</a></p>
+      </div>
+      <div>
+        <h3>Não achou a casa que procura?</h3>
+        <p>Temos acesso a outras casas além das publicadas aqui. Diga a cidade, o preço e o tamanho que você quer, e a gente procura.</p>
+        <p class="sobre-compra__links"><a href="${wa}" rel="nofollow" data-cta="texto_busca">Pedir uma busca pelo WhatsApp</a></p>
+      </div>
+      <div>
+        <h3>Onde fica a Easy House</h3>
+        <p>Nossa sede fica em Hekinan, na província de Aichi, ao lado de Takahama, Anjo e Nishio.</p>
+        <address><span lang="ja">愛知県碧南市入船町4丁目37-2</span><br/><a href="tel:${ORGANIZACAO.telephone.replace(/-/g, '')}">080-2886-7708</a></address>
+        <p class="sobre-compra__links"><a href="${MAPA}" target="_blank" rel="noopener">Ver no mapa</a> · <a href="/sobre">Conheça a empresa</a></p>
+      </div>
+    </div>
+  </section>`;
+}
+
 /* ── Página ──────────────────────────────────────────────────── */
 
 export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) {
@@ -169,7 +231,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
   const temFiltro = filtrosAtivos(f).length > 0 || pedido.pagina > 1 || ordem !== ORDEM_PADRAO;
 
   const titulo = `Casas à venda em ${provTexto} | ${r.totalAcervo} imóveis em português | EASY HOUSE`;
-  const descricao = `Busque entre ${r.totalAcervo} casas à venda em ${provTexto} por cidade, preço e planta. Fotos, terreno, área construída e uma estimativa mensal, em português, pela Easy House.`;
+  const descricao = `${r.totalAcervo} casas à venda em ${provTexto}, com preço, planta e parcela estimada. Atendimento em português e ajuda com o financiamento para estrangeiros.`;
 
   // cidades agrupadas por província, com contagem para os filtros atuais
   const porProv = new Map();
@@ -198,7 +260,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
 <main id="main" class="busca">
   <header class="busca-topo">
     <h1>Encontre sua casa no Japão, <em>sem se perder no japonês</em></h1>
-    <p class="busca-topo__sub">Pesquise por cidade, preço e tamanho. A Easy House explica os detalhes em português.</p>
+    <p class="busca-topo__sub">Casas à venda em ${esc(provTexto)}. Pesquise por cidade, preço e tamanho: a Easy House explica tudo em português.</p>
 
     <form class="busca-rapida" method="get" action="${CAMINHO}" id="formBusca" role="search" aria-label="Busca rápida de casas">
       <div class="campo campo--local">
@@ -378,6 +440,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
         `<a href="${CIDADE_BASE}/${esc(c.chave)}">${esc(c.nome)} <span class="cidades-links__n">${c.total}</span></a>`).join('\n      ')}
     </p>
   </section>
+${textoSobreACompra(todas)}
 
   <section class="section section--narrow busca-editorial" aria-labelledby="ajuda-t">
     <h2 class="h-section" id="ajuda-t">Como usar esta busca</h2>
@@ -397,8 +460,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
   <button class="btn btn--ghost btn--sm" type="button" id="bandejaLimpar">Limpar</button>
 </div>`;
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
+  const colecao = {
     '@type': 'CollectionPage',
     name: `Casas à venda em ${provTexto}`,
     description: descricao,
@@ -407,6 +469,7 @@ export function paginaLista({ todas, pedido, r, fac, rot, precoOpcoes, agora }) 
     mainEntity: { '@type': 'ItemList', numberOfItems: r.total,
       itemListElement: r.itens.slice(0, 10).map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/comprar/imoveis/${c.slug}`, name: c.titulo })) }
   };
+  const jsonLd = { '@context': 'https://schema.org', '@graph': [ORGANIZACAO, colecao] };
 
   return documento({
     titulo, descricao,

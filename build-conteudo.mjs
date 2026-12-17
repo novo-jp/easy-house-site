@@ -177,7 +177,7 @@ ${hreflang}
 <meta property="og:image" content="${SITE}/images/opt/consultoria-1024.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="stylesheet" href="/theme-v2.css?v=10"/>
-<link rel="stylesheet" href="/casas.css?v=15"/>
+<link rel="stylesheet" href="/casas.css?v=16"/>
 <style>
 .resposta {
   padding: 22px 24px; border-radius: var(--radius-lg); margin: 26px 0 8px;

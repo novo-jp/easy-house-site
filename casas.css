@@ -566,6 +566,14 @@ body.tem-bandeja { padding-bottom: 90px; }
 .busca-editorial .btn-row { flex-wrap: wrap; }
 .busca-editorial__link a { color: var(--teal); text-decoration: underline; }
 
+/* Texto abaixo das casas: quem somos, cidades, financiamento e endereço (17/12/2026) */
+.sobre-compra__grade { display: grid; gap: 28px 40px; margin-top: 26px; }
+@media (min-width: 760px) { .sobre-compra__grade { grid-template-columns: 1fr 1fr; } }
+.sobre-compra h3 { font-size: 1.08rem; line-height: 1.35; margin: 0 0 8px; color: var(--pearl); }
+.sobre-compra__grade p, .sobre-compra address { margin: 0 0 8px; color: var(--pearl-dim); line-height: 1.65; font-style: normal; }
+.sobre-compra__grade a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+.sobre-compra__links a, .sobre-compra address a { display: inline-block; padding-block: 8px; }
+
 /* ── Comparação (/comparar) ────────────────────────────────── */
 .comparar { max-width: var(--wrap); margin-inline: auto; padding: calc(var(--nav-h) + 18px) var(--pad-x) 60px; }
 .comparar h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin-bottom: 6px; }
