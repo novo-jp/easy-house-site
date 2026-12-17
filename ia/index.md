@@ -53,10 +53,14 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 
 ## Blog
 
+- [Casa abandonada no Japão (akiya): vale a pena comprar?](https://easyhouse.homes/ia/blog/casa-abandonada-akiya-japao.md) — página: https://easyhouse.homes/blog/casa-abandonada-akiya-japao
 - [Casa usada no Japão: o que verificar sobre terremotos](https://easyhouse.homes/ia/blog/casa-usada-antiga-e-terremoto.md) — página: https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto
 - [Checklist da primeira visita a uma casa no Japão (内見)](https://easyhouse.homes/ia/blog/checklist-primeira-visita-casa.md) — página: https://easyhouse.homes/blog/checklist-primeira-visita-casa
 - [Como ler um anúncio de casa em japonês: preço, área e terreno](https://easyhouse.homes/ia/blog/como-ler-anuncio-imobiliario-japones.md) — página: https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones
+- [Comprar apartamento no Japão: preço, condomínio e cuidados](https://easyhouse.homes/ia/blog/comprar-apartamento-no-japao.md) — página: https://easyhouse.homes/blog/comprar-apartamento-no-japao
+- [Comprar casa ou continuar no aluguel no Japão? Faça a conta](https://easyhouse.homes/ia/blog/comprar-ou-alugar-casa-japao.md) — página: https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao
 - [Hazard map: como saber se a casa fica em área de risco no Japão](https://easyhouse.homes/ia/blog/hazard-map-antes-de-comprar.md) — página: https://easyhouse.homes/blog/hazard-map-antes-de-comprar
+- [Imobiliária com atendimento em português no Japão: como escolher](https://easyhouse.homes/ia/blog/imobiliaria-atendimento-em-portugues-japao.md) — página: https://easyhouse.homes/blog/imobiliaria-atendimento-em-portugues-japao
 - [O que é 足場 (ashiba)? Andaime de obra](https://easyhouse.homes/ia/blog/o-que-e-ashiba.md) — página: https://easyhouse.homes/blog/o-que-e-ashiba
 - [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/ia/blog/o-que-e-atamakin.md) — página: https://easyhouse.homes/blog/o-que-e-atamakin
 - [O que é 売買契約 (baibai keiyaku)? Contrato de compra e venda](https://easyhouse.homes/ia/blog/o-que-e-baibai-keiyaku.md) — página: https://easyhouse.homes/blog/o-que-e-baibai-keiyaku
@@ -157,6 +161,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [O que é 在留カード (zairyū kādo)? Cartão de residência](https://easyhouse.homes/ia/blog/o-que-e-zairyu-card.md) — página: https://easyhouse.homes/blog/o-que-e-zairyu-card
 - [O que significa 3LDK, 4LDK e S nas plantas japonesas](https://easyhouse.homes/ia/blog/o-que-significa-3ldk.md) — página: https://easyhouse.homes/blog/o-que-significa-3ldk
 - [Perguntas para fazer à imobiliária antes de assinar no Japão](https://easyhouse.homes/ia/blog/perguntas-para-imobiliaria-antes-contrato.md) — página: https://easyhouse.homes/blog/perguntas-para-imobiliaria-antes-contrato
+- [Quanto custa um terreno e construir casa no Japão em 2026](https://easyhouse.homes/ia/blog/quanto-custa-terreno-e-construir-casa-japao.md) — página: https://easyhouse.homes/blog/quanto-custa-terreno-e-construir-casa-japao
 
 ## Dicionário imobiliário: termos
 

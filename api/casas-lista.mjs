@@ -193,7 +193,7 @@ export function textoSobreACompra(todas) {
   return `
   <section class="section section--narrow busca-editorial sobre-compra" aria-labelledby="sobre-compra-t">
     <h2 class="h-section" id="sobre-compra-t">Casas à venda no Japão, com atendimento em português</h2>
-    <p class="lead">A Easy House é uma imobiliária no Japão que ajuda brasileiros, latinos e outros estrangeiros a comprar a casa própria. Atendemos em português, espanhol, inglês e japonês, da escolha do imóvel até a entrega das chaves.</p>
+    <p class="lead">A Easy House é uma <a href="/blog/imobiliaria-atendimento-em-portugues-japao" style="color:var(--teal);text-decoration:underline">imobiliária com atendimento em português no Japão</a> que ajuda brasileiros, latinos e outros estrangeiros a comprar a casa própria. Também atendemos em espanhol, inglês e japonês, da escolha do imóvel até a entrega das chaves.</p>
     <div class="sobre-compra__grade">
       <div>
         <h3>Cidades onde temos casas</h3>
@@ -448,6 +448,7 @@ ${textoSobreACompra(todas)}
       <a class="btn btn--ghost" href="/favoritos">Meus favoritos <span data-contador-favoritos hidden></span></a>
     </p>
     <p class="busca-editorial__link"><a href="/quanto-custa-casa-japao">Quanto custa comprar uma casa no Japão →</a></p>
+    <p class="busca-editorial__link"><a href="/blog/comprar-ou-alugar-casa-japao">Comprar ou continuar no aluguel: faça a conta →</a></p>
   </section>
 </main>
 

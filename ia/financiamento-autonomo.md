@@ -56,6 +56,9 @@ Não. O dono de empresa costuma receber salário da própria empresa, e o banco 
 - [事前審査 (pré-análise do financiamento)](https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa)
 - [手付金 (sinal pago no contrato)](https://easyhouse.homes/dicionario-imobiliario/tetsukekin)
 - [Checklist para a primeira visita a uma casa](https://easyhouse.homes/blog/checklist-primeira-visita-casa)
+- [Comprar ou continuar no aluguel: a conta em 5, 10 e 20 anos](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao)
+- [Quanto custa um terreno e construir casa no Japão](https://easyhouse.homes/blog/quanto-custa-terreno-e-construir-casa-japao)
+- [Comprar apartamento no Japão: preço e condomínio](https://easyhouse.homes/blog/comprar-apartamento-no-japao)
 
 ---
 

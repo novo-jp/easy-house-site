@@ -21,11 +21,11 @@ Dá para propor. A proposta de compra (買付証明書) pode trazer um valor men
 
 ### Comprar casa no Japão vale a pena?
 
-Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Compare o total por mês (parcela, imposto anual, seguro e manutenção) com o aluguel e lembre que os custos da compra são pagos no começo: quanto mais anos na casa, mais eles se diluem. Quem vende cedo pode receber menos do que pagou. [As contas para decidir](https://easyhouse.homes/guia-comprar-casa-japao) · [Simular minha parcela](https://easyhouse.homes/simular)
+Depende de quanto tempo você pretende ficar e de quanto paga hoje de aluguel. Compare o total por mês (parcela, imposto anual, seguro e manutenção) com o aluguel e lembre que os custos da compra são pagos no começo: quanto mais anos na casa, mais eles se diluem. Quem vende cedo pode receber menos do que pagou. [Comprar ou continuar no aluguel: a conta em 5, 10 e 20 anos](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao) · [Simular minha parcela](https://easyhouse.homes/simular)
 
 ### Vale a pena comprar uma casa abandonada (akiya) no Japão?
 
-O preço baixo não conta tudo. Akiya (空き家) é casa vazia, muitas vezes antiga e em área rural. Antes de decidir, some a reforma e confira a norma sísmica, a frente para a rua, água e esgoto, e se a lei permite reconstruir no terreno. O financiamento costuma ser mais difícil, porque o banco também avalia o imóvel. Algumas prefeituras anunciam essas casas num cadastro próprio (空き家バンク). [O que verificar numa casa antiga](https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto) · [Terreno e direitos](https://easyhouse.homes/terreno-e-direitos-imovel-japao)
+O preço baixo não conta tudo. Akiya (空き家) é casa vazia, muitas vezes antiga e em área rural. Antes de decidir, some a reforma e confira a norma sísmica, a frente para a rua, água e esgoto, e se a lei permite reconstruir no terreno. O financiamento costuma ser mais difícil, porque o banco também avalia o imóvel. Algumas prefeituras anunciam essas casas num cadastro próprio (空き家バンク). [Akiya: quanto custa e o que conferir](https://easyhouse.homes/blog/casa-abandonada-akiya-japao)
 
 ### Vale a pena comprar casa usada?
 

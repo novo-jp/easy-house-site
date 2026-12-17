@@ -116,6 +116,9 @@ const APROFUNDAR_PT = [
   ['/dicionario-imobiliario/jizen-shinsa', '事前審査 (pré-análise do financiamento)'],
   ['/dicionario-imobiliario/tetsukekin', '手付金 (sinal pago no contrato)'],
   ['/blog/checklist-primeira-visita-casa', 'Checklist para a primeira visita a uma casa'],
+  ['/blog/comprar-ou-alugar-casa-japao', 'Comprar ou continuar no aluguel: a conta em 5, 10 e 20 anos'],
+  ['/blog/quanto-custa-terreno-e-construir-casa-japao', 'Quanto custa um terreno e construir casa no Japão'],
+  ['/blog/comprar-apartamento-no-japao', 'Comprar apartamento no Japão: preço e condomínio'],
 ];
 
 function pagina({ slug, titulo, descricao, h1, resposta, corpo, faq, relacionadas, lang = 'pt' }) {

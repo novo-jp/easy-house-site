@@ -1,5 +1,5 @@
 > Versão em texto da página https://easyhouse.homes/blog, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-11-02.
+> Atualizado em 2026-12-17.
 
 # Blog da Easy House: casa própria no Japão na prática
 
@@ -7,6 +7,11 @@ Artigos sobre o que aparece no caminho de quem compra casa no Japão: como ler u
 
 ## Artigos
 
+- [Casa abandonada no Japão (akiya): vale a pena comprar?](https://easyhouse.homes/blog/casa-abandonada-akiya-japao) (17/12/2026) — Por que existem casas tão baratas, o que entra na conta além do preço e o que conferir antes de comprar.
+- [Comprar apartamento no Japão: quanto custa e o que conferir](https://easyhouse.homes/blog/comprar-apartamento-no-japao) (17/12/2026) — Preços em Aichi e Mie, o peso do condomínio no mês e o que conferir no prédio antes de assinar.
+- [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao) (17/12/2026) — A conta em 5, 10 e 20 anos, os custos que a parcela não mostra e quando o aluguel é a melhor escolha.
+- [Imobiliária com atendimento em português no Japão](https://easyhouse.homes/blog/imobiliaria-atendimento-em-portugues-japao) (17/12/2026) — O que uma imobiliária para brasileiros deve fazer por você, como conferir a licença e quanto ela pode cobrar.
+- [Quanto custa comprar um terreno e construir uma casa no Japão?](https://easyhouse.homes/blog/quanto-custa-terreno-e-construir-casa-japao) (17/12/2026) — Preço do terreno por cidade em Aichi e Mie, custo médio da obra e os gastos que ficam fora do orçamento.
 - [Casa usada no Japão: o que verificar sobre terremotos antes de comprar](https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto) (02/11/2026) — As normas de 1981 e 2000, os documentos que mostram a data da casa e o que conferir na visita e na vistoria.
 - [Checklist da primeira visita a uma casa no Japão](https://easyhouse.homes/blog/checklist-primeira-visita-casa) (02/11/2026) — O que levar, o que olhar e o que perguntar na visita — da rua ao telhado.
 - [Como ler um anúncio de casa em japonês, campo por campo](https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones) (02/11/2026) — Preço em 万円, minutos a pé, idade, áreas, zoneamento, frente para a rua: o anúncio campo por campo.
@@ -143,7 +148,7 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 - [O que é 定期借家契約 (teiki shakka keiyaku)? Aluguel com data para acabar](https://easyhouse.homes/blog/o-que-e-teiki-shakka) — Contrato de aluguel que termina na data marcada, sem renovação.
 - [O que é 家賃保証会社 (yachin hoshō gaisha)? Empresa que garante o aluguel](https://easyhouse.homes/blog/o-que-e-yachin-hosho) — Empresa que paga o aluguel ao dono se o inquilino atrasar, e depois cobra dele.
 
-Atualizado em 15/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
+Atualizado em 17/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 
 ---
 

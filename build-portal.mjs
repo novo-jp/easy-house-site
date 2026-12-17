@@ -109,13 +109,13 @@ function destino(ref) {
  */
 const ETAPAS = [
   { id: 'comece-aqui', titulo: '1. Comece aqui', texto: 'O mapa da compra inteira e quanto ela custa além do preço da casa.',
-    refs: ['/guia-comprar-casa-japao', '/quanto-custa-casa-japao', '/simular', '/duvidas'] },
+    refs: ['/guia-comprar-casa-japao', '/quanto-custa-casa-japao', 'EH-ED-125', 'EH-ED-128', '/simular', '/duvidas'] },
   { id: 'preparacao-financeira', titulo: '2. Preparação financeira', texto: 'Antes de visitar casas: quanto o banco libera para a sua renda, o que ele analisa e que documentos separar.',
     refs: ['/financiamento-imovel-japao', '/renda-minima-financiamento', '/documentos-financiamento', 'EH-ED-048', 'EH-ED-049',
       '/financiamento-trabalho-haken', '/financiamento-autonomo', 'EH-ED-022'] },
   { id: 'escolhendo-o-imovel', titulo: '3. Escolhendo o imóvel', texto: 'Ler o anúncio, visitar, conferir o terreno e os riscos naturais do endereço.',
     refs: ['EH-ED-009', 'EH-ED-010', 'EH-ED-098', 'EH-ED-099', 'EH-ED-100', 'EH-ED-102', 'EH-ED-109', 'EH-ED-058', 'EH-ED-059',
-      'EH-DIC-SETSUDO', 'EH-ED-088', '/casas-a-venda'] },
+      'EH-DIC-SETSUDO', 'EH-ED-088', 'EH-ED-124', 'EH-ED-126', 'EH-ED-127', '/casas-a-venda'] },
   { id: 'contrato-e-chaves', titulo: '4. Contrato e chaves', texto: 'Da proposta ao registro: cada documento que você vai assinar e o que ele muda.',
     refs: ['EH-ED-011', 'EH-ED-050', 'EH-ED-051', 'EH-ED-052', 'EH-ED-053', 'EH-ED-054', 'EH-ED-056', 'EH-ED-057', 'EH-ED-113'] },
   { id: 'custos-e-pos-compra', titulo: '5. Custos e depois da compra', texto: 'Comissão, impostos e o que muda quando a casa é sua.',

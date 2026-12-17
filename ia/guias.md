@@ -13,6 +13,8 @@ O mapa da compra inteira e quanto ela custa além do preço da casa.
 
 - [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao) (Guia) — Brasileiro pode comprar casa no Japão? Pode. Veja as 7 etapas, do imóvel às chaves, se vale a pena, o financiamento e os custos além do preço.
 - [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
+- [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao) (Blog) — A conta em 5, 10 e 20 anos, os custos que a parcela não mostra e quando o aluguel é a melhor escolha.
+- [Imobiliária com atendimento em português no Japão](https://easyhouse.homes/blog/imobiliaria-atendimento-em-portugues-japao) (Blog) — O que uma imobiliária para brasileiros deve fazer por você, como conferir a licença e quanto ela pode cobrar.
 - [Simulador de financiamento](https://easyhouse.homes/simular) (Ferramenta) — Em um minuto, a faixa de imóvel compatível com a parcela que cabe no seu mês. Não pede documento.
 - [Dúvidas frequentes](https://easyhouse.homes/duvidas) (Dúvidas) — Respostas curtas sobre compra, financiamento, contrato, custos e o que vem depois das chaves.
 
@@ -43,6 +45,9 @@ Ler o anúncio, visitar, conferir o terreno e os riscos naturais do endereço.
 - [借地権: direito de uso de terreno arrendado](https://easyhouse.homes/dicionario-imobiliario/shakuchiken) (Dicionário) — Direito de usar o terreno de outra pessoa para ter uma casa nele. Mais barato, mas com aluguel, prazo e regras do dono.
 - [接道義務: obrigação de frente para a via](https://easyhouse.homes/dicionario-imobiliario/setsudo-gimu) (Dicionário) — O terreno precisa encostar 2 m numa via de 4 m ou mais para receber construção. Sem isso, 再建築不可.
 - [市街化調整区域: área de controle da urbanização](https://easyhouse.homes/dicionario-imobiliario/shigaika-chosei-kuiki) (Dicionário) — Área definida para conter a urbanização: construir ou reconstruir depende de autorização.
+- [Casa abandonada no Japão (akiya): vale a pena comprar?](https://easyhouse.homes/blog/casa-abandonada-akiya-japao) (Blog) — Por que existem casas tão baratas, o que entra na conta além do preço e o que conferir antes de comprar.
+- [Comprar apartamento no Japão: quanto custa e o que conferir](https://easyhouse.homes/blog/comprar-apartamento-no-japao) (Blog) — Preços em Aichi e Mie, o peso do condomínio no mês e o que conferir no prédio antes de assinar.
+- [Quanto custa comprar um terreno e construir uma casa no Japão?](https://easyhouse.homes/blog/quanto-custa-terreno-e-construir-casa-japao) (Blog) — Preço do terreno por cidade em Aichi e Mie, custo médio da obra e os gastos que ficam fora do orçamento.
 - [Casas à venda por cidade](https://easyhouse.homes/casas-a-venda) (Guia) — Aichi e Mie: quantidade de casas, faixa de preço e estações de cada cidade.
 
 ## 4. Contrato e chaves
