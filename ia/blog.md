@@ -148,7 +148,7 @@ Cada termo do [dicionário imobiliário](https://easyhouse.homes/dicionario-imob
 - [O que é 定期借家契約 (teiki shakka keiyaku)? Aluguel com data para acabar](https://easyhouse.homes/blog/o-que-e-teiki-shakka) — Contrato de aluguel que termina na data marcada, sem renovação.
 - [O que é 家賃保証会社 (yachin hoshō gaisha)? Empresa que garante o aluguel](https://easyhouse.homes/blog/o-que-e-yachin-hosho) — Empresa que paga o aluguel ao dono se o inquilino atrasar, e depois cobra dele.
 
-Atualizado em 17/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
+Atualizado em 19/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 
 ---
 

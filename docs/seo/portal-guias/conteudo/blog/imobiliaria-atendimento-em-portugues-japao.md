@@ -18,7 +18,7 @@ references:
 author: EASY HOUSE
 reviewer: sem revisor nomeado
 publishedAt: 2026-12-17
-updatedAt: 2026-12-17
+updatedAt: 2026-12-19
 status: publicado
 relatedIds:
   - EH-ED-113
@@ -51,7 +51,7 @@ Intérprete ajuda, mas não basta. Quem atende precisa conhecer contrato, financ
 
 Toda empresa que intermedeia compra e venda de imóveis no Japão precisa de licença (宅地建物取引業免許). Confira em três passos:
 
-1. **Ache o número.** Ele aparece no site e na parede do escritório, num formato como ○○県知事(1)第0000号. O nosso está no rodapé desta página.
+1. **Ache o número.** Ele aparece no site e na parede do escritório, num formato como ○○県知事(1)第0000号. O da Easy House está no rodapé desta página: 沖縄県知事(1)第5984号, em nome do 株式会社movO, empresa em cuja diretoria a Easy House tem um diretor externo (社外取締役). A explicação completa está em [sobre a Easy House](/sobre).
 2. **Entenda o número entre parênteses.** Ele sobe a cada renovação da licença. (1) quer dizer que a empresa está no primeiro período, não que seja pior.
 3. **Busque no sistema do governo.** O Ministério de Infraestrutura tem uma [busca pública](https://etsuran2.mlit.go.jp/TAKKEN/), em japonês.
 

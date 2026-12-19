@@ -69,7 +69,11 @@ Português · Español · English · 日本語
 
 ### 対応エリア Área de atendimento
 
-全国対応 — Todo o Japão. A lista de apartamentos publicada no site é focada na província de Aichi.
+全国対応 — Todo o Japão. A lista de casas publicada no site é focada nas províncias de Aichi e Mie.
+
+### 宅建業免許 Licença de imobiliária
+
+沖縄県知事(1)第5984号, em nome do 株式会社movO. A direção da Easy House integra a diretoria da movO como diretor externo (社外取締役), e as intermediações de compra e venda são feitas com essa licença.
 
 ## Qualquer dúvida, é só chamar
 

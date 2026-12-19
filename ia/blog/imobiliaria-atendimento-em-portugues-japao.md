@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/blog/imobiliaria-atendimento-em-portugues-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-17.
+> Atualizado em 2026-12-19.
 
 # Imobiliária com atendimento em português no Japão
 
-Publicado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · atualizado em 19/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 
 **Quem procura uma imobiliária brasileira no Japão quer, no fundo, duas coisas: entender tudo na própria língua e ter alguém que resolva em japonês.** É esse o trabalho da Easy House. Somos uma imobiliária com atendimento em português, espanhol, inglês e japonês, com escritório em Hekinan, Aichi. Abaixo, o que esperar desse serviço e como conferir qualquer empresa antes de assinar, inclusive a nossa.
 
@@ -25,7 +25,7 @@ Intérprete ajuda, mas não basta. Quem atende precisa conhecer contrato, financ
 
 Toda empresa que intermedeia compra e venda de imóveis no Japão precisa de licença (宅地建物取引業免許). Confira em três passos:
 
-1. **Ache o número.** Ele aparece no site e na parede do escritório, num formato como ○○県知事(1)第0000号. O nosso está no rodapé desta página.
+1. **Ache o número.** Ele aparece no site e na parede do escritório, num formato como ○○県知事(1)第0000号. O da Easy House está no rodapé desta página: 沖縄県知事(1)第5984号, em nome do 株式会社movO, empresa em cuja diretoria a Easy House tem um diretor externo (社外取締役). A explicação completa está em [sobre a Easy House](https://easyhouse.homes/sobre) .
 2. **Entenda o número entre parênteses.** Ele sobe a cada renovação da licença. (1) quer dizer que a empresa está no primeiro período, não que seja pior.
 3. **Busque no sistema do governo.** O Ministério de Infraestrutura tem uma [busca pública](https://etsuran2.mlit.go.jp/TAKKEN/) , em japonês.
 
@@ -71,7 +71,7 @@ Não. Ajuda saber o básico para o dia a dia, mas a compra pode ser feita com at
 - [宅地建物取引業法 (lei das imobiliárias), art. 3, 35, 37 e 46 (e-Gov)](https://laws.e-gov.go.jp/law/327AC1000000176)
 - [国土交通省 — teto da comissão](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001749923.pdf)
 
-Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 19/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
 
 ## Continue lendo
 
