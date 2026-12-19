@@ -3,7 +3,7 @@
 
 # O que é フラット35 (furatto sanjūgo)? Financiamento de taxa fixa por até 35 anos
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** フラット35
 - **Leitura:** フラットさんじゅうご · furatto sanjūgo

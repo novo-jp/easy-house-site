@@ -3,7 +3,7 @@
 
 # Do contrato à entrega das chaves: etapas, taxas e carimbo (inkan)
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **Da proposta à entrega são cinco etapas e, em média, de 1 a 1,5 mês.** Além do preço da casa, conte com taxas de 7% a 10%, que muitos bancos financiam junto.
 

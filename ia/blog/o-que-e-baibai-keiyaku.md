@@ -3,7 +3,7 @@
 
 # O que é 売買契約 (baibai keiyaku)? Contrato de compra e venda
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 売買契約
 - **Leitura:** ばいばいけいやく · baibai keiyaku

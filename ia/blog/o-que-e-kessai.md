@@ -3,7 +3,7 @@
 
 # O que é 決済 (kessai)? Liquidação: o dia do pagamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 決済
 - **Leitura:** けっさい · kessai

@@ -3,7 +3,7 @@
 
 # O que é 固定資産税 (kotei shisanzei)? Imposto anual sobre o imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 固定資産税
 - **Leitura:** こていしさんぜい · kotei shisanzei

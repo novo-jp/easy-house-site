@@ -3,7 +3,7 @@
 
 # O que é 引渡し (hikiwatashi)? Entrega do imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 引渡し
 - **Leitura:** ひきわたし · hikiwatashi

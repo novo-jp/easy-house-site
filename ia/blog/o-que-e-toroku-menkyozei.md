@@ -3,7 +3,7 @@
 
 # O que é 登録免許税 (tōroku menkyozei)? Imposto de registro
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 登録免許税
 - **Leitura:** とうろくめんきょぜい · tōroku menkyozei

@@ -3,7 +3,7 @@
 
 # 契約不適合責任 (keiyaku futekigō sekinin): quando o imóvel não é o do contrato
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 契約不適合責任
 - **Leitura:** けいやくふてきごうせきにん · keiyaku futekigō sekinin

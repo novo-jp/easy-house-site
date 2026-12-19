@@ -3,7 +3,7 @@
 
 # 容積率 (yōsekiritsu): quanto se pode construir somando os andares
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 容積率
 - **Leitura:** ようせきりつ · yōsekiritsu

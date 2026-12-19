@@ -3,7 +3,7 @@
 
 # IPTU, impostos, dedução do financiamento e subsídio para casa no Japão
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **Quem financia a casa onde mora pode recuperar parte do imposto todo ano: 0,7% do saldo devedor, por 10 ou 13 anos, conforme a casa.** No primeiro ano é preciso fazer a declaração (確定申告); depois, a empresa cuida disso para quem é empregado.
 

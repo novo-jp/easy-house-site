@@ -3,7 +3,7 @@
 
 # O que é 建売住宅 (tateuri jūtaku)? Casa nova vendida pronta
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 建売住宅
 - **Leitura:** たてうりじゅうたく · tateuri jūtaku

@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/financiamento-trabalho-haken, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-17.
+> Atualizado em 2026-12-19.
 
 # Trabalho em empreiteira (haken) pode financiar casa no Japão?
 
-Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 19/12/2026 · 株式会社EASY HOUSE
 
 **Resposta curta:** pode pedir, e não existe recusa automática. Mas o banco olha com atenção a estabilidade do vínculo — e é aí que o tempo de trabalho pesa.
 

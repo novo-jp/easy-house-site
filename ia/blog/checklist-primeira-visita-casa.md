@@ -3,7 +3,7 @@
 
 # Checklist da primeira visita a uma casa no Japão
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 A primeira visita (内見, naiken) costuma durar meia hora, e é fácil sair dela lembrando só da sala bonita. Esta lista ajuda a voltar para casa com as respostas que decidem a compra. Leve no celular e vá marcando.
 

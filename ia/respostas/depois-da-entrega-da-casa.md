@@ -3,7 +3,7 @@
 
 # Depois da entrega das chaves: mudança, contas e garantia da casa
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **Na primeira semana, o essencial é ligar água, luz e gás, avisar o endereço novo e testar tudo o que tem garantia.** O gás precisa de alguém em casa na abertura, e a internet pode levar semanas, então esses dois pedidos vêm antes da mudança.
 

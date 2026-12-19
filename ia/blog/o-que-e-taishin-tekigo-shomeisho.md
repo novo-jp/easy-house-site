@@ -3,7 +3,7 @@
 
 # O que é 耐震基準適合証明書 (taishin kijun tekigō shōmeisho)? Laudo de conformidade sísmica
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 耐震基準適合証明書
 - **Leitura:** たいしんきじゅんてきごうしょうめいしょ · taishin kijun tekigō shōmeisho

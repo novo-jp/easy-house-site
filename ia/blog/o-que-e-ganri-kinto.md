@@ -3,7 +3,7 @@
 
 # O que é 元利均等返済 (ganri kintō hensai)? Parcela fixa no financiamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 元利均等返済
 - **Leitura:** がんりきんとうへんさい · ganri kintō hensai

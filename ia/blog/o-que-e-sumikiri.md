@@ -3,7 +3,7 @@
 
 # O que é 隅切り (sumikiri)? Canto cortado no terreno de esquina
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 隅切り
 - **Leitura:** すみきり · sumikiri

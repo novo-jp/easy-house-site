@@ -3,7 +3,7 @@
 
 # Como analisar o terreno e os direitos de um imóvel no Japão
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 **No Japão, o terreno costuma valer tanto quanto a casa — e é nele que estão as regras que limitam reformar, reconstruir e vender depois.** Antes da proposta, vale conferir seis pontos.
 

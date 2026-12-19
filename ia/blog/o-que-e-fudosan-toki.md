@@ -3,7 +3,7 @@
 
 # O que é 不動産登記 (fudōsan tōki)? Registro do imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 不動産登記
 - **Leitura:** ふどうさんとうき · fudōsan tōki

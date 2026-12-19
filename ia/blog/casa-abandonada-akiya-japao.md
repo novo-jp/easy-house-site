@@ -3,7 +3,7 @@
 
 # Casa abandonada no Japão (akiya): vale a pena comprar?
 
-Publicado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · EASY HOUSE
 
 **Pode valer, mas raramente pelo preço do anúncio.** Akiya (空き家) é uma casa vazia. Muitas custam pouco porque são antigas, ficam longe do trabalho ou têm um problema no terreno. Antes de decidir, some a reforma, os impostos e os custos da compra, e compare com uma casa usada pronta para morar.
 

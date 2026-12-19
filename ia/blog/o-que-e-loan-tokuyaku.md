@@ -3,7 +3,7 @@
 
 # O que é ローン特約 (rōn tokuyaku)? Cláusula de financiamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** ローン特約
 - **Leitura:** ローンとくやく · rōn tokuyaku

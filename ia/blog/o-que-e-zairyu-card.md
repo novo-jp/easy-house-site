@@ -3,7 +3,7 @@
 
 # O que é 在留カード (zairyū kādo)? Cartão de residência
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 在留カード
 - **Leitura:** ざいりゅうカード · zairyū kādo

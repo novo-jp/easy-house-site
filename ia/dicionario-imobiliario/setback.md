@@ -3,7 +3,7 @@
 
 # セットバック (setto bakku): o recuo do terreno para a rua chegar a 4 m
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** セットバック
 - **Leitura:** セットバック · setto bakku

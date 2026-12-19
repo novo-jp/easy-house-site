@@ -3,7 +3,7 @@
 
 # O que é 固定金利 (kotei kinri)? Juros fixos
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 固定金利
 - **Leitura:** こていきんり · kotei kinri

@@ -3,7 +3,7 @@
 
 # Comprar apartamento no Japão: quanto custa e o que conferir
 
-Publicado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · EASY HOUSE
 
 **Um apartamento usado em Aichi custa, em média, ¥27 milhões, e um novo, perto de ¥50 milhões.** Os números são de quem comprou com Flat 35 entre abril de 2025 e março de 2026. Além da parcela, o apartamento tem condomínio e fundo de obras todo mês, para sempre. É essa conta que mais surpreende quem compara com uma casa.
 

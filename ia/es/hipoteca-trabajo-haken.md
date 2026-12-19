@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/hipoteca-trabajo-haken, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-17.
+> Actualizado el 2026-12-19.
 
 # ¿Un trabajador por contratista (haken) puede tener hipoteca en Japón?
 
-Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 19/12/2026 · 株式会社EASY HOUSE
 
 **Respuesta corta:** puede solicitarla, y no existe un rechazo automático. Pero el banco mira con atención la estabilidad del vínculo, y ahí pesa el tiempo de trabajo.
 

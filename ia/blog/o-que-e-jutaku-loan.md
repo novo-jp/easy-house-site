@@ -3,7 +3,7 @@
 
 # O que é 住宅ローン (jūtaku rōn)? Financiamento imobiliário
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 住宅ローン
 - **Leitura:** じゅうたくローン · jūtaku rōn

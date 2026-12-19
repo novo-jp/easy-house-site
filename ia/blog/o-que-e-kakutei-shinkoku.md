@@ -3,7 +3,7 @@
 
 # O que é 確定申告 (kakutei shinkoku)? Declaração do imposto de renda
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 確定申告
 - **Leitura:** かくていしんこく · kakutei shinkoku

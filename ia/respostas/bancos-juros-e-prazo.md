@@ -3,7 +3,7 @@
 
 # Juros, bancos e prazo: perguntas sobre o financiamento de casa no Japão
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **A escolha principal é entre taxa fixa, como a do Flat 35, e taxa variável, mais baixa hoje e sujeita a subir.** Nos dois casos, em geral vale a taxa do mês em que o dinheiro é liberado, e não a do dia da aprovação.
 

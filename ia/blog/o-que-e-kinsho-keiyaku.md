@@ -3,7 +3,7 @@
 
 # O que é 金銭消費貸借契約 (kinsen shōhi taishaku keiyaku)? Contrato do financiamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 金銭消費貸借契約
 - **Leitura:** きんせんしょうひたいしゃくけいやく · kinsen shōhi taishaku keiyaku

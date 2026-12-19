@@ -3,7 +3,7 @@
 
 # O que é 更新料 (kōshinryō)? Taxa de renovação do aluguel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 更新料
 - **Leitura:** こうしんりょう · kōshinryō

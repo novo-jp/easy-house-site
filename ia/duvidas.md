@@ -117,7 +117,7 @@ Pode ter: a dedução (住宅ローン控除) vale para quem financia a casa ond
 
 Não achou a sua? Veja as [perguntas reais que clientes já fizeram sobre compra e financiamento](https://easyhouse.homes/respostas).
 
-Atualizado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão. A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 17/12/2026 · EASY HOUSE. A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 

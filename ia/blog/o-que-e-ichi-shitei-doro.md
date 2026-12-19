@@ -3,7 +3,7 @@
 
 # O que é 位置指定道路 (ichi shitei dōro)? Via particular aprovada pela prefeitura
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 位置指定道路
 - **Leitura:** いちしていどうろ · ichi shitei dōro

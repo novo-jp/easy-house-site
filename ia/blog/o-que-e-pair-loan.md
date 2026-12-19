@@ -3,7 +3,7 @@
 
 # O que é ペアローン (pea rōn)? Financiamento em dupla
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** ペアローン
 - **Leitura:** pea rōn

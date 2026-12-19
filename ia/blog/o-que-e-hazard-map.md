@@ -3,7 +3,7 @@
 
 # O que é ハザードマップ (hazādo mappu)? Mapa de risco de desastres
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** ハザードマップ
 - **Leitura:** hazādo mappu

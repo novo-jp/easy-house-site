@@ -3,7 +3,7 @@
 
 # 手付金 (tetsukekin): o sinal na compra do imóvel
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 手付金
 - **Leitura:** てつけきん · tetsukekin

@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/quanto-custa-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-17.
+> Atualizado em 2026-12-19.
 
 # Quanto custa comprar uma casa no Japão
 
-Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 19/12/2026 · 株式会社EASY HOUSE
 
 Entre as **937 casas que a Easy House tem disponíveis hoje** em 48 cidades de Aichi e Mie, o preço mediano é de **¥28,800,000**. Metade custa menos que isso.
 

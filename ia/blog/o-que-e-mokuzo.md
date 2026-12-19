@@ -3,7 +3,7 @@
 
 # O que é 木造 (mokuzō)? Construção com estrutura de madeira
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 木造
 - **Leitura:** もくぞう · mokuzō

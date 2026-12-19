@@ -3,7 +3,7 @@
 
 # O que é 内見 (naiken)? Visita ao imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 内見
 - **Leitura:** ないけん · naiken

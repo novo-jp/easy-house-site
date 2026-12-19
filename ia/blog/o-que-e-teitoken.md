@@ -3,7 +3,7 @@
 
 # O que é 抵当権 (teitōken)? Garantia do banco sobre o imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 抵当権
 - **Leitura:** ていとうけん · teitōken

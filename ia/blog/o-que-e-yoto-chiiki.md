@@ -3,7 +3,7 @@
 
 # O que é 用途地域 (yōto chiiki)? Zoneamento da cidade
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 用途地域
 - **Leitura:** ようとちいき · yōto chiiki

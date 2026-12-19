@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/guia-comprar-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-17.
+> Atualizado em 2026-12-19.
 
 # Como comprar casa no Japão sendo estrangeiro
 
-Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 19/12/2026 · 株式会社EASY HOUSE
 
 **Brasileiro pode comprar casa no Japão, assim como qualquer estrangeiro.** Ser dono de imóvel não depende do tipo de visto. O que muda de pessoa para pessoa é o **financiamento** — e é por ele que a maioria das compras começa.
 

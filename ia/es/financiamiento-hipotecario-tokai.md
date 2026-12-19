@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/financiamiento-hipotecario-tokai, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-17.
+> Actualizado el 2026-12-19.
 
 # Hipoteca en Japón para extranjeros
 
-Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 19/12/2026 · 株式会社EASY HOUSE
 
 **Comprar y financiar son cosas distintas.** No hay restricción de nacionalidad para comprar una vivienda en Japón. La dificultad, cuando existe, está en el crédito, y cada banco decide con sus propios criterios.
 

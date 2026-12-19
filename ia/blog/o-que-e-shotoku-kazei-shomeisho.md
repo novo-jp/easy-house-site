@@ -3,7 +3,7 @@
 
 # O que é 所得・課税証明書 (shotoku kazei shōmeisho)? Certidão de renda e imposto
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 所得・課税証明書
 - **Leitura:** しょとく・かぜいしょうめいしょ · shotoku kazei shōmeisho

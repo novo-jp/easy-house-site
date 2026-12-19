@@ -3,7 +3,7 @@
 
 # Proposta, negociação e sinal (手付金) na compra de casa no Japão
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **O pedido de compra mostra interesse, mas não reserva a casa; o compromisso começa no contrato, com o pagamento do sinal.** O sinal sai do seu bolso, porque o dinheiro do banco só chega na entrega.
 

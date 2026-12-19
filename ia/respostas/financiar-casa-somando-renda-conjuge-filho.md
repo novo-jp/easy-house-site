@@ -3,7 +3,7 @@
 
 # Posso financiar a casa somando a minha renda com a do meu marido ou filho?
 
-Publicado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · EASY HOUSE
 
 **Na maioria dos casos, sim: dá para somar a sua renda com a do cônjuge ou com a de um filho.** As duas formas mais comuns são a soma de renda (収入合算) e o financiamento em dupla (ペアローン). Quem pode entrar, e quanto da segunda renda realmente conta, é regra de cada banco — a Easy House não é instituição financeira e não aprova crédito; quem decide é o banco.
 

@@ -3,7 +3,7 @@
 
 # O que é 不動産取得税 (fudōsan shutokuzei)? Imposto de aquisição
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 不動産取得税
 - **Leitura:** ふどうさんしゅとくぜい · fudōsan shutokuzei

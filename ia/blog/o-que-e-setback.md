@@ -3,7 +3,7 @@
 
 # O que é セットバック (setto bakku)? Recuo do terreno para alargar a via
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** セットバック
 - **Leitura:** setto bakku

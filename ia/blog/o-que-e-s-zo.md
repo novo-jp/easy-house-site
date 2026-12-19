@@ -3,7 +3,7 @@
 
 # O que é S造 (S-zō)? Estrutura de aço
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** S造
 - **Leitura:** エスぞう · S-zō

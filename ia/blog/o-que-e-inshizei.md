@@ -3,7 +3,7 @@
 
 # O que é 印紙税 (inshizei)? Imposto do selo
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 印紙税
 - **Leitura:** いんしぜい · inshizei

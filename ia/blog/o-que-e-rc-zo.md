@@ -3,7 +3,7 @@
 
 # O que é RC造 (RC-zō)? Estrutura de concreto armado
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** RC造
 - **Leitura:** アールシーぞう · RC-zō

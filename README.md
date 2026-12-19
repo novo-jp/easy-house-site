@@ -1,6 +1,6 @@
 # EASY HOUSE — Site
 
-Site institucional da EASY HOUSE — imobiliária licenciada no Japão com atendimento em português para brasileiros.
+Site institucional da EASY HOUSE — imobiliária com atendimento em português para brasileiros.
 
 **Produção:** https://easyhouse.homes
 

@@ -3,7 +3,7 @@
 
 # O que é 更地 (sarachi)? Terreno limpo, pronto para construir
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 更地
 - **Leitura:** さらち · sarachi

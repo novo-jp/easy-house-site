@@ -3,7 +3,7 @@
 
 # O que é 基礎 (kiso)? A fundação da construção
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 基礎
 - **Leitura:** きそ · kiso

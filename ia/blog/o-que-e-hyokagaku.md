@@ -3,7 +3,7 @@
 
 # O que é 固定資産税評価額 (kotei shisanzei hyōkagaku)? Valor venal do imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 固定資産税評価額
 - **Leitura:** こていしさんぜいひょうかがく · kotei shisanzei hyōkagaku

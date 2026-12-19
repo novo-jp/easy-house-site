@@ -3,7 +3,7 @@
 
 # O que é 印鑑証明書 (inkan shōmeisho)? Certidão do carimbo
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 印鑑証明書
 - **Leitura:** いんかんしょうめいしょ · inkan shōmeisho

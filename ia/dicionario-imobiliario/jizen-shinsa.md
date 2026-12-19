@@ -3,7 +3,7 @@
 
 # 事前審査 (jizen shinsa): a pré-análise do financiamento
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 事前審査
 - **Leitura:** じぜんしんさ · jizen shinsa

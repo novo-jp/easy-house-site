@@ -3,7 +3,7 @@
 
 # O que significa 3LDK, 4LDK e o “S” nas plantas japonesas
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 **3LDK quer dizer três quartos mais um espaço integrado de sala de estar (L), jantar (D) e cozinha (K).** É a planta mais comum das casas de família no Japão. O número diz quantos cômodos separados a casa tem; as letras dizem como são as áreas de convívio. A sigla não diz o tamanho — para isso, olhe a planta e as medidas.
 

@@ -3,7 +3,7 @@
 
 # O que é 繰り上げ返済 (kuriage hensai)? Amortização antecipada
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 繰り上げ返済
 - **Leitura:** くりあげへんさい · kuriage hensai

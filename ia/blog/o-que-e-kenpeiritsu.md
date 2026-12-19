@@ -3,7 +3,7 @@
 
 # O que é 建ぺい率 (kenpeiritsu)? Taxa de ocupação do terreno
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 建ぺい率
 - **Leitura:** けんぺいりつ · kenpeiritsu

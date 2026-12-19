@@ -3,7 +3,7 @@
 
 # O que é 住宅瑕疵担保履行法 (jūtaku kashi tanpo rikō-hō)? Garantia de 10 anos da casa nova
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 住宅瑕疵担保履行法
 - **Leitura:** じゅうたくかしたんぽりこうほう · jūtaku kashi tanpo rikō-hō

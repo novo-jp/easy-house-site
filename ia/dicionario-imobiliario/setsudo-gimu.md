@@ -3,7 +3,7 @@
 
 # 接道義務 (setsudō gimu): a frente mínima do terreno para a rua
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 接道義務
 - **Leitura:** せつどうぎむ · setsudō gimu

@@ -3,7 +3,7 @@
 
 # O que é 新築 (shinchiku)? Nova (no anúncio)
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 新築
 - **Leitura:** しんちく · shinchiku

@@ -3,7 +3,7 @@
 
 # 仲介手数料 (chūkai tesūryō): a comissão da imobiliária na compra
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 仲介手数料
 - **Leitura:** ちゅうかいてすうりょう · chūkai tesūryō

@@ -3,7 +3,7 @@
 
 # O que é 団体信用生命保険 (danshin)? Seguro que quita o financiamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 団体信用生命保険
 - **Leitura:** だんたいしんようせいめいほけん · danshin

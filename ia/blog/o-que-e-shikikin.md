@@ -3,7 +3,7 @@
 
 # O que é 敷金 (shikikin)? Caução do aluguel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 敷金
 - **Leitura:** しききん · shikikin

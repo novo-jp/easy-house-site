@@ -3,7 +3,7 @@
 
 # Tenho dívidas no cartão: consigo financiar uma casa no Japão?
 
-Publicado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 14/12/2026 · EASY HOUSE
 
 **Ter dívida no cartão não impede o financiamento sozinho, mas reduz quanto o banco aceita emprestar.** O banco soma todas as suas parcelas, não só a da casa. O que mais pesa não é ter dívida, e sim quanto ela consome da renda e se houve atraso.
 

@@ -3,7 +3,7 @@
 
 # Pago ¥90.000 de aluguel: quanto de casa consigo comprar?
 
-Publicado em 16/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 16/12/2026 · EASY HOUSE
 
 **Pagar ¥90.000 de aluguel mostra que você já sustenta uma parcela desse tamanho, mas não é isso que define quanto de casa o banco vai financiar.** Nas referências que a Easy House usa nas simulações, uma casa de ¥25.000.000 em 35 anos resulta em parcela estimada de cerca de ¥81.000 por mês num cenário de banco privado e de cerca de ¥109.500 num cenário de parcela fixa por todo o prazo. Ou seja, ¥90.000 por mês costuma apontar para essa ordem de grandeza de preço — e o valor real depende do banco, do prazo aprovado e da análise do seu perfil.
 

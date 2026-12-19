@@ -14,7 +14,7 @@
 9:["$","a",null,{"href":"/terms","children":"Termos de uso"}]
 a:["$","li","/privacy",{"children":["$","a",null,{"href":"/privacy","children":"Privacidade"}]}]
 b:["$","p",null,{"className":"chrome-module__nPBEpW__rodapeAviso","children":"A Easy House não é instituição financeira e não garante aprovação de crédito. Taxas, prazos e enquadramento dependem da análise de cada instituição. O conteúdo deste site é educativo e comercial; não é análise de crédito, oferta, pré-aprovação nem decisão bancária."}]
-c:["$","p",null,{"className":"chrome-module__nPBEpW__rodapeLicenca","children":[["$","$1","0",{"children":"EASY HOUSE · "}],["$","span","1",{"lang":"ja","children":"株式会社"}],["$","$1","2",{"children":"movO — imobiliária licenciada, "}],["$","span","3",{"lang":"ja","children":"沖縄県知事(1)第5984号"}],["$","$1","4",{"children":"."}]]}]
+c:["$","p",null,{"className":"chrome-module__nPBEpW__rodapeLicenca","children":[["$","$1","0",{"children":"EASY HOUSE · "}],["$","span","1",{"lang":"ja","children":"株式会社"}],["$","$1","2",{"children":"movO, "}],["$","span","3",{"lang":"ja","children":"沖縄県知事(1)第5984号"}],["$","$1","4",{"children":"."}]]}]
 d:["$","p",null,{"className":"chrome-module__nPBEpW__rodapeMiudo","children":"Atendimento em português · Aichi, Japão"}]
 e:["$","$L14",null,{}]
 f:["$","$L15",null,{"src":"/analytics.js?v=9","strategy":"afterInteractive"}]

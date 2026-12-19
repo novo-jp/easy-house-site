@@ -3,7 +3,7 @@
 
 # O que é 畳 (tatami / jō)? Tatame, a medida dos cômodos
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 畳
 - **Leitura:** たたみ／じょう · tatami / jō

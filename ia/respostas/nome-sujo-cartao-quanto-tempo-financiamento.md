@@ -3,7 +3,7 @@
 
 # Meu nome ficou sujo por atraso no cartão: quanto tempo até financiar?
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **Não existe um prazo único que valha para todos os casos: depende do que ficou registrado no seu histórico de crédito (信用情報) e do critério de cada banco.** Pagar resolve a dívida, mas não apaga o registro no mesmo dia — o histórico guarda o pagamento e também o atraso que veio antes dele, por um tempo que varia conforme o órgão e o tipo de anotação. Por isso a pergunta mais útil não é "quanto tempo falta", e sim "o que está escrito no meu registro hoje".
 

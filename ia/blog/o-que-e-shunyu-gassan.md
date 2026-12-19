@@ -3,7 +3,7 @@
 
 # O que é 収入合算 (shūnyū gassan)? Soma de renda
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 収入合算
 - **Leitura:** しゅうにゅうがっさん · shūnyū gassan

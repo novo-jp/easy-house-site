@@ -3,7 +3,7 @@
 
 # Como consultar o hazard map antes de comprar casa em Aichi, Mie ou Gifu
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 **O hazard map (ハザードマップ) é o mapa público que mostra, endereço por endereço, o risco de enchente, deslizamento, tsunami e outros desastres.** É gratuito, está na internet e leva poucos minutos para consultar. Vale fazer antes de visitar a casa, não depois de se apaixonar por ela.
 

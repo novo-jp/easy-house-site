@@ -9,7 +9,7 @@ Famílias que compraram a casa delas no Japão com a Easy House ao lado — do p
 
 Atendimento em português, sem compromisso. A Easy House não é banco: a decisão de financiamento é de cada instituição.
 
-- Imobiliária licenciada
+- Easy House
 - Consultor 住宅ローンアドバイザー
 - Atendimento em português
 
@@ -44,7 +44,7 @@ Kousuke Yamanaka é registrado como 住宅ローンアドバイザー pela 一�
 
 Registro válido até 31/10/2029.
 
-EASY HOUSE · 株式会社movO — imobiliária licenciada, 沖縄県知事(1)第5984号.
+EASY HOUSE · 株式会社movO, 沖縄県知事(1)第5984号.
 
 O próximo pode ser você
 

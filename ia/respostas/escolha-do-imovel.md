@@ -3,7 +3,7 @@
 
 # Como escolher a casa: terreno, riscos, gás e casa usada no Japão
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **A casa também passa pela análise do banco.** Terreno arrendado, área de risco, zona com restrição de construção e casa muito antiga reduzem as opções de financiamento, mesmo quando a sua renda é boa.
 

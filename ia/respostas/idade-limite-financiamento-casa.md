@@ -3,7 +3,7 @@
 
 # Até que idade dá para fazer financiamento de casa no Japão?
 
-Publicado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 14/12/2026 · EASY HOUSE
 
 **Dá para pedir financiamento depois dos 50 ou dos 60 anos, mas o prazo encolhe.** A regra mais comum, nos bancos e no Flat 35, é terminar de pagar até os 80 anos. Então a idade não fecha a porta sozinha: ela define quantos anos você tem para pagar, e isso muda o tamanho da parcela.
 

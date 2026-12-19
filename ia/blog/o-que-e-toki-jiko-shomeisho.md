@@ -3,7 +3,7 @@
 
 # O que é 登記事項証明書 (tōki jikō shōmeisho)? Certidão do registro
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 登記事項証明書
 - **Leitura:** とうきじこうしょうめいしょ · tōki jikō shōmeisho

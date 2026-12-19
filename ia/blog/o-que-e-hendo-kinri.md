@@ -3,7 +3,7 @@
 
 # O que é 変動金利 (hendō kinri)? Juros variáveis
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 変動金利
 - **Leitura:** へんどうきんり · hendō kinri

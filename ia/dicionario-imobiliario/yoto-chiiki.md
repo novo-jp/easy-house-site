@@ -3,7 +3,7 @@
 
 # 用途地域 (yōto chiiki): o zoneamento que define o bairro
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 用途地域
 - **Leitura:** ようとちいき · yōto chiiki

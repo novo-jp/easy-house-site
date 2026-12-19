@@ -3,7 +3,7 @@
 
 # Imobiliária com atendimento em português no Japão
 
-Publicado em 17/12/2026 · atualizado em 19/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · atualizado em 19/12/2026 · EASY HOUSE
 
 **Quem procura uma imobiliária brasileira no Japão quer, no fundo, duas coisas: entender tudo na própria língua e ter alguém que resolva em japonês.** É esse o trabalho da Easy House. Somos uma imobiliária com atendimento em português, espanhol, inglês e japonês, com escritório em Hekinan, Aichi. Abaixo, o que esperar desse serviço e como conferir qualquer empresa antes de assinar, inclusive a nossa.
 

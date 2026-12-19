@@ -3,7 +3,7 @@
 
 # O que é 家賃保証会社 (yachin hoshō gaisha)? Empresa que garante o aluguel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 家賃保証会社
 - **Leitura:** やちんほしょうがいしゃ · yachin hoshō gaisha

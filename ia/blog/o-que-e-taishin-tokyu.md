@@ -3,7 +3,7 @@
 
 # O que é 耐震等級 (taishin tōkyū)? Grau de resistência a terremoto
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 耐震等級
 - **Leitura:** たいしんとうきゅう · taishin tōkyū

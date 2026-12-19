@@ -3,7 +3,7 @@
 
 # O que é 再建築不可 (saikenchiku fuka)? Terreno sem direito de reconstruir
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 再建築不可
 - **Leitura:** さいけんちくふか · saikenchiku fuka

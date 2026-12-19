@@ -3,7 +3,7 @@
 
 # O que é 諸費用 (shohiyō)? Custos da compra além do preço
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 諸費用
 - **Leitura:** しょひよう · shohiyō

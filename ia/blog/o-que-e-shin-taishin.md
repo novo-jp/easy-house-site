@@ -3,7 +3,7 @@
 
 # O que é 新耐震基準 (shin taishin kijun)? Nova norma sísmica
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 新耐震基準
 - **Leitura:** しんたいしんきじゅん · shin taishin kijun

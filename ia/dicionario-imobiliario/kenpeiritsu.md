@@ -3,7 +3,7 @@
 
 # 建ぺい率 (kenpeiritsu): quanto do terreno a casa pode ocupar
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 建ぺい率
 - **Leitura:** けんぺいりつ · kenpeiritsu

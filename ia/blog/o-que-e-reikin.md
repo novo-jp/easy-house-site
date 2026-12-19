@@ -3,7 +3,7 @@
 
 # O que é 礼金 (reikin)? Luvas pagas ao dono
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 礼金
 - **Leitura:** れいきん · reikin

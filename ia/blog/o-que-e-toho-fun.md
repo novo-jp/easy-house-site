@@ -3,7 +3,7 @@
 
 # O que é 徒歩◯分 (toho ◯-fun)? Minutos a pé
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 徒歩◯分
 - **Leitura:** とほ◯ふん · toho ◯-fun

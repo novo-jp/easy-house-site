@@ -3,7 +3,7 @@
 
 # O que é 宅地建物取引士 (takuchi tatemono torihikishi)? Corretor registrado
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 宅地建物取引士
 - **Leitura:** たくちたてものとりひきし · takuchi tatemono torihikishi

@@ -3,7 +3,7 @@
 
 # O que é 地盤改良 (jiban kairyō)? Reforço do solo antes da obra
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 地盤改良
 - **Leitura:** じばんかいりょう · jiban kairyō

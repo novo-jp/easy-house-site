@@ -3,7 +3,7 @@
 
 # 実印 (jitsuin): o carimbo registrado e a sua certidão
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 実印
 - **Leitura:** じついん · jitsuin

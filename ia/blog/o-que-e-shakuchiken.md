@@ -3,7 +3,7 @@
 
 # O que é 借地権 (shakuchiken)? Casa própria em terreno alheio
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 借地権
 - **Leitura:** しゃくちけん · shakuchiken

@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/renda-minima-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-17.
+> Atualizado em 2026-12-19.
 
 # Quanto preciso ganhar para financiar uma casa no Japão?
 
-Atualizado em 17/12/2026 · 株式会社EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 19/12/2026 · 株式会社EASY HOUSE
 
 **Resposta curta:** não existe uma renda mínima que valha para todos os bancos. O que existe é uma regra de **quanto da sua renda pode ir para parcelas** — e ela conta todas as parcelas, não só a da casa.
 

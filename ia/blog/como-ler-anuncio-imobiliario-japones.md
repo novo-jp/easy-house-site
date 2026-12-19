@@ -3,7 +3,7 @@
 
 # Como ler um anúncio de casa em japonês, campo por campo
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 Um anúncio de casa à venda no Japão concentra numa ficha curta quase tudo o que importa: preço, tamanho, idade, terreno e as regras que valem para aquele lote. Os campos se repetem em todos os portais. Lendo na ordem abaixo, em poucos minutos você sabe se vale a visita.
 

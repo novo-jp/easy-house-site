@@ -3,7 +3,7 @@
 
 # Quem pode comprar casa no Japão e o que o banco analisa
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **O banco olha quatro coisas: a sua renda, a estabilidade do seu trabalho, as dívidas que você já tem e a casa escolhida.** A análise acontece em duas etapas: a pré-avaliação, antes de escolher a casa, e o pedido oficial, depois do contrato de compra.
 

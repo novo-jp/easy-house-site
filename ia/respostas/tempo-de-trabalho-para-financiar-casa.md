@@ -3,7 +3,7 @@
 
 # Quanto tempo de trabalho preciso ter para financiar uma casa no Japão?
 
-Publicado em 14/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 14/12/2026 · EASY HOUSE
 
 **Não existe um tempo mínimo de trabalho definido em lei: cada banco decide o seu.** Na prática, completar 1 ano no emprego atual é o primeiro marco, porque é a partir dele que existe um comprovante de renda do ano inteiro. Com mais tempo de casa, mais bancos aceitam olhar o pedido.
 

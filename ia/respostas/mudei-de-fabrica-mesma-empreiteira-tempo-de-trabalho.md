@@ -3,7 +3,7 @@
 
 # Mudei de fábrica, mas continuo na mesma empreiteira: o tempo de trabalho conta?
 
-Publicado em 18/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 18/12/2026 · EASY HOUSE
 
 **Na maior parte dos casos, sim: o que o banco conta é o tempo com o mesmo empregador, e numa empreiteira (派遣) o empregador é a empreiteira que assina o seu contrato — não a fábrica onde você presta serviço.** Mudar de posto, de cliente ou de cidade sem mudar de contrato costuma ser lido como continuidade, e não como troca de emprego. Mesmo assim, quem decide é o banco: cada instituição tem o seu próprio critério, e a Easy House não aprova crédito.
 

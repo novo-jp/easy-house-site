@@ -3,7 +3,7 @@
 
 # 買付証明書 (kaitsuke shōmeisho): a proposta de compra por escrito
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 買付証明書
 - **Leitura:** かいつけしょうめいしょ · kaitsuke shōmeisho

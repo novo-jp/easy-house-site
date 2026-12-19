@@ -3,7 +3,7 @@
 
 # O que é 液状化 (ekijōka)? Quando o solo vira líquido
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 液状化
 - **Leitura:** えきじょうか · ekijōka

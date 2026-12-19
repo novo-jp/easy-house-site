@@ -3,7 +3,7 @@
 
 # Estou há poucos meses no emprego novo: um fiador ajuda no financiamento?
 
-Publicado em 19/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 19/12/2026 · EASY HOUSE
 
 **Na maioria dos casos, não: um fiador (連帯保証人) não substitui o tempo de emprego que falta.** No financiamento de casa no Japão, a garantia principal não é uma pessoa — é o próprio imóvel, com a hipoteca (抵当権) registrada em favor do banco, somada à empresa garantidora (保証会社) que o banco costuma exigir. Se um fiador pode ou não ser aceito, e em que situação, depende de cada banco.
 

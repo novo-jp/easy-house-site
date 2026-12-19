@@ -3,7 +3,7 @@
 
 # O que é 手付金 (tetsukekin)? Sinal na assinatura
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 手付金
 - **Leitura:** てつけきん · tetsukekin

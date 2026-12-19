@@ -3,7 +3,7 @@
 
 # Casa usada no Japão: o que verificar sobre terremotos antes de comprar
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 Casa usada pode ser uma ótima compra no Japão — mais terreno e bairros prontos pelo mesmo dinheiro. Num país de terremotos, a pergunta é inevitável: essa casa aguenta? Nenhum documento responde com certeza, mas três coisas dizem muito: **a data da aprovação do projeto, os papéis da obra e o estado real da casa.**
 

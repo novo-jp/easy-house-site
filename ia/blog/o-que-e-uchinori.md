@@ -3,7 +3,7 @@
 
 # O que é 内法 (uchinori)? Área medida por dentro das paredes
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 内法
 - **Leitura:** うちのり · uchinori

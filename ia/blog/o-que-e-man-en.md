@@ -3,7 +3,7 @@
 
 # O que é 万円 (man-en)? Dez mil ienes
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 万円
 - **Leitura:** まんえん · man-en

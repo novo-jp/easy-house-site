@@ -3,7 +3,7 @@
 
 # O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 返済負担率
 - **Leitura:** へんさいふたんりつ · hensai futanritsu

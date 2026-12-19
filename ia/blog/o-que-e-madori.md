@@ -3,7 +3,7 @@
 
 # O que é 間取り (madori)? Planta do imóvel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 間取り
 - **Leitura:** まどり · madori

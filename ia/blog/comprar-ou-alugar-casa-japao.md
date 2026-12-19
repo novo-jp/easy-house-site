@@ -3,7 +3,7 @@
 
 # Comprar casa ou continuar pagando aluguel no Japão?
 
-Publicado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · EASY HOUSE
 
 **Quem vai ficar muitos anos na mesma região e tem renda estável costuma se sair melhor comprando. Quem pode mudar de cidade ou de país em poucos anos, em geral, se sai melhor no aluguel.** Comparar só a parcela com o aluguel engana: a compra tem custos na entrada e na saída, e o resultado depende de por quanto a casa será vendida um dia.
 

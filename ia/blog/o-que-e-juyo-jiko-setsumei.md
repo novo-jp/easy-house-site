@@ -3,7 +3,7 @@
 
 # O que é 重要事項説明 (jūyō jikō setsumei)? Explicação obrigatória antes do contrato
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 重要事項説明
 - **Leitura:** じゅうようじこうせつめい · jūyō jikō setsumei

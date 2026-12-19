@@ -3,7 +3,7 @@
 
 # O que é 定期借家契約 (teiki shakka keiyaku)? Aluguel com data para acabar
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 定期借家契約
 - **Leitura:** ていきしゃっかけいやく · teiki shakka keiyaku

@@ -3,7 +3,7 @@
 
 # Quanto custa comprar um terreno e construir uma casa no Japão?
 
-Publicado em 17/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 17/12/2026 · EASY HOUSE
 
 **Em Aichi, quem comprou terreno e construiu gastou em média ¥58,3 milhões: ¥19,2 milhões no terreno e ¥39,1 milhões na obra.** Em Mie, foram ¥47,4 milhões. São médias de quem financiou com Flat 35 entre abril de 2025 e março de 2026. Para comparar, a casa nova pronta custou em média ¥38,5 milhões em Aichi.
 

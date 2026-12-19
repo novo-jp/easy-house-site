@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/gastos-comprar-vivienda, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-17.
+> Actualizado el 2026-12-19.
 
 # Cuánto cuesta comprar una casa en Japón
 
-Actualizado el 17/12/2026 · 株式会社EASY HOUSE, inmobiliaria con licencia en Japón
+Actualizado el 19/12/2026 · 株式会社EASY HOUSE
 
 Entre las **937 casas que Easy House tiene disponibles hoy** en 48 ciudades de Aichi y Mie, el precio mediano es de **¥28,800,000**. La mitad cuesta menos que eso.
 

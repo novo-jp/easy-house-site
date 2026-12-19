@@ -3,7 +3,7 @@
 
 # O que é 容積率 (yōsekiritsu)? Índice de área construída
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 容積率
 - **Leitura:** ようせきりつ · yōsekiritsu

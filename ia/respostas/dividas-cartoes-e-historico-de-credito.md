@@ -3,7 +3,7 @@
 
 # Dívidas, cartões e histórico de crédito no financiamento de casa
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **Ter dívida não impede o financiamento, mas cada parcela diminui o valor que o banco empresta.** Atraso grave registrado pesa muito mais do que uma dívida paga em dia.
 

@@ -3,7 +3,7 @@
 
 # 市街化調整区域 (shigaika chōsei kuiki): a área onde a construção é controlada
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 市街化調整区域
 - **Leitura:** しがいかちょうせいくいき · shigaika chōsei kuiki

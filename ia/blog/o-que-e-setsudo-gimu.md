@@ -3,7 +3,7 @@
 
 # O que é 接道義務 (setsudō gimu)? Obrigação de frente para a via
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 接道義務
 - **Leitura:** せつどうぎむ · setsudō gimu

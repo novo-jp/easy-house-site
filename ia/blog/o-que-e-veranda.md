@@ -3,7 +3,7 @@
 
 # O que é ベランダ (beranda)? Varanda: o que muda é o teto
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** ベランダ
 - **Leitura:** beranda

@@ -3,7 +3,7 @@
 
 # O que é 高気密・高断熱住宅 (kōkimitsu kōdannetsu jūtaku)? Casa com alta vedação e isolamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 高気密・高断熱住宅
 - **Leitura:** こうきみつ・こうだんねつじゅうたく · kōkimitsu kōdannetsu jūtaku

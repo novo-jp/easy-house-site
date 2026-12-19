@@ -3,7 +3,7 @@
 
 # O que é フリーレント (furī rento)? Meses iniciais sem aluguel
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** フリーレント
 - **Leitura:** furī rento

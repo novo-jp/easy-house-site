@@ -3,7 +3,7 @@
 
 # 15 perguntas para fazer à imobiliária antes de assinar o contrato
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 Entre a proposta e a assinatura, há poucos dias — e quase tudo vem em japonês. Estas perguntas cobrem o que mais pesa depois. Mande por escrito à imobiliária antes da explicação obrigatória (重要事項説明) e peça as respostas no papel.
 

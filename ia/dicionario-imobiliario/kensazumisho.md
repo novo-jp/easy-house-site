@@ -3,7 +3,7 @@
 
 # 検査済証 (kensazumi-shō): o certificado de que a obra passou na vistoria final
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 検査済証
 - **Leitura:** けんさずみしょう · kensazumi-shō

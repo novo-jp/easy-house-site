@@ -3,7 +3,7 @@
 
 # Contrato de compra de imóvel no Japão, da proposta às chaves
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 **A compra de uma casa no Japão passa por quatro documentos principais: a proposta (買付証明書), a explicação obrigatória (重要事項説明), o contrato de compra e venda (売買契約) e, no fim, o registro (登記).** Entre o contrato e as chaves, o banco faz a análise final e assina o contrato do financiamento.
 

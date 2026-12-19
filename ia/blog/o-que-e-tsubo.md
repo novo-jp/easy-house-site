@@ -3,7 +3,7 @@
 
 # O que é 坪 (tsubo)? A medida tsubo
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 坪
 - **Leitura:** つぼ · tsubo

@@ -3,7 +3,7 @@
 
 # 借地権 (shakuchiken): a casa é sua, o terreno não
 
-Publicado em 02/11/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 02/11/2026 · EASY HOUSE
 
 - **Em japonês:** 借地権
 - **Leitura:** しゃくちけん · shakuchiken

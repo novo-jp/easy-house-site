@@ -350,7 +350,7 @@ function paginaImovel(casa, parecidas) {
         <p>Falamos português. A gente confirma disponibilidade, explica os custos e responde o que precisar.</p>
         ${botaoWa(casa, 'duvida', 'lateral', 'Perguntar sobre este imóvel')}
         ${botaoWa(casa, 'visita', 'lateral_visita', 'Agendar uma visita', 'btn btn--ghost')}
-        <p class="wa-card__nota">EASY HOUSE ｜株式会社movO · imobiliária licenciada no Japão (<span lang="ja">沖縄県知事(1)第5984号</span>). Atendimento em português, espanhol, inglês e japonês.</p>
+        <p class="wa-card__nota">株式会社EASY HOUSE. Atendimento em português, espanhol, inglês e japonês.</p>
       </div>
     </aside>
   </div>

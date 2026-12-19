@@ -3,7 +3,7 @@
 
 # Seguro de incêndio, terremoto e 団信 (danshin) na compra da casa
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 **São dois seguros diferentes: o de incêndio protege a casa, e o 団信 (danshin) quita a dívida se o titular morre ou fica com invalidez grave.** O banco costuma exigir os dois. O de terremoto é opcional e só se contrata junto com o de incêndio.
 

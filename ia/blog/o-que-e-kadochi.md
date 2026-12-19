@@ -3,7 +3,7 @@
 
 # O que é 角地 (kadochi)? Terreno de esquina
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 角地
 - **Leitura:** かどち · kadochi

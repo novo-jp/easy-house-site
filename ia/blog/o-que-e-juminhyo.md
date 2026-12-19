@@ -3,7 +3,7 @@
 
 # O que é 住民票 (jūminhyō)? Certificado de residência
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 住民票
 - **Leitura:** じゅうみんひょう · jūminhyō

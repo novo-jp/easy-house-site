@@ -3,7 +3,7 @@
 
 # O que é 中古住宅 (chūko jūtaku)? Casa usada
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 中古住宅
 - **Leitura:** ちゅうこじゅうたく · chūko jūtaku

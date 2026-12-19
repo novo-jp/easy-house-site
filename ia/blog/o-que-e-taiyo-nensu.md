@@ -3,7 +3,7 @@
 
 # O que é 耐用年数 (taiyō nensū)? Vida útil para o imposto
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 耐用年数
 - **Leitura:** たいようねんすう · taiyō nensū

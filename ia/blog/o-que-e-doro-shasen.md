@@ -3,7 +3,7 @@
 
 # O que é 道路斜線制限 (dōro shasen seigen)? Limite de altura pela via
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 道路斜線制限
 - **Leitura:** どうろしゃせんせいげん · dōro shasen seigen

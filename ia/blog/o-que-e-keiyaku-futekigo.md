@@ -3,7 +3,7 @@
 
 # O que é 契約不適合責任 (keiyaku futekigō sekinin)? Responsabilidade do vendedor por defeitos
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 契約不適合責任
 - **Leitura:** けいやくふてきごうせきにん · keiyaku futekigō sekinin

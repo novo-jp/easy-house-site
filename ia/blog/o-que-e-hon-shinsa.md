@@ -3,7 +3,7 @@
 
 # O que é 本審査 (hon shinsa)? Análise final do financiamento
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 本審査
 - **Leitura:** ほんしんさ · hon shinsa

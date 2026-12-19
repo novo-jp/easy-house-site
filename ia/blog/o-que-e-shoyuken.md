@@ -3,7 +3,7 @@
 
 # O que é 所有権 (shoyūken)? Propriedade plena
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 所有権
 - **Leitura:** しょゆうけん · shoyūken

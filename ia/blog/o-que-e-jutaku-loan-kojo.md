@@ -3,7 +3,7 @@
 
 # O que é 住宅ローン控除 (jūtaku rōn kōjo)? Dedução do financiamento no imposto
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 住宅ローン控除
 - **Leitura:** じゅうたくローンこうじょ · jūtaku rōn kōjo

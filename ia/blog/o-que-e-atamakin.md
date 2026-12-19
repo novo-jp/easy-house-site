@@ -3,7 +3,7 @@
 
 # O que é 頭金 (atamakin)? Entrada
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 頭金
 - **Leitura:** あたまきん · atamakin

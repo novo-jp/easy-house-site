@@ -3,7 +3,7 @@
 
 # O que é 原状回復 (genjō kaifuku)? Devolver o imóvel como recebeu
 
-Publicado em 15/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Publicado em 15/12/2026 · EASY HOUSE
 
 - **Em japonês:** 原状回復
 - **Leitura:** げんじょうかいふく · genjō kaifuku
