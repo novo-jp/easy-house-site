@@ -1,6 +1,6 @@
-# EASY HOUSE — conteúdo completo do site em texto (177 páginas)
+# EASY HOUSE — conteúdo completo do site em texto (178 páginas)
 
-> Gerado de https://easyhouse.homes em 2026-12-18. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
+> Gerado de https://easyhouse.homes em 2026-12-19. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
 
 
 
@@ -1517,7 +1517,7 @@ Lista de referencia. El banco puede pedir documentos adicionales según el caso.
 <!-- https://easyhouse.homes/guias -->
 
 > Versão em texto da página https://easyhouse.homes/guias, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-18.
+> Atualizado em 2026-12-19.
 
 # Guias para comprar casa no Japão
 
@@ -1600,7 +1600,7 @@ Comissão, impostos e o que muda quando a casa é sua.
 - [Blog](https://easyhouse.homes/blog) — Artigos práticos: anúncios, visitas, riscos e perguntas antes de assinar.
 - [Perguntas reais de clientes](https://easyhouse.homes/respostas) — O que já nos perguntaram sobre comprar e financiar casa, com resposta direta.
 
-Atualizado em 18/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 19/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 
 ---
 
@@ -2068,7 +2068,7 @@ Atualizado em 17/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 <!-- https://easyhouse.homes/respostas -->
 
 > Versão em texto da página https://easyhouse.homes/respostas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-18.
+> Atualizado em 2026-12-19.
 
 # Perguntas reais sobre comprar e financiar casa no Japão
 
@@ -2078,6 +2078,7 @@ Escolha o assunto ou busque uma palavra: cada pergunta abre já na resposta.
 
 ## Respostas completas
 
+- [Estou há poucos meses no emprego novo: um fiador ajuda no financiamento?](https://easyhouse.homes/respostas/fiador-ajuda-no-financiamento) (19/12/2026) — Fiador quase nunca substitui tempo de emprego: o banco garante o crédito com garantidora e hipoteca, e analisa a renda do titular.
 - [Mudei de fábrica, mas continuo na mesma empreiteira: o tempo de trabalho conta?](https://easyhouse.homes/respostas/mudei-de-fabrica-mesma-empreiteira-tempo-de-trabalho) (18/12/2026) — Para o banco, o tempo costuma contar com o empregador que assina o seu contrato — a empreiteira —, não com a fábrica onde você trabalha.
 - [Posso financiar a casa somando a minha renda com a do meu marido ou filho?](https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho) (17/12/2026) — Na maioria dos casos dá para somar renda com cônjuge ou filho, por 収入合算 ou ペアローン, mas as regras são de cada banco.
 - [Pago ¥90.000 de aluguel: quanto de casa consigo comprar?](https://easyhouse.homes/respostas/aluguel-90-mil-quanto-de-casa-comprar) (16/12/2026) — Uma parcela de ¥90.000 aponta uma faixa de preço, mas o valor financiado depende das suas outras parcelas e da análise do banco.
@@ -2276,7 +2277,7 @@ Dedução de 0,7% do saldo, imposto de aquisição, IPTU, subsídio de casa nova
 - [Preciso cumprimentar os vizinhos? E a taxa do bairro?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-cumprimentar-os-vizinhos-e-a-taxa-do-bairro)
 - [Chegou um questionário do governo sobre a casa ou a compra. É obrigatório responder?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#chegou-um-questionario-do-governo-sobre-a-casa-ou-a-compra-e-obrigatorio-responder)
 
-Atualizado em 18/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 19/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 
@@ -10574,6 +10575,69 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas/fiador-ajuda-no-financiamento -->
+
+> Versão em texto da página https://easyhouse.homes/respostas/fiador-ajuda-no-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2026-12-19.
+
+# Estou há poucos meses no emprego novo: um fiador ajuda no financiamento?
+
+Publicado em 19/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+
+**Na maioria dos casos, não: um fiador (連帯保証人) não substitui o tempo de emprego que falta.** No financiamento de casa no Japão, a garantia principal não é uma pessoa — é o próprio imóvel, com a hipoteca (抵当権) registrada em favor do banco, somada à empresa garantidora (保証会社) que o banco costuma exigir. Se um fiador pode ou não ser aceito, e em que situação, depende de cada banco.
+
+## Por que o fiador pesa pouco na análise
+
+Quem decide é o banco, e o que ele quer saber é se a parcela vai ser paga todo mês pelos próximos 20, 30 ou 35 anos. Por isso a análise olha para o titular: renda declarada, forma de contrato, tempo no emprego atual e dívidas em aberto. Um fiador não aumenta a sua renda nem o seu tempo de casa — e, como o banco já tem a hipoteca sobre o imóvel e a garantidora, raramente é isso que vira a chave de uma recusa por pouco tempo de trabalho.
+
+## Diferente de somar renda
+
+O que muda de verdade a conta é outra coisa: a soma de renda (収入合算), quando o banco aceita compor a renda do titular com a do cônjuge ou de outro familiar. Aí a segunda pessoa não entra só como garantia — a renda dela entra no cálculo, e normalmente ela assume a dívida junto. Cada banco tem regras próprias sobre quem pode somar e quanto da segunda renda conta. Veja [como funciona somar renda com o cônjuge ou filho](https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho).
+
+## O que realmente pesa quando o emprego é novo
+
+Com poucos meses no emprego atual, três pontos costumam decidir mais que qualquer fiador:
+
+- **Histórico da renda.** O banco quer ver a renda se repetindo. Com menos de um ano no emprego, costuma pedir todos os holerites, além do comprovante anual de renda (源泉徴収票). A lista por etapa está em [documentos para financiar](https://easyhouse.homes/documentos-financiamento) .
+- **Dívidas atuais.** Existe um limite de quanto da renda anual pode ir para parcelas — o comprometimento da renda (返済比率). Na régua do Flat 35, até 30% da renda anual para quem ganha até ¥4.000.000 por ano e até 35% acima disso. E conta **todas** as parcelas: carro, cartão parcelado, キャッシング.
+- **Entrada e custos.** Quanto maior a entrada, menor o valor financiado. Lembre que os custos da compra (cerca de 10% do valor do imóvel) normalmente não entram no financiamento.
+
+## O caminho prático: pré-análise antes de escolher casa
+
+Em vez de procurar um fiador, o passo útil é a [pré-análise (事前審査)](https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa): com os seus dados, o banco indica se o pedido tem chance e até quanto, sem compromisso de compra. Se o resultado não vier bom agora, você sabe o que ajustar — reduzir dívidas, juntar entrada, ganhar mais alguns meses de vínculo. Veja também [quanto tempo de trabalho o banco costuma querer](https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa).
+
+E se você já estiver perto de assinar, confira a cláusula de financiamento (ローン特約) no contrato: é ela que desfaz a compra sem multa se o banco negar dentro do prazo.
+
+A Easy House não é instituição financeira e não aprova crédito — quem decide é o banco. O que dá para fazer é organizar o caso antes de apresentá-lo. Comece pelo [simulador](https://easyhouse.homes/simular): em cerca de um minuto ele mostra a faixa de imóvel compatível com a parcela que cabe no seu mês, já descontando as suas parcelas atuais. Com esse número em mãos, a conversa com o banco começa muito melhor do que com um fiador.
+
+## Fontes
+
+- [住宅金融支援機構 — 【フラット35】ご利用条件](https://www.flat35.com/loan/flat35/conditions.html)
+- [住宅金融支援機構 — 【フラット35】収入合算](https://www.flat35.com/loan/lineup/gassan/index.html)
+- [民法, art. 369 — hipoteca (e-Gov)](https://laws.e-gov.go.jp/law/129AC0000000089)
+
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 19/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+
+## Continue lendo
+
+- [Quanto tempo de trabalho preciso ter para financiar uma casa no Japão?](https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa)
+- [Posso financiar a casa somando a minha renda com a do meu marido ou filho?](https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho)
+- [事前審査: pré-análise](https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa)
+- [抵当権: hipoteca](https://easyhouse.homes/dicionario-imobiliario/teitoken)
+- [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas/fiador-ajuda-no-financiamento · Índice da versão em texto: https://easyhouse.homes/ia
 
 
 

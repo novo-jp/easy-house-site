@@ -1,5 +1,5 @@
 > Versão em texto da página https://easyhouse.homes/guias, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-18.
+> Atualizado em 2026-12-19.
 
 # Guias para comprar casa no Japão
 
@@ -82,7 +82,7 @@ Comissão, impostos e o que muda quando a casa é sua.
 - [Blog](https://easyhouse.homes/blog) — Artigos práticos: anúncios, visitas, riscos e perguntas antes de assinar.
 - [Perguntas reais de clientes](https://easyhouse.homes/respostas) — O que já nos perguntaram sobre comprar e financiar casa, com resposta direta.
 
-Atualizado em 18/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
+Atualizado em 19/12/2026 · EASY HOUSE, imobiliária licenciada no Japão
 
 ---
 
