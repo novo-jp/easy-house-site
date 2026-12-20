@@ -1,6 +1,6 @@
-# EASY HOUSE — conteúdo completo do site em texto (178 páginas)
+# EASY HOUSE — conteúdo completo do site em texto (179 páginas)
 
-> Gerado de https://easyhouse.homes em 2026-12-19. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
+> Gerado de https://easyhouse.homes em 2026-12-20. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
 
 
 
@@ -102,7 +102,7 @@ Atendimento em português por WhatsApp ou telefone. A primeira conversa é gratu
 <!-- https://easyhouse.homes/entregas -->
 
 > Versão em texto da página https://easyhouse.homes/entregas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-15.
+> Atualizado em 2026-12-19.
 
 Entregas reais · casas compradas no Japão com a Easy House
 
@@ -1521,7 +1521,7 @@ Lista de referencia. El banco puede pedir documentos adicionales según el caso.
 <!-- https://easyhouse.homes/guias -->
 
 > Versão em texto da página https://easyhouse.homes/guias, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-20.
 
 # Guias para comprar casa no Japão
 
@@ -1604,7 +1604,7 @@ Comissão, impostos e o que muda quando a casa é sua.
 - [Blog](https://easyhouse.homes/blog) — Artigos práticos: anúncios, visitas, riscos e perguntas antes de assinar.
 - [Perguntas reais de clientes](https://easyhouse.homes/respostas) — O que já nos perguntaram sobre comprar e financiar casa, com resposta direta.
 
-Atualizado em 19/12/2026 · EASY HOUSE
+Atualizado em 20/12/2026 · EASY HOUSE
 
 ---
 
@@ -2072,7 +2072,7 @@ Atualizado em 19/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 <!-- https://easyhouse.homes/respostas -->
 
 > Versão em texto da página https://easyhouse.homes/respostas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-20.
 
 # Perguntas reais sobre comprar e financiar casa no Japão
 
@@ -2082,6 +2082,7 @@ Escolha o assunto ou busque uma palavra: cada pergunta abre já na resposta.
 
 ## Respostas completas
 
+- [Quanto preciso de entrada para comprar uma casa usada no Japão?](https://easyhouse.homes/respostas/entrada-comprar-casa-usada) (20/12/2026) — A entrada varia por banco; some sempre cerca de 10% do preço em custos de compra, que em geral não entram no financiamento.
 - [Estou há poucos meses no emprego novo: um fiador ajuda no financiamento?](https://easyhouse.homes/respostas/fiador-ajuda-no-financiamento) (19/12/2026) — Fiador quase nunca substitui tempo de emprego: o banco garante o crédito com garantidora e hipoteca, e analisa a renda do titular.
 - [Mudei de fábrica, mas continuo na mesma empreiteira: o tempo de trabalho conta?](https://easyhouse.homes/respostas/mudei-de-fabrica-mesma-empreiteira-tempo-de-trabalho) (18/12/2026) — Para o banco, o tempo costuma contar com o empregador que assina o seu contrato — a empreiteira —, não com a fábrica onde você trabalha.
 - [Posso financiar a casa somando a minha renda com a do meu marido ou filho?](https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho) (17/12/2026) — Na maioria dos casos dá para somar renda com cônjuge ou filho, por 収入合算 ou ペアローン, mas as regras são de cada banco.
@@ -2281,7 +2282,7 @@ Dedução de 0,7% do saldo, imposto de aquisição, IPTU, subsídio de casa nova
 - [Preciso cumprimentar os vizinhos? E a taxa do bairro?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-cumprimentar-os-vizinhos-e-a-taxa-do-bairro)
 - [Chegou um questionário do governo sobre a casa ou a compra. É obrigatório responder?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#chegou-um-questionario-do-governo-sobre-a-casa-ou-a-compra-e-obrigatorio-responder)
 
-Atualizado em 19/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 20/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 
@@ -10579,6 +10580,70 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas/entrada-comprar-casa-usada -->
+
+> Versão em texto da página https://easyhouse.homes/respostas/entrada-comprar-casa-usada, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2026-12-20.
+
+# Quanto preciso de entrada para comprar uma casa usada no Japão?
+
+Publicado em 20/12/2026 · EASY HOUSE
+
+**Não existe um valor de entrada (頭金) que sirva para todo mundo.** Algumas linhas de financiamento trabalham sem entrada; outras pedem 10% ou 20% do preço do imóvel, e isso depende do banco e do produto escolhido. O que quase sempre precisa estar em dinheiro, com entrada ou sem, são os custos da compra — cerca de 10% do valor.
+
+## Entrada é uma coisa, custos da compra são outra
+
+Entrada é a parte do preço da casa que você paga do próprio bolso, diminuindo o valor financiado. Já os [custos da compra (諸費用)](https://easyhouse.homes/blog/o-que-e-shohiyo) são despesas à parte do preço: imposto de aquisição (不動産取得税), imposto de registro (登録免許税), honorários do escrivão (司法書士), selo fiscal do contrato (印紙税), seguro contra incêndio (火災保険) e, quando há intermediação, a comissão da imobiliária (仲介手数料), que a lei limita por faixas de preço.
+
+Nas simulações da Easy House, a conta reserva 10% do valor do imóvel para esses custos. Numa casa de ¥28.800.000, isso dá aproximadamente ¥2.880.000 — e esse dinheiro normalmente não entra no financiamento. Os números completos estão em [quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao).
+
+## Na casa usada, o banco também olha o imóvel
+
+Na [casa usada (中古住宅)](https://easyhouse.homes/blog/o-que-e-chuko-jutaku), a análise não é só do seu perfil: o banco avalia também a casa, e a idade da construção pode pesar. Em imóveis mais antigos, o banco pode aceitar financiar menos do que o preço pedido — e a diferença vira entrada, mesmo que você não planejasse dar nenhuma.
+
+Por isso a ordem importa: antes de se apaixonar por uma casa, faça a [pré-análise (事前審査)](https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa) e descubra até quanto o banco considera. Quem decide é o banco; a Easy House não é instituição financeira e não aprova crédito.
+
+## O sinal vem antes do banco liberar o dinheiro
+
+Na assinatura do contrato de compra e venda você paga o [sinal (手付金)](https://easyhouse.homes/dicionario-imobiliario/tetsukekin), em valor combinado na proposta. Ele acontece antes de o banco liberar o crédito, então precisa estar disponível em dinheiro naquela data. Depois, o sinal costuma ser abatido do preço no dia do pagamento.
+
+## Entrada maior ajuda, mas não é só ela
+
+Quanto maior a entrada, menor o valor financiado e menor a parcela — e menos da sua renda fica comprometida. A régua usada nas simulações é a do Flat 35: até 30% da renda anual para quem ganha até ¥4.000.000 por ano, e até 35% acima disso, contando **todas** as parcelas, não só a da casa. Parcela de carro, cartão parcelado e リボ払い entram nessa conta. Veja os exemplos em [quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento).
+
+Na prática, quem junta dinheiro antes de comprar costuma priorizar nesta ordem: primeiro os custos da compra e o sinal, porque são obrigatórios; depois a entrada, que é opcional em algumas linhas.
+
+## O próximo passo
+
+Faça o [simulador](https://easyhouse.homes/simular): em cerca de um minuto, sem enviar documento nenhum, você vê a faixa de imóvel compatível com a parcela que cabe no seu mês e já consegue calcular quanto precisa separar de custos. Com esse número em mãos, veja as [casas à venda por cidade](https://easyhouse.homes/casas-a-venda) dentro da sua faixa.
+
+## Fontes
+
+- [住宅金融支援機構 — condições do Flat 35](https://www.flat35.com/loan/flat35/conditions.html)
+- [国土交通省 — teto da comissão](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001749923.pdf)
+
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 20/12/2026. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+
+## Continue lendo
+
+- [O que é 頭金 (atamakin)? Entrada](https://easyhouse.homes/blog/o-que-e-atamakin)
+- [O que é 諸費用 (shohiyō)? Custos da compra além do preço](https://easyhouse.homes/blog/o-que-e-shohiyo)
+- [O que é 手付金 (tetsukekin)? Sinal na assinatura](https://easyhouse.homes/blog/o-que-e-tetsukekin)
+- [O que é 中古住宅 (chūko jūtaku)? Casa usada](https://easyhouse.homes/blog/o-que-e-chuko-jutaku)
+- [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas/entrada-comprar-casa-usada · Índice da versão em texto: https://easyhouse.homes/ia
 
 
 
