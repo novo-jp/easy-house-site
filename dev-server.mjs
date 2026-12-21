@@ -150,7 +150,8 @@ const servidor = createServer(async (req, res) => {
     let alvo = normalize(join(RAIZ, rota));
     if (!alvo.startsWith(RAIZ)) { res.statusCode = 403; return res.end('Proibido'); }
 
-    if (rota === '/' || rota === '') alvo = join(RAIZ, 'index.html');
+    // /inicio mostra a home (no ar, a raiz vai para /entregas: vercel.json → redirects)
+    if (rota === '/' || rota === '' || rota === '/inicio') alvo = join(RAIZ, 'index.html');
     else if (!extname(alvo)) {
       if (existsSync(`${alvo}.html`)) alvo = `${alvo}.html`;
       else if (existsSync(join(alvo, 'index.html'))) alvo = join(alvo, 'index.html');
