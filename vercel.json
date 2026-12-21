@@ -360,7 +360,7 @@
   "rewrites": [
     {
       "source": "/inicio",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/mcp",
