@@ -525,8 +525,6 @@ export default async function handler(req, res) {
       if (provincia) return enviar(paginaProvincia({ provincia, casas: provincia.casas, lang }));
       const cidade = acharCidade(todas, lugar);
       if (cidade) {
-        // O acervo de aluguel entra para o bloco de comparação. Se falhar, a
-        // página sai sem ele: não é motivo para derrubar a página inteira.
         // Aluguel suspenso desde 23/12/2026: a página da cidade sai sem o bloco de aluguel.
         return enviar(paginaCidade({ cidade, casas: cidade.casas, alugueis: [], todas, lang }));
       }
