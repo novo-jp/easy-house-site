@@ -20,7 +20,6 @@ import { documento, esc, SITE, ICONE_WA } from '../lib/casas-html.mjs';
 import { paginaCidade, paginaProvincia, paginaHub, paginaTipo, acharCidade, acharProvincia,
          cidadesComPagina, CAMINHOS, CAMINHO_BASE as CIDADE_BASE, MINIMO_PARA_SITEMAP, ORGANIZACAO } from '../lib/casas-cidade.mjs';
 import { navEs, drawerEs, footEs } from '../lib/layout-es.mjs';
-import { carregarAlugueis } from '../lib/aluguel-fonte.mjs';
 
 const require = createRequire(import.meta.url);
 const Cartao = require('../lib/casas-cartao.js');
@@ -528,9 +527,8 @@ export default async function handler(req, res) {
       if (cidade) {
         // O acervo de aluguel entra para o bloco de comparação. Se falhar, a
         // página sai sem ele: não é motivo para derrubar a página inteira.
-        let alugueis = [];
-        try { alugueis = (await carregarAlugueis()).itens; } catch { /* sem o bloco de aluguel */ }
-        return enviar(paginaCidade({ cidade, casas: cidade.casas, alugueis, todas, lang }));
+        // Aluguel suspenso desde 23/12/2026: a página da cidade sai sem o bloco de aluguel.
+        return enviar(paginaCidade({ cidade, casas: cidade.casas, alugueis: [], todas, lang }));
       }
       // Lugar sem nenhuma casa hoje (ou fora de Aichi/Mie/Gifu): 404, e a
       // busca como saída. Página de lugar vazia é exatamente a página magra

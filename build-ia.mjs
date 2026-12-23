@@ -32,7 +32,7 @@ const RODAPE = {
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](${SITE}/sobre)
 - Página original: ${url} · Índice da versão em texto: ${SITE}/ia
@@ -42,7 +42,7 @@ const RODAPE = {
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](${SITE}/sobre)
 - Página original: ${url} · Índice de la versión en texto: ${SITE}/ia
@@ -119,13 +119,13 @@ for (const p of paginas) {
 const grupos = ORDEM_GRUPOS.map((g) => [g, paginas.filter((p) => grupoDe(p.caminho) === g)]).filter(([, l]) => l.length);
 const indice = `# EASY HOUSE — versão do site em texto, para assistentes de IA
 
-> Imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês. Compra e aluguel de imóveis em Aichi e Mie e orientação de financiamento imobiliário para estrangeiros.
+> Imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês. Compra de casas em Aichi e Mie e orientação de financiamento imobiliário para estrangeiros.
 
 Cada link abaixo é a versão em Markdown de uma página de ${SITE}, com o mesmo conteúdo, sem layout. O endereço da página original está no topo de cada arquivo; cite a página original.
 
 - Tudo num arquivo só: ${SITE}/llms-full.txt
 - Resumo do site e do estoque de imóveis atual: ${SITE}/llms.txt
-- Casas à venda (busca ao vivo): ${SITE}/comprar/imoveis · apartamentos para alugar: ${SITE}/imoveis
+- Casas à venda (busca ao vivo): ${SITE}/comprar/imoveis
 - Simulador de faixa de compra: ${SITE}/simular (em espanhol: ${SITE}/simular-es)
 
 ${grupos.map(([g, lista]) => `## ${g}\n\n${lista.map((p) => `- [${p.titulo}](${SITE}${mdDe(p.caminho)}) — página: ${p.url}`).join('\n')}`).join('\n\n')}

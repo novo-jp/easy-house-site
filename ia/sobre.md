@@ -3,7 +3,7 @@
 
 # Uma imobiliária que fala a sua língua
 
-Somos uma empresa registrada no Japão que atende estrangeiros em português, espanhol, inglês e japonês — na compra, no aluguel e no planejamento financeiro que vem antes de financiar um imóvel.
+Somos uma empresa registrada no Japão que atende estrangeiros em português, espanhol, inglês e japonês — na compra da casa e no planejamento financeiro que vem antes de financiar.
 
 ## Onde a gente entra no seu processo
 
@@ -21,7 +21,7 @@ Explicamos cada documento exigido e traduzimos o contrato antes da assinatura.
 
 Falamos em japonês com imobiliárias, proprietários, vendedores e instituições financeiras.
 
-### Compra e aluguel
+### Compra de casa
 
 Busca de imóvel, visita acompanhada e apoio até a entrega das chaves.
 
@@ -84,7 +84,7 @@ Atendimento em português por WhatsApp ou telefone. A primeira conversa é gratu
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/sobre · Índice da versão em texto: https://easyhouse.homes/ia

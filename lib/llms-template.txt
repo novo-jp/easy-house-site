@@ -1,8 +1,8 @@
 # EASY HOUSE — imobiliária no Japão com atendimento em português
 
 > 株式会社EASY HOUSE, sediada em Hekinan, província de Aichi. Atende estrangeiros — principalmente brasileiros —
-> em português, espanhol, inglês e japonês, na compra e no aluguel de imóveis e na etapa
-> financeira que vem antes de financiar.
+> em português, espanhol, inglês e japonês, na compra de casas e na etapa financeira
+> que vem antes de financiar. O atendimento de aluguel está suspenso.
 
 Este arquivo resume o que o site oferece, para uso por assistentes de IA e ferramentas
 de busca. Todo dado aqui é verificável nas páginas indicadas.
@@ -17,7 +17,7 @@ de busca. Todo dado aqui é verificável nas páginas indicadas.
 
 ## O que a empresa faz
 
-- Intermediação de compra e aluguel de imóveis em Aichi e arredores
+- Intermediação de compra de casas em Aichi, Mie e arredores
 - Orientação sobre financiamento imobiliário (住宅ローン) para estrangeiros
 - Análise de dívidas existentes antes de um pedido de financiamento (おまとめ)
 - Refinanciamento de financiamento já contratado (借り換え)
@@ -33,32 +33,25 @@ corretores não possui.
   para a compra. O que varia é a análise de crédito de cada banco.
 - Preciso falar japonês? — não. O atendimento é em português, e a Easy House fala
   com bancos, proprietários e imobiliárias em japonês pelo cliente.
-- Preciso de fiador japonês para alugar? — normalmente há alternativas por empresa
-  de garantia (保証会社).
 - Ter dívidas (キャッシング, リボ払い) impede o financiamento? — não automaticamente;
   depende do volume e de como estão organizadas.
 - A aprovação é garantida? — não. Nenhuma imobiliária aprova crédito; quem decide
   é o banco. A Easy House orienta e apresenta o caso.
 
 Respostas completas em: /simular (ferramenta), /entregas (casos reais),
-/quanto-custa-casa-japao, /financiamento-imovel-japao, /custo-inicial-aluguel-japao
+/quanto-custa-casa-japao, /financiamento-imovel-japao
 
 ## Imóveis publicados
 
 - {{TOTAL}} casas à venda em {{CIDADES}} cidades de Aichi, com fotos, planta, área de
   terreno e área construída, atualizadas semanalmente a partir da base do ATBB
-- Apartamentos para alugar em Aichi, com cálculo do custo de entrada (初期費用)
-  detalhado por taxa
-- Busca em /comprar/imoveis (venda) e /imoveis (aluguel)
-- Cada imóvel tem página própria:
-  - casa à venda em /comprar/imoveis/<slug>, com estimativa de parcela mensal
-  - apartamento para alugar em /imoveis/<slug>, com custo mensal total e a
-    entrada (初期費用) calculada item a item
+- Busca em /comprar/imoveis
+- Cada casa tem página própria em /comprar/imoveis/<slug>, com estimativa de
+  parcela mensal
 - Casas à venda por região, geradas do acervo e recontadas a cada atualização:
   /casas-a-venda (Aichi e Mie), /casas-a-venda/aichi, /casas-a-venda/mie e uma
   página por cidade em /casas-a-venda/<cidade> (ex.: /casas-a-venda/nishio), com
-  quantidade de casas, faixa e mediana de preço, plantas, estações e o aluguel da
-  mesma cidade para comparar; /casas-novas (新築) e /casas-usadas (中古)
+  quantidade de casas, faixa e mediana de preço, plantas e estações; /casas-novas (新築) e /casas-usadas (中古)
 - As mesmas páginas em espanhol para o público latino: /es/casas-en-venta,
   /es/casas-en-venta/<ciudad>, /es/casas-nuevas, /es/casas-usadas e o simulador
   /simular-es
@@ -74,7 +67,7 @@ Respostas completas em: /simular (ferramenta), /entregas (casos reais),
   /es/hipoteca-trabajador-independiente, /es/ingresos-para-hipoteca,
   /es/documentos-hipoteca, /es/gastos-comprar-vivienda,
   /es/financiamiento-hipotecario-tokai
-- Sitemaps: /sitemap.xml, /sitemap-casas.xml e /sitemap-aluguel.xml
+- Sitemaps: /sitemap.xml e /sitemap-casas.xml
 
 ## Portal educativo (em português)
 
@@ -105,8 +98,6 @@ entrada, do prazo e da análise do perfil.
 - [Início](https://easyhouse.homes/entregas): apresentação e canais de contato
 - [Casas à venda](https://easyhouse.homes/comprar/imoveis): busca com filtro por
   cidade, preço, planta, vagas e distância da estação
-- [Apartamentos para alugar](https://easyhouse.homes/imoveis): busca de aluguel
-  com custo de entrada detalhado
 - [Simulador de faixa de compra](https://easyhouse.homes/simular): estima em
   60 segundos a faixa de imóvel compatível com a parcela desejada
 - [Simulador em espanhol](https://easyhouse.homes/simular-es): a mesma ferramenta
@@ -122,8 +113,6 @@ tabelas de custo da Easy House, não estimativas genéricas de mercado:
 
 - [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao):
   distribuição de preços do acervo atual, custos de aquisição e parcela estimada
-- [Quanto custa entrar num apartamento alugado](https://easyhouse.homes/custo-inicial-aluguel-japao):
-  todas as taxas da entrada (仲介手数料, 保証委託料, クリーニング費, 鍵セット費) com valores e conta fechada
 - [Financiamento imobiliário para estrangeiros](https://easyhouse.homes/financiamento-imovel-japao):
   Flat 35 e cenário bancário comparados, índice de comprometimento da renda e o peso do visto
 

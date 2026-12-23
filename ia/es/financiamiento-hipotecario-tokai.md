@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/financiamiento-hipotecario-tokai, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Hipoteca en Japón para extranjeros
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Comprar y financiar son cosas distintas.** No hay restricción de nacionalidad para comprar una vivienda en Japón. La dificultad, cuando existe, está en el crédito, y cada banco decide con sus propios criterios.
 
@@ -94,14 +94,14 @@ Algunas líneas trabajan sin pago inicial, para determinados perfiles. Pero los 
 - [¿Un trabajador por contratista (haken) puede tener hipoteca?](https://easyhouse.homes/es/hipoteca-trabajo-haken)
 - [¿Cuánto necesito ganar para una hipoteca?](https://easyhouse.homes/es/ingresos-para-hipoteca)
 - [Cuánto cuesta comprar una casa en Japón](https://easyhouse.homes/es/gastos-comprar-vivienda)
-- [Ver las 937 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
+- [Ver las 907 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
 
 ---
 
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/financiamiento-hipotecario-tokai · Índice de la versión en texto: https://easyhouse.homes/ia

@@ -155,7 +155,7 @@ Atualizado em 19/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog · Índice da versão em texto: https://easyhouse.homes/ia

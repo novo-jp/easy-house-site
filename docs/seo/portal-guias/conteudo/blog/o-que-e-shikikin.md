@@ -24,7 +24,7 @@ publishedAt: 2026-12-15
 updatedAt: 2026-12-15
 status: publicado
 relatedIds:
-  - /custo-inicial-aluguel-japao
+  - EH-ED-125
   - EH-BLOG-DIC-048
   - EH-BLOG-DIC-049
   - EH-BLOG-DIC-050

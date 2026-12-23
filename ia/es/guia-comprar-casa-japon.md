@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/guia-comprar-casa-japon, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Cómo comprar casa en Japón siendo extranjero
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Un extranjero puede comprar casa en Japón.** Ser dueño de una vivienda no depende del tipo de visa. Lo que cambia de persona a persona es el **financiamiento**, y por ahí empieza la mayoría de las compras.
 
@@ -72,7 +72,7 @@ Easy House no es una institución financiera y no aprueba créditos. Decide el b
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/guia-comprar-casa-japon · Índice de la versión en texto: https://easyhouse.homes/ia

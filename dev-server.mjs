@@ -106,26 +106,10 @@ const servidor = createServer(async (req, res) => {
       return h(req, res);
     }
 
-    // /imoveis/<slug> → ficha do apartamento (a mesma função da lista)
-    const mAlu = rota.match(/^\/imoveis\/([^/]+)\/?$/);
-    if (mAlu) {
-      const { default: h } = await import(`./api/aluguel-lista.mjs?t=${Date.now()}`);
-      req.url = `/api/aluguel-lista?slug=${encodeURIComponent(mAlu[1])}`;
-      return h(req, res);
-    }
-
-    // /sitemap-aluguel.xml → a mesma função, outro ramo
-    if (rota === '/sitemap-aluguel.xml') {
-      const { default: h } = await import(`./api/aluguel-lista.mjs?t=${Date.now()}`);
-      req.url = '/api/aluguel-lista?sitemap=1';
-      return h(req, res);
-    }
-
-    // /imoveis → apartamentos para alugar, renderizados no servidor (mesmo rewrite do vercel.json)
-    if (rota === '/imoveis' || rota === '/imoveis/') {
-      const { default: h } = await import(`./api/aluguel-lista.mjs?t=${Date.now()}`);
-      req.url = '/api/aluguel-lista' + (url.search || '');
-      return h(req, res);
+    // Aluguel suspenso desde 23/12/2026: /imoveis e /imoveis/<slug> vão para as casas à venda (como no vercel.json).
+    if (/^\/imoveis(\/|$)/.test(rota)) {
+      res.writeHead(308, { Location: '/comprar/imoveis' + (rota === '/imoveis' || rota === '/imoveis/' ? (url.search || '') : '') });
+      return res.end();
     }
 
     if (rota === '/llms.txt') {

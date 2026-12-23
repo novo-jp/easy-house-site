@@ -1,6 +1,6 @@
-# EASY HOUSE — conteúdo completo do site em texto (181 páginas)
+# EASY HOUSE — conteúdo completo do site em texto (180 páginas)
 
-> Gerado de https://easyhouse.homes em 2026-12-22. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
+> Gerado de https://easyhouse.homes em 2026-12-23. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
 
 
 
@@ -11,7 +11,7 @@
 
 # Uma imobiliária que fala a sua língua
 
-Somos uma empresa registrada no Japão que atende estrangeiros em português, espanhol, inglês e japonês — na compra, no aluguel e no planejamento financeiro que vem antes de financiar um imóvel.
+Somos uma empresa registrada no Japão que atende estrangeiros em português, espanhol, inglês e japonês — na compra da casa e no planejamento financeiro que vem antes de financiar.
 
 ## Onde a gente entra no seu processo
 
@@ -29,7 +29,7 @@ Explicamos cada documento exigido e traduzimos o contrato antes da assinatura.
 
 Falamos em japonês com imobiliárias, proprietários, vendedores e instituições financeiras.
 
-### Compra e aluguel
+### Compra de casa
 
 Busca de imóvel, visita acompanhada e apoio até a entrega das chaves.
 
@@ -92,7 +92,7 @@ Atendimento em português por WhatsApp ou telefone. A primeira conversa é gratu
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/sobre · Índice da versão em texto: https://easyhouse.homes/ia
@@ -162,7 +162,7 @@ A Easy House é imobiliária, não instituição financeira. Ela organiza o seu 
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/entregas · Índice da versão em texto: https://easyhouse.homes/ia
@@ -172,27 +172,27 @@ A Easy House é imobiliária, não instituição financeira. Ela organiza o seu 
 <!-- https://easyhouse.homes/quanto-custa-casa-japao -->
 
 > Versão em texto da página https://easyhouse.homes/quanto-custa-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Quanto custa comprar uma casa no Japão
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
-Entre as **937 casas que a Easy House tem disponíveis hoje** em 48 cidades de Aichi e Mie, o preço mediano é de **¥28,800,000**. Metade custa menos que isso.
+Entre as **907 casas que a Easy House tem disponíveis hoje** em 47 cidades de Aichi e Mie, o preço mediano é de **¥27,920,000**. Metade custa menos que isso.
 
-A faixa vai de **¥11,000,000** a **¥44,990,000**. Além do preço do imóvel, some cerca de **10%** em custos de aquisição — impostos de registro, escritura e taxas.
+A faixa vai de **¥10,990,000** a **¥44,980,000**. Além do preço do imóvel, some cerca de **10%** em custos de aquisição — impostos de registro, escritura e taxas.
 
 ## Os preços que existem de verdade hoje
 
-A tabela abaixo não é estimativa de mercado: é a distribuição dos 937 imóveis que estão anunciados no site neste momento, atualizados semanalmente.
+A tabela abaixo não é estimativa de mercado: é a distribuição dos 907 imóveis que estão anunciados no site neste momento, atualizados semanalmente.
 
 | Faixa de preço | Casas disponíveis |
 | --- | --- |
 | Abaixo de ¥15 milhões | 15 |
-| ¥15 a ¥25 milhões | 251 |
-| ¥25 a ¥35 milhões | 559 |
-| Acima de ¥35 milhões | 112 |
-| Total | 937 |
+| ¥15 a ¥25 milhões | 252 |
+| ¥25 a ¥35 milhões | 536 |
+| Acima de ¥35 milhões | 104 |
+| Total | 907 |
 
 Fonte: acervo da Easy House, atualizado semanalmente. [Ver as casas disponíveis](https://easyhouse.homes/comprar/imoveis).
 
@@ -202,11 +202,11 @@ O preço mediano divide a lista ao meio: metade das casas custa menos, metade cu
 
 | Casa | Preço mediano | Em reais |
 | --- | --- | --- |
-| Até 3 quartos (284 casas) | ¥28,500,000 | R$ 1.014.000 |
-| 4 quartos (572 casas) | ¥28,800,000 | R$ 1.025.000 |
-| 5 quartos ou mais (81 casas) | ¥27,800,000 | R$ 989.000 |
-| Casa nova (770 casas) | ¥28,900,000 | R$ 1.029.000 |
-| Casa usada (167 casas) | ¥24,900,000 | R$ 886.000 |
+| Até 3 quartos (276 casas) | ¥27,900,000 | R$ 993.000 |
+| 4 quartos (551 casas) | ¥28,800,000 | R$ 1.025.000 |
+| 5 quartos ou mais (80 casas) | ¥27,330,000 | R$ 973.000 |
+| Casa nova (744 casas) | ¥28,900,000 | R$ 1.029.000 |
+| Casa usada (163 casas) | ¥24,500,000 | R$ 872.000 |
 
 ¥100 = R$ 3,56 em 16/12/2026 (PTAX, Banco Central do Brasil). O câmbio muda todo dia: use os valores em reais só como referência.
 
@@ -214,9 +214,9 @@ O número de quartos não decide o preço sozinho: a localização e o tamanho d
 
 ### O que se recebe por esse preço
 
-A casa mediana desse acervo tem **100 m² construídos** e **156 m² de terreno** — medidas bem acima do que o mesmo valor compra em uma capital brasileira. 778 das 937 são construção nova ou de até dois anos.
+A casa mediana desse acervo tem **100 m² construídos** e **155 m² de terreno** — medidas bem acima do que o mesmo valor compra em uma capital brasileira. 750 das 907 são construção nova ou de até dois anos.
 
-A planta mais comum é **4LDK** (538 casas), seguida de 3LDK (219). No Japão, o número são os quartos e LDK é a sala com copa e cozinha.
+A planta mais comum é **4LDK** (519 casas), seguida de 3LDK (214). No Japão, o número são os quartos e LDK é a sala com copa e cozinha.
 
 ## O preço não é o custo total
 
@@ -227,17 +227,17 @@ Comprar um imóvel no Japão envolve despesas além do valor anunciado. A conta 
 - Comissão de intermediação, quando aplicável
 - Selo fiscal do contrato (印紙税) e seguro contra incêndio
 
-Numa casa de ¥28,800,000, isso representa aproximadamente **¥2,880,000** a mais.
+Numa casa de ¥27,920,000, isso representa aproximadamente **¥2,792,000** a mais.
 
 ## Quanto fica por mês
 
-Uma casa de ¥28,800,000 financiada em 35 anos, à taxa de referência de 3,92% ao ano (taxa fixa de referência), resulta em parcela aproximada de **¥126,000 por mês**.
+Uma casa de ¥27,920,000 financiada em 35 anos, à taxa de referência de 3,92% ao ano (taxa fixa de referência), resulta em parcela aproximada de **¥122,500 por mês**.
 
 Esse número é indicativo. A parcela real depende do banco, da entrada, do prazo aprovado e da análise do seu perfil — e a Easy House não é instituição financeira, então não aprova crédito. Para uma estimativa com os seus dados, use o [simulador gratuito](https://easyhouse.homes/simular).
 
 ## Casa usada custa menos?
 
-Na lista de hoje, em geral sim: o preço mediano das usadas é ¥24,900,000, contra ¥28,900,000 das novas. Mas não é regra. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.
+Na lista de hoje, em geral sim: o preço mediano das usadas é ¥24,500,000, contra ¥28,900,000 das novas. Mas não é regra. No mercado japonês, o valor da construção deprecia rápido — uma casa de madeira é contabilmente considerada sem valor por volta dos 22 anos — mas o terreno mantém valor. Por isso uma casa antiga em bairro valorizado pode custar mais que uma nova em região distante.
 
 No acervo atual há casas reformadas e prontas para morar em toda a faixa de preço. O que muda entre elas costuma ser localização e tamanho do terreno, não a idade isolada.
 
@@ -249,7 +249,7 @@ Sim. Não existe restrição de nacionalidade nem exigência de visto específic
 
 ### Qual o preço mínimo de uma casa no Japão?
 
-No acervo atual da Easy House, a casa mais barata está em ¥11,000,000 e há 15 imóveis abaixo de ¥15 milhões. Valores menores existem no mercado, geralmente em áreas rurais ou em imóveis que precisam de reforma estrutural.
+No acervo atual da Easy House, a casa mais barata está em ¥10,990,000 e há 15 imóveis abaixo de ¥15 milhões. Valores menores existem no mercado, geralmente em áreas rurais ou em imóveis que precisam de reforma estrutural.
 
 ### Preciso ter o valor todo em dinheiro?
 
@@ -265,7 +265,7 @@ Não. O preço anunciado é do imóvel. Reserve cerca de 10% a mais para imposto
 
 ## Continue lendo
 
-- [Ver as 937 casas à venda disponíveis hoje](https://easyhouse.homes/comprar/imoveis)
+- [Ver as 907 casas à venda disponíveis hoje](https://easyhouse.homes/comprar/imoveis)
 - [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao)
 - [Como funciona o financiamento imobiliário no Japão](https://easyhouse.homes/financiamento-imovel-japao)
 - [Entregas reais: famílias que já compraram no Japão](https://easyhouse.homes/entregas)
@@ -288,112 +288,21 @@ Não. O preço anunciado é do imóvel. Reserve cerca de 10% a mais para imposto
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/quanto-custa-casa-japao · Índice da versão em texto: https://easyhouse.homes/ia
 
 
 
-<!-- https://easyhouse.homes/custo-inicial-aluguel-japao -->
-
-> Versão em texto da página https://easyhouse.homes/custo-inicial-aluguel-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
-
-# Quanto custa entrar num apartamento alugado no Japão
-
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
-
-Para alugar no Japão paga-se muito mais que o primeiro aluguel. Num apartamento de **¥60,000** mais **¥5,000** de condomínio, a entrada fica em torno de **¥280,800** — cerca de **4,3 vezes o valor mensal**.
-
-Esse total reúne corretagem, taxa da empresa garantidora, limpeza, chaves, taxa administrativa e as diárias do primeiro mês. A tabela abaixo abre item por item.
-
-## A conta aberta, item por item
-
-Este é o cálculo que a Easy House usa, com as taxas praticadas nos imóveis que intermedia. O exemplo usa aluguel de ¥60,000 e condomínio de ¥5,000.
-
-| Item | Como é calculado | Valor |
-| --- | --- | --- |
-| Corretagem 仲介手数料 | Um aluguel + 10% | ¥66,000 |
-| Garantidora 保証委託料 | Valor fixo na assinatura | ¥22,000 |
-| Limpeza クリーニング費 | Valor fixo | ¥70,000 |
-| Taxa administrativa 更新事務手数料 | Cobrada já na entrada | ¥22,000 |
-| Jogo de chaves 鍵セット費 | Valor fixo | ¥3,300 |
-| Diárias do primeiro mês 日割り家賃 | 15 dias proporcionais | ¥32,500 |
-| Primeiro mês integral | Aluguel + condomínio | ¥65,000 |
-| Total estimado da entrada | ¥280,800 |  |
-
-Valores de referência da Easy House. Cada imóvel tem condições próprias — alguns pedem 敷金 (caução) ou 礼金 (luvas), que não estão neste exemplo.
-
-## O que continua sendo cobrado depois
-
-Além do aluguel e do condomínio mensais, dois valores costumam se repetir:
-
-- **Garantidora mensal** (保証委託料): 2,1999999999999997% do valor mensal, ou cerca de ¥1,430 neste exemplo
-- **Suporte** : ¥1,980 por mês em parte dos contratos
-
-## Dá para pagar no cartão?
-
-Em parte dos casos sim, com acréscimo de **3,5999999999999996%** sobre o valor. Numa entrada de ¥280,800, isso representa ¥10,109 a mais — o que pode compensar quando a alternativa é não conseguir fechar o contrato agora.
-
-## Por que é tão caro entrar
-
-O mercado japonês concentra na assinatura custos que em outros países se diluem ao longo do contrato. A lógica é do proprietário: a limpeza deixa o imóvel pronto para o próximo, a garantidora substitui o fiador, e a corretagem remunera a intermediação.
-
-Para quem vem do Brasil, a diferença é que **não existe fiador pessoa física na maioria dos contratos** — a empresa garantidora ocupa esse lugar, e cobra por isso.
-
-## Como ver o custo real de um imóvel específico
-
-Cada apartamento anunciado no site mostra a estimativa de entrada com todas as taxas discriminadas, calculada sobre o aluguel daquele imóvel. [Veja os apartamentos disponíveis](https://easyhouse.homes/imoveis) e abra a estimativa de custos em qualquer um.
-
-## Perguntas frequentes
-
-### Preciso de fiador japonês para alugar?
-
-Na maior parte dos contratos, não. O papel do fiador é ocupado por uma empresa garantidora (保証会社), que cobra uma taxa na assinatura e um percentual mensal. É o modelo padrão no Japão hoje.
-
-### Posso alugar sem falar japonês?
-
-Sim, quando há alguém que faça a intermediação. A Easy House atende em português e conversa em japonês com a imobiliária, o proprietário e a garantidora.
-
-### O que é 敷金 e 礼金?
-
-敷金 (shikikin) é a caução, devolvida no fim do contrato descontados eventuais reparos. 礼金 (reikin) são as luvas, um valor não devolvido, pago ao proprietário. Nem todo imóvel cobra os dois — vários dispensam ambos.
-
-### Quanto preciso ter guardado para me mudar?
-
-Como referência, reserve algo em torno de 4,3 vezes o valor mensal do imóvel que pretende alugar. Num apartamento de ¥65,000 mensais, isso significa aproximadamente ¥280,800.
-
-### Esses valores mudam de imóvel para imóvel?
-
-Sim. As taxas fixas (limpeza, chaves, administrativa) variam pouco, mas corretagem e diárias dependem do aluguel, e alguns imóveis cobram caução ou luvas. A estimativa na página de cada apartamento usa os valores daquele imóvel.
-
-## Continue lendo
-
-- [Ver apartamentos para alugar com custo de entrada calculado](https://easyhouse.homes/imoveis)
-- [Quanto custa comprar em vez de alugar](https://easyhouse.homes/quanto-custa-casa-japao)
-- [Sobre a Easy House](https://easyhouse.homes/sobre)
-
----
-
-## Sobre quem publica
-
-- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
-- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
-- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
-- Página original: https://easyhouse.homes/custo-inicial-aluguel-japao · Índice da versão em texto: https://easyhouse.homes/ia
-
-
-
 <!-- https://easyhouse.homes/financiamento-imovel-japao -->
 
 > Versão em texto da página https://easyhouse.homes/financiamento-imovel-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Financiamento imobiliário no Japão para estrangeiros
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Comprar e financiar são coisas diferentes.** Não há restrição de nacionalidade para comprar um imóvel no Japão. A dificuldade, quando existe, está no crédito — e cada banco decide pelos seus próprios critérios.
 
@@ -485,7 +394,7 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 - [Quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento)
 - [Documentos para financiar, por etapa](https://easyhouse.homes/documentos-financiamento)
 - [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao)
-- [Ver as 937 casas à venda disponíveis](https://easyhouse.homes/comprar/imoveis)
+- [Ver as 907 casas à venda disponíveis](https://easyhouse.homes/comprar/imoveis)
 
 ## Para aprofundar
 
@@ -504,7 +413,7 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/financiamento-imovel-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -514,11 +423,11 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 <!-- https://easyhouse.homes/guia-comprar-casa-japao -->
 
 > Versão em texto da página https://easyhouse.homes/guia-comprar-casa-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Como comprar casa no Japão sendo estrangeiro
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Brasileiro pode comprar casa no Japão, assim como qualquer estrangeiro.** Ser dono de imóvel não depende do tipo de visto. O que muda de pessoa para pessoa é o **financiamento** — e é por ele que a maioria das compras começa.
 
@@ -595,7 +504,7 @@ Easy House não é instituição financeira e não aprova crédito. Quem decide 
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/guia-comprar-casa-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -605,11 +514,11 @@ Easy House não é instituição financeira e não aprova crédito. Quem decide 
 <!-- https://easyhouse.homes/financiamento-trabalho-haken -->
 
 > Versão em texto da página https://easyhouse.homes/financiamento-trabalho-haken, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Trabalho em empreiteira (haken) pode financiar casa no Japão?
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Resposta curta:** pode pedir, e não existe recusa automática. Mas o banco olha com atenção a estabilidade do vínculo — e é aí que o tempo de trabalho pesa.
 
@@ -676,7 +585,7 @@ Em muitos casos, sim — cada banco tem regras para compor renda.
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/financiamento-trabalho-haken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -686,11 +595,11 @@ Em muitos casos, sim — cada banco tem regras para compor renda.
 <!-- https://easyhouse.homes/financiamento-autonomo -->
 
 > Versão em texto da página https://easyhouse.homes/financiamento-autonomo, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Autônomo (個人事業主) pode financiar casa no Japão?
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Resposta curta:** pode pedir. A diferença está em como o banco lê a sua renda: ele não olha o quanto você fatura, e sim o quanto você **declara de renda** no imposto.
 
@@ -752,7 +661,7 @@ Não. O dono de empresa costuma receber salário da própria empresa, e o banco 
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/financiamento-autonomo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -762,11 +671,11 @@ Não. O dono de empresa costuma receber salário da própria empresa, e o banco 
 <!-- https://easyhouse.homes/renda-minima-financiamento -->
 
 > Versão em texto da página https://easyhouse.homes/renda-minima-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Quanto preciso ganhar para financiar uma casa no Japão?
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Resposta curta:** não existe uma renda mínima que valha para todos os bancos. O que existe é uma regra de **quanto da sua renda pode ir para parcelas** — e ela conta todas as parcelas, não só a da casa.
 
@@ -835,7 +744,7 @@ O bônus faz parte da renda anual do 源泉徴収票, que é a base da análise.
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/renda-minima-financiamento · Índice da versão em texto: https://easyhouse.homes/ia
@@ -845,11 +754,11 @@ O bônus faz parte da renda anual do 源泉徴収票, que é a base da análise.
 <!-- https://easyhouse.homes/documentos-financiamento -->
 
 > Versão em texto da página https://easyhouse.homes/documentos-financiamento, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Documentos para financiar casa no Japão
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 Cada banco tem a sua lista, e o seu consultor envia a lista exata do seu caso. Esta é a base que a Easy House usa com os clientes — serve para você já ir separando.
 
@@ -923,7 +832,7 @@ Lista de referência. O banco pode pedir documentos adicionais conforme o caso.
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/documentos-financiamento · Índice da versão em texto: https://easyhouse.homes/ia
@@ -933,27 +842,27 @@ Lista de referência. O banco pode pedir documentos adicionais conforme o caso.
 <!-- https://easyhouse.homes/es/gastos-comprar-vivienda -->
 
 > Versión en texto de la página https://easyhouse.homes/es/gastos-comprar-vivienda, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Cuánto cuesta comprar una casa en Japón
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
-Entre las **937 casas que Easy House tiene disponibles hoy** en 48 ciudades de Aichi y Mie, el precio mediano es de **¥28,800,000**. La mitad cuesta menos que eso.
+Entre las **907 casas que Easy House tiene disponibles hoy** en 47 ciudades de Aichi y Mie, el precio mediano es de **¥27,920,000**. La mitad cuesta menos que eso.
 
-El rango va de **¥11,000,000** a **¥44,990,000**. Además del precio de la vivienda, suma alrededor de **10%** en gastos de compra: impuestos de registro, escritura y comisiones.
+El rango va de **¥10,990,000** a **¥44,980,000**. Además del precio de la vivienda, suma alrededor de **10%** en gastos de compra: impuestos de registro, escritura y comisiones.
 
 ## Los precios que existen hoy
 
-La tabla de abajo no es una estimación del mercado: es la distribución de las 937 viviendas anunciadas en el sitio en este momento, actualizadas cada semana.
+La tabla de abajo no es una estimación del mercado: es la distribución de las 907 viviendas anunciadas en el sitio en este momento, actualizadas cada semana.
 
 | Rango de precio | Casas disponibles |
 | --- | --- |
 | Menos de ¥15 millones | 15 |
-| ¥15 a ¥25 millones | 251 |
-| ¥25 a ¥35 millones | 559 |
-| Más de ¥35 millones | 112 |
-| Total | 937 |
+| ¥15 a ¥25 millones | 252 |
+| ¥25 a ¥35 millones | 536 |
+| Más de ¥35 millones | 104 |
+| Total | 907 |
 
 Fuente: inventario de Easy House, actualizado cada semana. [Ver las casas por ciudad](https://easyhouse.homes/es/casas-en-venta).
 
@@ -963,11 +872,11 @@ El precio mediano divide la lista por la mitad: la mitad de las casas cuesta men
 
 | Casa | Precio mediano | En dólares |
 | --- | --- | --- |
-| Hasta 3 dormitorios (284 casas) | ¥28,500,000 | US$ 176,000 |
-| 4 dormitorios (572 casas) | ¥28,800,000 | US$ 178,000 |
-| 5 dormitorios o más (81 casas) | ¥27,800,000 | US$ 171,000 |
-| Casa nueva (770 casas) | ¥28,900,000 | US$ 178,000 |
-| Casa usada (167 casas) | ¥24,900,000 | US$ 154,000 |
+| Hasta 3 dormitorios (276 casas) | ¥27,900,000 | US$ 172,000 |
+| 4 dormitorios (551 casas) | ¥28,800,000 | US$ 178,000 |
+| 5 dormitorios o más (80 casas) | ¥27,330,000 | US$ 169,000 |
+| Casa nueva (744 casas) | ¥28,900,000 | US$ 178,000 |
+| Casa usada (163 casas) | ¥24,500,000 | US$ 151,000 |
 
 US$1 = ¥162.14 el 16/12/2026 (PTAX, Banco Central de Brasil). El cambio varía todos los días: usa los valores en dólares solo como referencia.
 
@@ -975,9 +884,9 @@ La cantidad de dormitorios no decide el precio por sí sola: la ubicación y el 
 
 ### Qué se recibe por ese precio
 
-La casa mediana de este inventario tiene **100 m² construidos** y **156 m² de terreno**. 778 de las 937 son de construcción nueva o de hasta dos años.
+La casa mediana de este inventario tiene **100 m² construidos** y **155 m² de terreno**. 750 de las 907 son de construcción nueva o de hasta dos años.
 
-La distribución más común es **4LDK** (538 casas), seguida de 3LDK (219). En Japón, el número son los dormitorios y LDK es la sala con comedor y cocina.
+La distribución más común es **4LDK** (519 casas), seguida de 3LDK (214). En Japón, el número son los dormitorios y LDK es la sala con comedor y cocina.
 
 ## El precio no es el costo total
 
@@ -988,17 +897,17 @@ Comprar una vivienda en Japón tiene gastos además del valor anunciado. La cuen
 - Comisión de intermediación, cuando corresponde
 - Timbre fiscal del contrato (印紙税) y seguro contra incendio
 
-En una casa de ¥28,800,000, eso representa aproximadamente **¥2,880,000** más.
+En una casa de ¥27,920,000, eso representa aproximadamente **¥2,792,000** más.
 
 ## Cuánto queda por mes
 
-Una casa de ¥28,800,000 financiada a 35 años, con la tasa de referencia de 3,92% anual (fija), da una cuota aproximada de **¥126,000 por mes**.
+Una casa de ¥27,920,000 financiada a 35 años, con la tasa de referencia de 3,92% anual (fija), da una cuota aproximada de **¥122,500 por mes**.
 
 Ese número es indicativo. La cuota real depende del banco, del pago inicial, del plazo aprobado y del análisis de tu perfil, y Easy House no es una institución financiera: no aprueba créditos. Para una estimación con tus datos, usa el [simulador gratuito](https://easyhouse.homes/simular-es).
 
 ## ¿Una casa usada cuesta menos?
 
-En la lista de hoy, en general sí: el precio mediano de las usadas es ¥24,900,000, frente a ¥28,900,000 de las nuevas. Pero no es una regla. En el mercado japonés, el valor de la construcción se deprecia rápido —contablemente, una casa de madera se considera sin valor alrededor de los 22 años—, pero el terreno mantiene su valor. Por eso una casa antigua en un barrio valorizado puede costar más que una nueva en una zona lejana.
+En la lista de hoy, en general sí: el precio mediano de las usadas es ¥24,500,000, frente a ¥28,900,000 de las nuevas. Pero no es una regla. En el mercado japonés, el valor de la construcción se deprecia rápido —contablemente, una casa de madera se considera sin valor alrededor de los 22 años—, pero el terreno mantiene su valor. Por eso una casa antigua en un barrio valorizado puede costar más que una nueva en una zona lejana.
 
 En el inventario actual hay [casas nuevas](https://easyhouse.homes/es/casas-nuevas) y [usadas](https://easyhouse.homes/es/casas-usadas) en todo el rango de precios. Lo que cambia entre ellas suele ser la ubicación y el tamaño del terreno, no solo la antigüedad.
 
@@ -1010,7 +919,7 @@ Sí. No hay restricción de nacionalidad ni exigencia de una visa específica pa
 
 ### ¿Cuál es el precio mínimo de una casa en Japón?
 
-En el inventario actual de Easy House, la casa más barata cuesta ¥11,000,000 y hay 15 viviendas por debajo de ¥15 millones. Existen valores menores en el mercado, en general en zonas rurales o en viviendas que necesitan reforma estructural.
+En el inventario actual de Easy House, la casa más barata cuesta ¥10,990,000 y hay 15 viviendas por debajo de ¥15 millones. Existen valores menores en el mercado, en general en zonas rurales o en viviendas que necesitan reforma estructural.
 
 ### ¿Necesito tener todo el valor en efectivo?
 
@@ -1026,7 +935,7 @@ No. El precio anunciado es el de la vivienda. Reserva alrededor de 10% más para
 
 ## Sigue leyendo
 
-- [Ver las 937 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
+- [Ver las 907 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
 - [Cómo funciona la hipoteca en Japón para extranjeros](https://easyhouse.homes/es/financiamiento-hipotecario-tokai)
 - [Cómo comprar casa en Japón siendo extranjero](https://easyhouse.homes/es/guia-comprar-casa-japon)
 - [Simular qué rango de vivienda cabe en tu presupuesto](https://easyhouse.homes/simular-es)
@@ -1036,7 +945,7 @@ No. El precio anunciado es el de la vivienda. Reserva alrededor de 10% más para
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/gastos-comprar-vivienda · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1046,11 +955,11 @@ No. El precio anunciado es el de la vivienda. Reserva alrededor de 10% más para
 <!-- https://easyhouse.homes/es/financiamiento-hipotecario-tokai -->
 
 > Versión en texto de la página https://easyhouse.homes/es/financiamiento-hipotecario-tokai, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Hipoteca en Japón para extranjeros
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Comprar y financiar son cosas distintas.** No hay restricción de nacionalidad para comprar una vivienda en Japón. La dificultad, cuando existe, está en el crédito, y cada banco decide con sus propios criterios.
 
@@ -1141,14 +1050,14 @@ Algunas líneas trabajan sin pago inicial, para determinados perfiles. Pero los 
 - [¿Un trabajador por contratista (haken) puede tener hipoteca?](https://easyhouse.homes/es/hipoteca-trabajo-haken)
 - [¿Cuánto necesito ganar para una hipoteca?](https://easyhouse.homes/es/ingresos-para-hipoteca)
 - [Cuánto cuesta comprar una casa en Japón](https://easyhouse.homes/es/gastos-comprar-vivienda)
-- [Ver las 937 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
+- [Ver las 907 casas en venta por ciudad](https://easyhouse.homes/es/casas-en-venta)
 
 ---
 
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/financiamiento-hipotecario-tokai · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1158,11 +1067,11 @@ Algunas líneas trabajan sin pago inicial, para determinados perfiles. Pero los 
 <!-- https://easyhouse.homes/es/guia-comprar-casa-japon -->
 
 > Versión en texto de la página https://easyhouse.homes/es/guia-comprar-casa-japon, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Cómo comprar casa en Japón siendo extranjero
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Un extranjero puede comprar casa en Japón.** Ser dueño de una vivienda no depende del tipo de visa. Lo que cambia de persona a persona es el **financiamiento**, y por ahí empieza la mayoría de las compras.
 
@@ -1231,7 +1140,7 @@ Easy House no es una institución financiera y no aprueba créditos. Decide el b
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/guia-comprar-casa-japon · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1241,11 +1150,11 @@ Easy House no es una institución financiera y no aprueba créditos. Decide el b
 <!-- https://easyhouse.homes/es/hipoteca-trabajo-haken -->
 
 > Versión en texto de la página https://easyhouse.homes/es/hipoteca-trabajo-haken, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # ¿Un trabajador por contratista (haken) puede tener hipoteca en Japón?
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Respuesta corta:** puede solicitarla, y no existe un rechazo automático. Pero el banco mira con atención la estabilidad del vínculo, y ahí pesa el tiempo de trabajo.
 
@@ -1300,7 +1209,7 @@ En muchos casos, sí; cada banco tiene reglas para sumar ingresos.
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/hipoteca-trabajo-haken · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1310,11 +1219,11 @@ En muchos casos, sí; cada banco tiene reglas para sumar ingresos.
 <!-- https://easyhouse.homes/es/hipoteca-trabajador-independiente -->
 
 > Versión en texto de la página https://easyhouse.homes/es/hipoteca-trabajador-independiente, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # ¿Un trabajador independiente (個人事業主) puede tener hipoteca en Japón?
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Respuesta corta:** puede solicitarla. La diferencia está en cómo el banco lee tus ingresos: no mira cuánto facturas, sino cuánto **declaras como ingreso** en el impuesto.
 
@@ -1364,7 +1273,7 @@ No. El dueño de empresa suele recibir sueldo de su propia empresa, y el banco a
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/hipoteca-trabajador-independiente · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1374,11 +1283,11 @@ No. El dueño de empresa suele recibir sueldo de su propia empresa, y el banco a
 <!-- https://easyhouse.homes/es/ingresos-para-hipoteca -->
 
 > Versión en texto de la página https://easyhouse.homes/es/ingresos-para-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # ¿Cuánto necesito ganar para una hipoteca en Japón?
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 **Respuesta corta:** no existe un ingreso mínimo que valga para todos los bancos. Lo que existe es una regla de **cuánto de tu ingreso puede ir a cuotas**, y cuenta todas las cuotas, no solo la de la casa.
 
@@ -1435,7 +1344,7 @@ El bono forma parte del ingreso anual del 源泉徴収票, que es la base del an
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/ingresos-para-hipoteca · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1445,11 +1354,11 @@ El bono forma parte del ingreso anual del 源泉徴収票, que es la base del an
 <!-- https://easyhouse.homes/es/documentos-hipoteca -->
 
 > Versión en texto de la página https://easyhouse.homes/es/documentos-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Documentos para una hipoteca en Japón
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 Cada banco tiene su lista, y tu asesor te envía la lista exacta de tu caso. Esta es la base que Easy House usa con sus clientes: te sirve para ir separando los papeles.
 
@@ -1511,7 +1420,7 @@ Lista de referencia. El banco puede pedir documentos adicionales según el caso.
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/documentos-hipoteca · Índice de la versión en texto: https://easyhouse.homes/ia
@@ -1534,7 +1443,7 @@ Tudo em português, com o termo japonês ao lado — é ele que aparece nos docu
 O mapa da compra inteira e quanto ela custa além do preço da casa.
 
 - [Como comprar casa no Japão sendo estrangeiro](https://easyhouse.homes/guia-comprar-casa-japao) (Guia) — Brasileiro pode comprar casa no Japão? Pode. Veja as 7 etapas, do imóvel às chaves, se vale a pena, o financiamento e os custos além do preço.
-- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 907 casas à venda em Aichi e Mie: mediana de ¥27,920,000, em ienes e em reais, com custos da compra e parcela estimada.
 - [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao) (Blog) — A conta em 5, 10 e 20 anos, os custos que a parcela não mostra e quando o aluguel é a melhor escolha.
 - [Imobiliária com atendimento em português no Japão](https://easyhouse.homes/blog/imobiliaria-atendimento-em-portugues-japao) (Blog) — O que uma imobiliária para brasileiros deve fazer por você, como conferir a licença e quanto ela pode cobrar.
 - [Simulador de financiamento](https://easyhouse.homes/simular) (Ferramenta) — Em um minuto, a faixa de imóvel compatível com a parcela que cabe no seu mês. Não pede documento.
@@ -1590,7 +1499,7 @@ Da proposta ao registro: cada documento que você vai assinar e o que ele muda.
 
 Comissão, impostos e o que muda quando a casa é sua.
 
-- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 937 casas à venda em Aichi e Mie: mediana de ¥28,800,000, em ienes e em reais, com custos da compra e parcela estimada.
+- [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao) (Guia) — Preços reais de 907 casas à venda em Aichi e Mie: mediana de ¥27,920,000, em ienes e em reais, com custos da compra e parcela estimada.
 - [仲介手数料: comissão de intermediação](https://easyhouse.homes/dicionario-imobiliario/chukai-tesuryo) (Dicionário) — A comissão paga à imobiliária quando a compra se conclui. A lei fixa o teto por faixas de preço.
 - [司法書士: profissional de registro (escrivão judicial)](https://easyhouse.homes/dicionario-imobiliario/shihoshoshi) (Dicionário) — O profissional habilitado que cuida do registro da transferência e da hipoteca no dia do pagamento.
 - [実印: carimbo registrado](https://easyhouse.homes/dicionario-imobiliario/jitsuin) (Dicionário) — O carimbo registrado na prefeitura e a sua certidão, exigidos no financiamento e no registro.
@@ -1611,7 +1520,7 @@ Atualizado em 22/12/2026 · EASY HOUSE
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/guias · Índice da versão em texto: https://easyhouse.homes/ia
@@ -1761,7 +1670,7 @@ Atualizado em 15/12/2026 · Explicações próprias da EASY HOUSE. Os verbetes c
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario · Índice da versão em texto: https://easyhouse.homes/ia
@@ -1896,7 +1805,7 @@ Atualizado em 17/12/2026 · EASY HOUSE. A Easy House não é instituição finan
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/duvidas · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2062,7 +1971,7 @@ Atualizado em 19/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2291,7 +2200,7 @@ Atualizado em 22/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvida
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2365,7 +2274,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/baibai-keiyaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2434,7 +2343,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/chukai-tesuryo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2499,7 +2408,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/hikiwatashi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2564,7 +2473,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/hon-shinsa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2634,7 +2543,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/jitsuin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2709,7 +2618,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2777,7 +2686,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/juuyo-jiko-setsumei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2851,7 +2760,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/kaitsuke-shomeisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2924,7 +2833,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/keiyaku-futekigo-sekinin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -2991,7 +2900,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/kenpeiritsu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3056,7 +2965,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/kensazumisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3124,7 +3033,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/kessai · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3193,7 +3102,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/loan-tokuyaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3263,7 +3172,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/naiken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3326,7 +3235,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/setback · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3393,7 +3302,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/setsudo-gimu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3464,7 +3373,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/shakuchiken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3531,7 +3440,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/shigaika-chosei-kuiki · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3594,7 +3503,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/shihoshoshi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3662,7 +3571,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/shin-taishin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3724,7 +3633,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/shoyuken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3787,7 +3696,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/teitoken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3852,7 +3761,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/tetsukekin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3920,7 +3829,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/toki · Índice da versão em texto: https://easyhouse.homes/ia
@@ -3992,7 +3901,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/tsubo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4062,7 +3971,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/yosekiritsu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4129,7 +4038,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/dicionario-imobiliario/yoto-chiiki · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4238,7 +4147,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/casa-abandonada-akiya-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4329,7 +4238,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/casa-usada-antiga-e-terremoto · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4421,7 +4330,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/checklist-primeira-visita-casa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4514,7 +4423,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/como-ler-anuncio-imobiliario-japones · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4618,7 +4527,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/comprar-apartamento-no-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4716,7 +4625,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4798,7 +4707,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/hazard-map-antes-de-comprar · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4897,7 +4806,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 19/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/imobiliaria-atendimento-em-portugues-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -4945,7 +4854,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-ashiba · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5030,7 +4939,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-atamakin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5083,7 +4992,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-baibai-keiyaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5133,7 +5042,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-chikunensu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5182,7 +5091,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-chimoku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5234,7 +5143,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-chukai-tesuryo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5285,7 +5194,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-chuko-jutaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5334,7 +5243,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-chumon-jutaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5382,7 +5291,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-danshin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5430,7 +5339,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-doro-shasen · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5479,7 +5388,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-ekijoka · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5528,7 +5437,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-flat-35 · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5576,7 +5485,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-free-rent · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5625,7 +5534,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-fudosan-shutokuzei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5677,7 +5586,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-fudosan-toki · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5725,7 +5634,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-ganri-kinto · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5774,7 +5683,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-genjo-kaifuku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5823,7 +5732,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-gensen-choshuhyo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5871,7 +5780,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hatazaochi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5920,7 +5829,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hazard-map · Índice da versão em texto: https://easyhouse.homes/ia
@@ -5969,7 +5878,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hendo-kinri · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6052,7 +5961,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hensai-futanritsu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6104,7 +6013,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hikiwatashi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6156,7 +6065,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hon-shinsa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6205,7 +6114,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-hyokagaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6254,7 +6163,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-ichi-shitei-doro · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6303,7 +6212,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-inkan-shomeisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6352,7 +6261,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-inshizei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6400,7 +6309,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-jiban-kairyo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6452,7 +6361,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-jitsuin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6504,7 +6413,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-jizen-shinsa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6553,7 +6462,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-juminhyo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6601,7 +6510,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-jutaku-loan-kojo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6651,7 +6560,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-jutaku-loan · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6704,7 +6613,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-juyo-jiko-setsumei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6752,7 +6661,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kadochi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6802,7 +6711,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kaitsuke-shomeisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6881,7 +6790,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kakutei-shinkoku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6930,7 +6839,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kasai-hoken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -6978,7 +6887,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kashi-tanpo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7032,7 +6941,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-keiyaku-futekigo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7083,7 +6992,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kenpeiritsu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7135,7 +7044,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kensazumisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7187,7 +7096,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kessai · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7237,7 +7146,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kinsho-keiyaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7286,7 +7195,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kiso · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7335,7 +7244,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kokimitsu-kodannetsu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7383,7 +7292,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-koshinryo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7432,7 +7341,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kotei-kinri · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7482,7 +7391,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kotei-shisanzei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7530,7 +7439,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-kuriage-hensai · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7579,7 +7488,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-ldk · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7632,7 +7541,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-loan-tokuyaku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7680,7 +7589,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-loft · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7729,7 +7638,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-madori · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7811,7 +7720,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-man-en · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7860,7 +7769,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-mokuzo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7911,7 +7820,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-naiken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -7987,7 +7896,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-pair-loan · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8036,7 +7945,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-rc-zo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8074,7 +7983,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 
 ## Continue lendo
 
-- [Quanto custa entrar num apartamento alugado no Japão](https://easyhouse.homes/custo-inicial-aluguel-japao)
+- [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao)
 - [O que é 更新料 (kōshinryō)? Taxa de renovação do aluguel](https://easyhouse.homes/blog/o-que-e-koshinryo)
 - [O que é 原状回復 (genjō kaifuku)? Devolver o imóvel como recebeu](https://easyhouse.homes/blog/o-que-e-genjo-kaifuku)
 - [O que é 家賃保証会社 (yachin hoshō gaisha)? Empresa que garante o aluguel](https://easyhouse.homes/blog/o-que-e-yachin-hosho)
@@ -8085,7 +7994,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-reikin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8133,7 +8042,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-s-zo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8182,7 +8091,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-saikenchiku-fuka · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8231,7 +8140,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-sarachi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8281,7 +8190,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-service-room · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8332,7 +8241,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-setback · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8383,7 +8292,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-setsudo-gimu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8435,7 +8344,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shakuchiken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8487,7 +8396,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shigaika-chosei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8539,7 +8448,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shiho-shoshi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8577,7 +8486,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 
 ## Continue lendo
 
-- [Quanto custa entrar num apartamento alugado no Japão](https://easyhouse.homes/custo-inicial-aluguel-japao)
+- [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao)
 - [O que é 礼金 (reikin)? Luvas pagas ao dono](https://easyhouse.homes/blog/o-que-e-reikin)
 - [O que é 更新料 (kōshinryō)? Taxa de renovação do aluguel](https://easyhouse.homes/blog/o-que-e-koshinryo)
 - [O que é 原状回復 (genjō kaifuku)? Devolver o imóvel como recebeu](https://easyhouse.homes/blog/o-que-e-genjo-kaifuku)
@@ -8588,7 +8497,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shikikin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8641,7 +8550,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shin-taishin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8690,7 +8599,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shinchiku · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8740,7 +8649,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shohiyo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8789,7 +8698,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shotoku-kazei-shomeisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8841,7 +8750,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shoyuken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8925,7 +8834,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shunyu-gassan · Índice da versão em texto: https://easyhouse.homes/ia
@@ -8973,7 +8882,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-sumikiri · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9023,7 +8932,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-taishin-tekigo-shomeisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9073,7 +8982,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-taishin-tokyu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9121,7 +9030,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-taiyo-nensu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9171,7 +9080,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-takken-shi · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9220,7 +9129,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-tatami · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9270,7 +9179,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-tateuri · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9318,7 +9227,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-teiki-shakka · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9370,7 +9279,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-teitoken · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9422,7 +9331,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-tetsukekin · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9471,7 +9380,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-toho-fun · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9521,7 +9430,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-toki-jiko-shomeisho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9570,7 +9479,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-toroku-menkyozei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9619,7 +9528,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-toshi-keikakuzei · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9672,7 +9581,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-tsubo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9720,7 +9629,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-uchinori · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9768,7 +9677,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-veranda · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9806,7 +9715,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 
 ## Continue lendo
 
-- [Quanto custa entrar num apartamento alugado no Japão](https://easyhouse.homes/custo-inicial-aluguel-japao)
+- [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao)
 - [O que é 定期借家契約 (teiki shakka keiyaku)? Aluguel com data para acabar](https://easyhouse.homes/blog/o-que-e-teiki-shakka)
 - [O que é フリーレント (furī rento)? Meses iniciais sem aluguel](https://easyhouse.homes/blog/o-que-e-free-rent)
 - [O que é 敷金 (shikikin)? Caução do aluguel](https://easyhouse.homes/blog/o-que-e-shikikin)
@@ -9817,7 +9726,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-yachin-hosho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9868,7 +9777,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-yosekiritsu · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9921,7 +9830,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-yoto-chiiki · Índice da versão em texto: https://easyhouse.homes/ia
@@ -9970,7 +9879,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-zairyu-card · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10061,7 +9970,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-significa-3ldk · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10133,7 +10042,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/perguntas-para-imobiliaria-antes-contrato · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10257,7 +10166,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/quanto-custa-terreno-e-construir-casa-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10323,7 +10232,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/casa-nova-usada-ou-sob-encomenda · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10388,7 +10297,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/contrato-compra-imovel-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10457,7 +10366,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 02/11/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/terreno-e-direitos-imovel-japao · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10518,7 +10427,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 16/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/aluguel-90-mil-quanto-de-casa-comprar · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10585,7 +10494,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 22/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/contrato-por-prazo-financiamento · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10645,7 +10554,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10709,7 +10618,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 20/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/entrada-comprar-casa-usada · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10772,7 +10681,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 19/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/fiador-ajuda-no-financiamento · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10835,7 +10744,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 17/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10902,7 +10811,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/idade-limite-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -10966,7 +10875,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 18/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/mudei-de-fabrica-mesma-empreiteira-tempo-de-trabalho · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11033,7 +10942,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/nome-sujo-cartao-quanto-tempo-financiamento · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11094,7 +11003,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11151,7 +11060,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 21/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/vale-a-pena-refinanciar-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11264,7 +11173,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/bancos-juros-e-prazo · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11377,7 +11286,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/depois-da-entrega-da-casa · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11466,7 +11375,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11616,7 +11525,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/do-contrato-a-entrega-das-chaves · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11731,7 +11640,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/escolha-do-imovel · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11827,7 +11736,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/impostos-deducao-e-subsidio · Índice da versão em texto: https://easyhouse.homes/ia
@@ -11908,7 +11817,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/proposta-negociacao-e-sinal · Índice da versão em texto: https://easyhouse.homes/ia
@@ -12029,7 +11938,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/quem-pode-comprar-e-analise-do-banco · Índice da versão em texto: https://easyhouse.homes/ia
@@ -12126,7 +12035,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/seguro-de-incendio-terremoto-e-danshin · Índice da versão em texto: https://easyhouse.homes/ia

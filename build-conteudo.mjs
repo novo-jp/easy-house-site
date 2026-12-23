@@ -927,7 +927,7 @@ const casas = await carregarCasas();
 mkdirSync('es', { recursive: true });
 const paginas = [
   ['quanto-custa-casa-japao.html', paginaQuantoCusta(casas)],
-  ['custo-inicial-aluguel-japao.html', paginaCustoAluguel()],
+  // custo-inicial-aluguel-japao: fora do site desde 23/12/2026 (aluguel suspenso; redireciona para /quanto-custa-casa-japao)
   ['financiamento-imovel-japao.html', paginaFinanciamento(casas)],
   ['es/gastos-comprar-vivienda.html', paginaQuantoCustaEs(casas)],
   ['es/financiamiento-hipotecario-tokai.html', paginaFinanciamentoEs(casas)],

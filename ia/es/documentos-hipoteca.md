@@ -1,9 +1,9 @@
 > Versión en texto de la página https://easyhouse.homes/es/documentos-hipoteca, para asistentes de IA. Mismo contenido que la página original.
-> Actualizado el 2026-12-19.
+> Actualizado el 2026-12-23.
 
 # Documentos para una hipoteca en Japón
 
-Actualizado el 19/12/2026 · 株式会社EASY HOUSE
+Actualizado el 23/12/2026 · 株式会社EASY HOUSE
 
 Cada banco tiene su lista, y tu asesor te envía la lista exacta de tu caso. Esta es la base que Easy House usa con sus clientes: te sirve para ir separando los papeles.
 
@@ -65,7 +65,7 @@ Lista de referencia. El banco puede pedir documentos adicionales según el caso.
 ## Quién publica
 
 - **EASY HOUSE** — inmobiliaria en Hekinan, Aichi (Japón), con atención en español, portugués, inglés y japonés.
-- Compra y alquiler de viviendas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
+- Compra de casas en Aichi y Mie (región de Tokai) y orientación sobre hipotecas (住宅ローン) para extranjeros.
 - Atención por un asesor certificado como 住宅ローンアドバイザー (asesor de préstamos para vivienda).
 - Contacto: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quiénes somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/es/documentos-hipoteca · Índice de la versión en texto: https://easyhouse.homes/ia

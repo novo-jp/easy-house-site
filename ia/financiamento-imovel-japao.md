@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/financiamento-imovel-japao, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Financiamento imobiliário no Japão para estrangeiros
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Comprar e financiar são coisas diferentes.** Não há restrição de nacionalidade para comprar um imóvel no Japão. A dificuldade, quando existe, está no crédito — e cada banco decide pelos seus próprios critérios.
 
@@ -95,7 +95,7 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 - [Quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento)
 - [Documentos para financiar, por etapa](https://easyhouse.homes/documentos-financiamento)
 - [Quanto custa comprar uma casa no Japão](https://easyhouse.homes/quanto-custa-casa-japao)
-- [Ver as 937 casas à venda disponíveis](https://easyhouse.homes/comprar/imoveis)
+- [Ver as 907 casas à venda disponíveis](https://easyhouse.homes/comprar/imoveis)
 
 ## Para aprofundar
 
@@ -114,7 +114,7 @@ Algumas linhas trabalham sem entrada, para determinados perfis. Mas os custos de
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/financiamento-imovel-japao · Índice da versão em texto: https://easyhouse.homes/ia

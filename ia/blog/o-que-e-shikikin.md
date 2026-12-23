@@ -27,7 +27,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 
 ## Continue lendo
 
-- [Quanto custa entrar num apartamento alugado no Japão](https://easyhouse.homes/custo-inicial-aluguel-japao)
+- [Comprar casa ou continuar pagando aluguel no Japão?](https://easyhouse.homes/blog/comprar-ou-alugar-casa-japao)
 - [O que é 礼金 (reikin)? Luvas pagas ao dono](https://easyhouse.homes/blog/o-que-e-reikin)
 - [O que é 更新料 (kōshinryō)? Taxa de renovação do aluguel](https://easyhouse.homes/blog/o-que-e-koshinryo)
 - [O que é 原状回復 (genjō kaifuku)? Devolver o imóvel como recebeu](https://easyhouse.homes/blog/o-que-e-genjo-kaifuku)
@@ -38,7 +38,7 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 15/12/2026
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/blog/o-que-e-shikikin · Índice da versão em texto: https://easyhouse.homes/ia

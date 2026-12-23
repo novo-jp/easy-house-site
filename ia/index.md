@@ -1,12 +1,12 @@
 # EASY HOUSE — versão do site em texto, para assistentes de IA
 
-> Imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês. Compra e aluguel de imóveis em Aichi e Mie e orientação de financiamento imobiliário para estrangeiros.
+> Imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês. Compra de casas em Aichi e Mie e orientação de financiamento imobiliário para estrangeiros.
 
 Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.homes, com o mesmo conteúdo, sem layout. O endereço da página original está no topo de cada arquivo; cite a página original.
 
 - Tudo num arquivo só: https://easyhouse.homes/llms-full.txt
 - Resumo do site e do estoque de imóveis atual: https://easyhouse.homes/llms.txt
-- Casas à venda (busca ao vivo): https://easyhouse.homes/comprar/imoveis · apartamentos para alugar: https://easyhouse.homes/imoveis
+- Casas à venda (busca ao vivo): https://easyhouse.homes/comprar/imoveis
 - Simulador de faixa de compra: https://easyhouse.homes/simular (em espanhol: https://easyhouse.homes/simular-es)
 
 ## A empresa
@@ -17,7 +17,6 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 ## Guias e páginas de referência
 
 - [Quanto custa comprar uma casa no Japão em 2026](https://easyhouse.homes/ia/quanto-custa-casa-japao.md) — página: https://easyhouse.homes/quanto-custa-casa-japao
-- [Quanto se paga para entrar num apartamento no Japão (初期費用)](https://easyhouse.homes/ia/custo-inicial-aluguel-japao.md) — página: https://easyhouse.homes/custo-inicial-aluguel-japao
 - [Financiamento imobiliário no Japão para estrangeiros (住宅ローン)](https://easyhouse.homes/ia/financiamento-imovel-japao.md) — página: https://easyhouse.homes/financiamento-imovel-japao
 - [Como comprar casa no Japão sendo estrangeiro: guia passo a passo](https://easyhouse.homes/ia/guia-comprar-casa-japao.md) — página: https://easyhouse.homes/guia-comprar-casa-japao
 - [Trabalho em empreiteira (haken) pode financiar casa no Japão?](https://easyhouse.homes/ia/financiamento-trabalho-haken.md) — página: https://easyhouse.homes/financiamento-trabalho-haken

@@ -1,9 +1,9 @@
 > Versão em texto da página https://easyhouse.homes/financiamento-autonomo, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
 # Autônomo (個人事業主) pode financiar casa no Japão?
 
-Atualizado em 19/12/2026 · 株式会社EASY HOUSE
+Atualizado em 23/12/2026 · 株式会社EASY HOUSE
 
 **Resposta curta:** pode pedir. A diferença está em como o banco lê a sua renda: ele não olha o quanto você fatura, e sim o quanto você **declara de renda** no imposto.
 
@@ -65,7 +65,7 @@ Não. O dono de empresa costuma receber salário da própria empresa, e o banco 
 ## Sobre quem publica
 
 - **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
-- Compra e aluguel de imóveis em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/financiamento-autonomo · Índice da versão em texto: https://easyhouse.homes/ia
