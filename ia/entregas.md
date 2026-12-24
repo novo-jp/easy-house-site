@@ -1,5 +1,5 @@
 > Versão em texto da página https://easyhouse.homes/entregas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-23.
+> Atualizado em 2026-12-24.
 
 Todo sonho merece um endereço.
 
