@@ -12,7 +12,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 ## A empresa
 
 - [Sobre a EASY HOUSE | Imobiliária em português no Japão](https://easyhouse.homes/ia/sobre.md) — página: https://easyhouse.homes/sobre
-- [Entregas reais e compra de casa no Japão | EasyHouse](https://easyhouse.homes/ia/entregas.md) — página: https://easyhouse.homes/entregas
+- [Entregas reais e compra de casa no Japão](https://easyhouse.homes/ia/entregas.md) — página: https://easyhouse.homes/entregas
 
 ## Guias e páginas de referência
 
