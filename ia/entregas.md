@@ -1,58 +1,68 @@
 > Versão em texto da página https://easyhouse.homes/entregas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-19.
+> Atualizado em 2026-12-23.
 
-Entregas reais · casas compradas no Japão com a Easy House
+Todo sonho merece um endereço.
 
-# O próximo pode ser você
+Entregas reais da Easy House
 
-Famílias que compraram a casa delas no Japão com a Easy House ao lado — do primeiro contato até a chave. Veja as entregas, ou descubra em 60 segundos quanto pode custar a sua.
+# Sua casa no Japão, com clareza em cada decisão.
 
-Atendimento em português, sem compromisso. A Easy House não é banco: a decisão de financiamento é de cada instituição.
+Conheça famílias que compraram com a Easy House e veja como acompanhamos o planejamento, a escolha do imóvel e as etapas até a entrega das chaves.
 
-- Easy House
-- Consultor 住宅ローンアドバイザー
-- Atendimento em português
+Atendimento em português. Primeira conversa sem compromisso.
 
-## Entregas
+## Histórias de quem já recebeu as chaves
 
-1. Entrega 1 de 5 **Entrega das chaves** — Uma família, uma casa no Japão, e a Easy House do primeiro contato até a chave.
-2. Entrega 2 de 5 **Entrega das chaves** — Cada entrega começou com uma conversa em português. O próximo pode ser você.
-3. Entrega 3 de 5 **Entrega das chaves** — Cada entrega começou com uma conversa em português.
-4. Entrega 4 de 5 **Entrega das chaves** — Cada entrega começou com uma conversa em português. O próximo pode ser você.
-5. Easy House **O valor de uma casa** — Imagens ilustrativas.
-6. Entrega 5 de 5 **Entrega das chaves** — Cada entrega começou com uma conversa em português. O próximo pode ser você.
+Cada família chegou com seus planos e suas dúvidas. Aqui você encontra registros de entregas acompanhadas pela Easy House.
 
-Como a gente vai junto
+- Toda grande mudança começa abrindo uma porta.
+- Casa é onde cabe todo mundo que você ama.
+- O orgulho de conquistar algo seu não tem idioma.
+- Comemore. Você sabe o quanto caminhou até aqui.
+- Devagar também se chega em casa.
+- Quando todos caminham juntos, o sonho ganha força.
+- As melhores conquistas a gente comemora junto.
+- Longe de onde você nasceu, também dá para criar raízes.
+- Felicidade também é ter um quintal para chamar de seu.
+- A próxima porta pode ser a sua.
 
-## Três passos, e a casa lá na frente
+## O que existe antes de uma entrega
 
-1. **Uma conversa em português** — Você conta em que ponto está. Sem formulário, sem documento, sem compromisso. A gente escuta primeiro.
-2. **O seu caso organizado** — O que já está a favor, o que precisa ser confirmado e o que vale fazer nos próximos 30 e 90 dias — antes de procurar banco ou imóvel.
-3. **Junto até a chave** — Imóvel, documentos em japonês, conversa com a instituição, escritura. A Easy House acompanha cada etapa; a decisão de crédito é sempre da instituição.
+Uma compra envolve escolhas, informações e etapas que precisam fazer sentido para você. Veja como a Easy House acompanha esse caminho.
 
-Você também pode dar o primeiro passo.
+- **Entender seu momento** — Conversamos sobre onde você quer morar, quando pensa em comprar e quais são suas principais dúvidas. A orientação começa pelos seus planos e pela sua realidade.
+- **Organizar o planejamento** — Ajudamos você a entender quais informações precisam ser reunidas, quais custos devem entrar na conversa e o que ainda precisa ser esclarecido sobre o financiamento.
+- **Escolher a casa com critérios** — Acompanhamos a busca e as visitas, ajudando você a observar localização, características do imóvel e detalhes importantes para a rotina da família.
+- **Acompanhar as etapas da compra** — Explicamos os documentos e acompanhamos os encaminhamentos da compra, para você entender o andamento do processo até a entrega das chaves.
 
-É uma conversa. Nada é enviado a banco nenhum sem você pedir.
+A análise e a aprovação do financiamento são realizadas pela instituição financeira, conforme o perfil do comprador e as condições da operação.
 
-Quem vai junto
+Grandes planos ficam mais leves com gente ao lado.
 
-## Consultor de financiamento habitacional, em português
+## Converse com quem acompanha cada etapa
 
-Kousuke Yamanaka é registrado como 住宅ローンアドバイザー pela 一般財団法人住宅金融普及協会 (registro (2) 第2455204号; registrado desde novembro de 2023 e renovado em 2026).
+Sou Alan Yamanaka, da Easy House. Meu trabalho é ajudar você a compreender o processo de compra, organizar as informações e conversar sobre as escolhas que fazem sentido para o seu momento.
 
-住宅ローンアドバイザー é uma qualificação da 一般財団法人住宅金融普及協会, entidade privada ligada ao financiamento habitacional no Japão. Não é licença estatal e não substitui a análise de nenhuma instituição.
+Explicamos as etapas em português e fazemos a interlocução em japonês com os envolvidos na compra, para que você possa acompanhar as decisões com mais clareza.
 
-Registro válido até 31/10/2029.
+- **Qualificação:** 住宅ローンアドバイザー: consultor de financiamento habitacional, com registro na 一般財団法人住宅金融普及協会 em nome de Kousuke Yamanaka, nome profissional de Alan. É uma qualificação privada. Registro (2) 第2455204号, válido até 31/10/2029.
+- **Licença imobiliária:** As intermediações de compra e venda são feitas com a licença 沖縄県知事(1)第5984号, em nome do 株式会社movO. [Veja a relação entre as empresas](https://easyhouse.homes/sobre).
+- **Decisão de crédito:** É sempre da instituição financeira. A Easy House orienta e acompanha.
 
-EASY HOUSE · 株式会社movO, 沖縄県知事(1)第5984号.
+Imagens ilustrativas. Não são clientes nem entregas da Easy House.
 
-O próximo pode ser você
+## O valor de uma casa
 
-## Nós vamos te ajudar. Começa com uma conversa.
+Uma casa também é espaço para a rotina, para receber pessoas e para os próximos planos. Vale colocar isso na conversa, junto com os números.
 
-Em português, sem compromisso e sem promessa de aprovação — só o caminho organizado e alguém do seu lado em cada etapa.
+## O primeiro passo é entender o seu momento.
 
-A Easy House é imobiliária, não instituição financeira. Ela organiza o seu caso e acompanha o processo; a análise e a decisão de crédito pertencem a cada instituição.
+Conte onde você gostaria de morar, quando pensa em comprar e quais são suas principais dúvidas. A Easy House ajuda você a organizar as informações e compreender os próximos passos.
+
+Em português, sem compromisso. Você pode começar pela sua principal dúvida.
+
+- [Conhecer os imóveis disponíveis](https://easyhouse.homes/comprar/imoveis)
+- [Consultar respostas sobre compra e financiamento](https://easyhouse.homes/respostas)
 
 ---
 
