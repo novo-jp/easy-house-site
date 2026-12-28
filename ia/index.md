@@ -35,6 +35,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 
 - [Perguntas reais sobre comprar e financiar casa no Japão](https://easyhouse.homes/ia/respostas.md) — página: https://easyhouse.homes/respostas
 - [Aluguel de ¥90.000: quanto de casa dá para comprar?](https://easyhouse.homes/ia/respostas/aluguel-90-mil-quanto-de-casa-comprar.md) — página: https://easyhouse.homes/respostas/aluguel-90-mil-quanto-de-casa-comprar
+- [Casa no nome de quem pede o financiamento?](https://easyhouse.homes/ia/respostas/casa-no-nome-de-quem-financia.md) — página: https://easyhouse.homes/respostas/casa-no-nome-de-quem-financia
 - [Contrato por prazo serve para financiar casa?](https://easyhouse.homes/ia/respostas/contrato-por-prazo-financiamento.md) — página: https://easyhouse.homes/respostas/contrato-por-prazo-financiamento
 - [Tenho dívidas no cartão: consigo financiar uma casa?](https://easyhouse.homes/ia/respostas/dividas-no-cartao-financiamento-casa.md) — página: https://easyhouse.homes/respostas/dividas-no-cartao-financiamento-casa
 - [Quanto de entrada para comprar casa usada no Japão](https://easyhouse.homes/ia/respostas/entrada-comprar-casa-usada.md) — página: https://easyhouse.homes/respostas/entrada-comprar-casa-usada
