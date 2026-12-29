@@ -306,7 +306,7 @@
       ]
     },
     {
-      "source": "/:caminho(respostas/vale-a-pena-refinanciar-financiamento-casa|respostas/bancos-juros-e-prazo|respostas/depois-da-entrega-da-casa|respostas/dividas-cartoes-e-historico-de-credito|respostas/do-contrato-a-entrega-das-chaves|respostas/escolha-do-imovel|respostas/impostos-deducao-e-subsidio|respostas/proposta-negociacao-e-sinal|respostas/quem-pode-comprar-e-analise-do-banco|respostas/seguro-de-incendio-terremoto-e-danshin)",
+      "source": "/:caminho(respostas/vale-a-pena-refinanciar-financiamento-casa|respostas/vender-apartamento-financiado-comprar-casa|respostas/bancos-juros-e-prazo|respostas/depois-da-entrega-da-casa|respostas/dividas-cartoes-e-historico-de-credito|respostas/do-contrato-a-entrega-das-chaves|respostas/escolha-do-imovel|respostas/impostos-deducao-e-subsidio|respostas/proposta-negociacao-e-sinal|respostas/quem-pode-comprar-e-analise-do-banco|respostas/seguro-de-incendio-terremoto-e-danshin)",
       "headers": [
         {
           "key": "Vary",

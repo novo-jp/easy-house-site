@@ -48,6 +48,7 @@ Cada link abaixo é a versão em Markdown de uma página de https://easyhouse.ho
 - [Tenho a pré-aprovação: como comprar a casa agora](https://easyhouse.homes/ia/respostas/pre-aprovacao-como-comprar-a-casa.md) — página: https://easyhouse.homes/respostas/pre-aprovacao-como-comprar-a-casa
 - [Quanto tempo de trabalho preciso para financiar casa?](https://easyhouse.homes/ia/respostas/tempo-de-trabalho-para-financiar-casa.md) — página: https://easyhouse.homes/respostas/tempo-de-trabalho-para-financiar-casa
 - [Vale a pena refinanciar o financiamento da casa no Japão?](https://easyhouse.homes/ia/respostas/vale-a-pena-refinanciar-financiamento-casa.md) — página: https://easyhouse.homes/respostas/vale-a-pena-refinanciar-financiamento-casa
+- [Vender apartamento financiado e comprar casa no Japão](https://easyhouse.homes/ia/respostas/vender-apartamento-financiado-comprar-casa.md) — página: https://easyhouse.homes/respostas/vender-apartamento-financiado-comprar-casa
 - [Juros, bancos e prazo do financiamento de casa no Japão](https://easyhouse.homes/ia/respostas/bancos-juros-e-prazo.md) — página: https://easyhouse.homes/respostas/bancos-juros-e-prazo
 - [Depois das chaves: mudança, contas e garantia da casa](https://easyhouse.homes/ia/respostas/depois-da-entrega-da-casa.md) — página: https://easyhouse.homes/respostas/depois-da-entrega-da-casa
 - [Dívidas, cartões e CIC no financiamento de casa no Japão](https://easyhouse.homes/ia/respostas/dividas-cartoes-e-historico-de-credito.md) — página: https://easyhouse.homes/respostas/dividas-cartoes-e-historico-de-credito
