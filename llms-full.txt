@@ -1,6 +1,6 @@
-# EASY HOUSE — conteúdo completo do site em texto (186 páginas)
+# EASY HOUSE — conteúdo completo do site em texto (187 páginas)
 
-> Gerado de https://easyhouse.homes em 2026-12-31. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
+> Gerado de https://easyhouse.homes em 2027-01-01. Cada seção começa com o endereço da página original. Índice: https://easyhouse.homes/ia
 
 
 
@@ -1440,7 +1440,7 @@ Lista de referencia. El banco puede pedir documentos adicionales según el caso.
 <!-- https://easyhouse.homes/guias -->
 
 > Versão em texto da página https://easyhouse.homes/guias, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-31.
+> Atualizado em 2027-01-01.
 
 # Guias para comprar casa no Japão
 
@@ -1523,7 +1523,7 @@ Comissão, impostos e o que muda quando a casa é sua.
 - [Blog](https://easyhouse.homes/blog) — Artigos práticos: anúncios, visitas, riscos e perguntas antes de assinar.
 - [Perguntas reais de clientes](https://easyhouse.homes/respostas) — O que já nos perguntaram sobre comprar e financiar casa, com resposta direta.
 
-Atualizado em 31/12/2026 · EASY HOUSE
+Atualizado em 01/01/2027 · EASY HOUSE
 
 ---
 
@@ -1991,7 +1991,7 @@ Atualizado em 19/12/2026 · [Assinar por RSS](https://easyhouse.homes/rss.xml)
 <!-- https://easyhouse.homes/respostas -->
 
 > Versão em texto da página https://easyhouse.homes/respostas, para leitura por assistentes de IA. Mesmo conteúdo da página original.
-> Atualizado em 2026-12-31.
+> Atualizado em 2027-01-01.
 
 # Perguntas reais sobre comprar e financiar casa no Japão
 
@@ -2001,6 +2001,7 @@ Escolha o assunto ou busque uma palavra: cada pergunta abre já na resposta.
 
 ## Respostas completas
 
+- [Estou de licença-maternidade: posso pedir financiamento de casa?](https://easyhouse.homes/respostas/licenca-maternidade-financiamento-casa) (01/01/2027) — Dá para pedir durante a licença (産休・育休), mas o banco analisa a renda e costuma querer ver o retorno ao trabalho.
 - [Preciso estar no seguro social (shakai hoken) para conseguir financiamento?](https://easyhouse.homes/respostas/shakai-hoken-financiamento-casa) (31/12/2026) — Não existe exigência única de shakai hoken: o banco aceita o cartão do 社会保険 ou do 国民健康保険 e olha renda, vínculo e dívidas.
 - [Quantos holerites preciso ter para pedir o financiamento da casa?](https://easyhouse.homes/respostas/quantos-holerites-financiamento-casa) (30/12/2026) — Em geral são os três últimos holerites; com menos de um ano no emprego, todos desde a admissão. A lista final é de cada banco.
 - [Já tenho um apartamento financiado: dá para vender e comprar uma casa?](https://easyhouse.homes/respostas/vender-apartamento-financiado-comprar-casa) (29/12/2026) — Dá, desde que a venda quite o financiamento atual: a hipoteca é cancelada no dia da liquidação e o novo crédito depende do banco.
@@ -2209,7 +2210,7 @@ Dedução de 0,7% do saldo, imposto de aquisição, IPTU, subsídio de casa nova
 - [Preciso cumprimentar os vizinhos? E a taxa do bairro?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#preciso-cumprimentar-os-vizinhos-e-a-taxa-do-bairro)
 - [Chegou um questionário do governo sobre a casa ou a compra. É obrigatório responder?](https://easyhouse.homes/respostas/depois-da-entrega-da-casa#chegou-um-questionario-do-governo-sobre-a-casa-ou-a-compra-e-obrigatorio-responder)
 
-Atualizado em 31/12/2026 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
+Atualizado em 01/01/2027 · [Dúvidas frequentes](https://easyhouse.homes/duvidas) · [Guias](https://easyhouse.homes/guias). A Easy House não é instituição financeira e não aprova crédito.
 
 ---
 
@@ -10902,6 +10903,63 @@ Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 14/12/2026
 - Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
 - Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
 - Página original: https://easyhouse.homes/respostas/idade-limite-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
+
+
+
+<!-- https://easyhouse.homes/respostas/licenca-maternidade-financiamento-casa -->
+
+> Versão em texto da página https://easyhouse.homes/respostas/licenca-maternidade-financiamento-casa, para leitura por assistentes de IA. Mesmo conteúdo da página original.
+> Atualizado em 2027-01-01.
+
+# Estou de licença-maternidade: posso pedir financiamento de casa?
+
+Publicado em 01/01/2027 · EASY HOUSE
+
+**Pode pedir: estar de licença-maternidade (産休・育休) não é motivo de recusa automática.** O que pesa é como o banco enxerga a sua renda enquanto o salário está reduzido, e cada instituição trata esse ponto do seu jeito. A Easy House não é instituição financeira e não aprova crédito — quem decide é o banco.
+
+## A renda que o banco analisa
+
+A base da análise costuma ser a renda anual do comprovante anual de salário (源泉徴収票) e os holerites recentes. Durante a licença, os holerites podem vir reduzidos ou zerados, e o auxílio pago no período (育児休業給付金) não é salário — se ele entra ou não na conta da renda depende do banco. Por isso dois pedidos parecidos podem receber respostas diferentes.
+
+Se a renda do ano anterior foi cheia e a licença começou há pouco, a conversa costuma ser mais simples do que quando o ano inteiro já aparece reduzido. Veja o que costuma ser pedido em [quantos holerites o banco quer ver](https://easyhouse.homes/respostas/quantos-holerites-financiamento-casa) e a lista por etapa em [documentos para financiar](https://easyhouse.homes/documentos-financiamento).
+
+## O comprovante de retorno ao trabalho
+
+O banco quer enxergar que o vínculo de emprego continua e quando a renda volta ao normal. Um documento da empresa informando a data prevista de retorno (復職証明書) é algo que costuma ser solicitado nessas situações — mas se ele é aceito, em que momento e em que modelo, isso muda de banco para banco. Vale perguntar ao setor de pessoal da empresa se conseguem emitir, porque ter o papel pronto evita atraso depois.
+
+## Somar a renda de outra pessoa
+
+Em muitos casos o banco aceita compor a renda com a do cônjuge (収入合算), com regras próprias sobre quanto da segunda renda entra na conta. Existe também o financiamento em dupla, em que cada pessoa assina o seu próprio contrato. Quando a sua renda está temporariamente menor, é comum o pedido ser organizado em torno de quem tem a renda mais estável no momento — e isso muda quem fica no contrato e no registro. O detalhe está em [financiar somando a renda do cônjuge ou do filho](https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho).
+
+## Quanto da renda pode ir para parcelas
+
+Independente da licença, vale a mesma régua de sempre: o banco limita quanto da renda anual pode ir para parcelas — o chamado [comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu). No Flat 35, a soma de todas as parcelas do ano (casa, carro, cartão, outros empréstimos) fica em até 30% da renda anual para quem ganha até ¥4.000.000 por ano e até 35% acima disso. Bancos privados usam regras parecidas, cada um com os seus percentuais. Lembre ainda de reservar cerca de 10% do valor do imóvel para os custos da compra, que normalmente não entram no financiamento. Os exemplos com números estão em [quanto preciso ganhar para financiar](https://easyhouse.homes/renda-minima-financiamento).
+
+O próximo passo prático é fazer a conta antes de procurar casa: use o [simulador](https://easyhouse.homes/simular) para ver a faixa de imóvel compatível com a parcela que cabe no seu mês e, com esse número na mão, levar o caso a uma [pré-análise (事前審査)](https://easyhouse.homes/dicionario-imobiliario/jizen-shinsa), já conversando com a empresa sobre o comprovante de retorno. Assim você descobre a posição do banco sem perder tempo com imóveis fora do alcance.
+
+## Fontes
+
+- [住宅金融支援機構 — 【フラット35】ご利用条件](https://www.flat35.com/loan/lineup/flat35/conditions/index.html)
+- [住宅金融支援機構 — 【フラット35】収入合算](https://www.flat35.com/loan/lineup/gassan/index.html)
+
+Leis, taxas e prazos mudam. Este texto foi conferido nessas fontes em 01/01/2027. Para decidir, confirme a sua situação com o banco, a prefeitura ou um profissional habilitado.
+
+## Continue lendo
+
+- [Posso financiar a casa somando a minha renda com a do meu marido ou filho?](https://easyhouse.homes/respostas/financiar-casa-somando-renda-conjuge-filho)
+- [Quantos holerites preciso ter para pedir o financiamento da casa?](https://easyhouse.homes/respostas/quantos-holerites-financiamento-casa)
+- [O que é 返済負担率 (hensai futanritsu)? Comprometimento da renda](https://easyhouse.homes/blog/o-que-e-hensai-futanritsu)
+- [Todas as perguntas respondidas](https://easyhouse.homes/respostas)
+
+---
+
+## Sobre quem publica
+
+- **EASY HOUSE** — imobiliária em Hekinan, Aichi (Japão), com atendimento em português, espanhol, inglês e japonês.
+- Compra de casas em Aichi e Mie (região de Tokai) e orientação de financiamento imobiliário (住宅ローン) para estrangeiros, principalmente brasileiros.
+- Atendimento por consultor com certificação de 住宅ローンアドバイザー (consultor de financiamento habitacional).
+- Contato: WhatsApp +81 80-2886-7708 · info@easyhouse.homes · [quem somos](https://easyhouse.homes/sobre)
+- Página original: https://easyhouse.homes/respostas/licenca-maternidade-financiamento-casa · Índice da versão em texto: https://easyhouse.homes/ia
 
 
 
